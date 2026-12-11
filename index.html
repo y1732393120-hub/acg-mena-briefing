@@ -115,7 +115,7 @@
     .date-pill.active .wk,
     .date-pill.active .dot { color: #f3dcdc; }
 
-    /* 重构后的清爽两层筛选区 */
+    /* 清爽两层筛选区 */
     .filter-panel {
       background: var(--surface);
       border: 1px solid var(--line);
@@ -143,3 +143,561 @@
     }
     .row-label {
       font-size: 12px;
+      color: var(--muted);
+      font-weight: 600;
+      margin-right: 4px;
+    }
+    .cat-btn {
+      border: 1px solid var(--line);
+      background: var(--card);
+      color: var(--text);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .cat-btn:hover { border-color: var(--accent); }
+    .cat-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fffefa;
+      font-weight: 600;
+    }
+    .game-btn {
+      border: 1px solid transparent;
+      background: var(--chip-bg);
+      color: #4a443d;
+      padding: 4px 10px;
+      border-radius: 7px;
+      font-size: 12px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .game-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .game-btn.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .search-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .search-input {
+      border: 1px solid var(--line);
+      background: var(--card);
+      color: var(--text);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      width: 210px;
+      outline: none;
+    }
+    .search-input:focus { border-color: var(--accent); }
+    .reset-btn {
+      border: 1px solid var(--line);
+      background: var(--card);
+      color: var(--muted);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      cursor: pointer;
+    }
+    .reset-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .status-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    /* 板块与卡片 */
+    .section { margin-bottom: 30px; }
+    .section-title {
+      margin: 0 0 14px;
+      font-size: 17px;
+      color: var(--text);
+      border-bottom: 1.5px solid var(--line);
+      padding-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+    .section-count {
+      font-size: 12.5px;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card-banner {
+      padding: 12px 16px;
+      color: #fbf9f5;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+    .card-banner.cat-game_update { background: #6b2d2d; }
+    .card-banner.cat-upcoming_acg { background: #4a5568; }
+    .card-banner.cat-global_market { background: #7c5c3b; }
+    .card-banner.cat-mena_market { background: #3b5949; }
+    .banner-game {
+      font-size: 13.5px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+    }
+    .banner-region {
+      font-size: 11px;
+      background: rgba(255, 255, 255, 0.16);
+      padding: 2px 8px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .card-body {
+      padding: 15px 16px 12px;
+      flex: 1;
+    }
+    .card-date {
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    .card-title {
+      margin: 0 0 8px;
+      font-size: 15.5px;
+      line-height: 1.45;
+      color: var(--text);
+    }
+    .card-desc {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    .card-footer {
+      padding: 10px 16px 14px;
+      border-top: 1px dashed var(--line);
+    }
+    .card-link {
+      display: inline-block;
+      font-size: 12.5px;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 4px 10px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .card-link:hover { text-decoration: underline; }
+
+    .digest-box {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--accent);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 18px;
+    }
+    .digest-box h3 {
+      margin: 0 0 10px;
+      font-size: 16px;
+      color: var(--accent);
+    }
+    .digest-item {
+      padding: 8px 0;
+      border-bottom: 1px dashed var(--line);
+      font-size: 13.5px;
+    }
+    .digest-item:last-child { border-bottom: none; }
+    .empty {
+      background: var(--surface);
+      border: 1px dashed var(--line);
+      border-radius: 10px;
+      padding: 18px;
+      color: var(--muted);
+      font-size: 13.5px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div>
+        <h1 class="brand-title">二游 × 中东与全球市场情报看板</h1>
+        <div class="brand-sub" id="meta-bar">正在读取 briefings.json...</div>
+      </div>
+      <div class="mode-tabs">
+        <button class="tab-btn active" data-mode="daily">每日视图</button>
+        <button class="tab-btn" data-mode="weekly">周报汇总</button>
+        <button class="tab-btn" data-mode="monthly">月报汇总</button>
+      </div>
+    </div>
+
+    <div class="date-strip-box">
+      <div class="date-strip-head">
+        <span>按日期查看更新（再次点击当前日期可取消单日筛选）</span>
+        <button class="reset-btn" id="show-all-dates-btn" type="button">查看全部日期</button>
+      </div>
+      <div class="date-strip" id="date-strip"></div>
+    </div>
+
+    <div class="filter-panel">
+      <div class="filter-top">
+        <div class="pill-group">
+          <button class="cat-btn active" data-cat="all" type="button">全部板块</button>
+          <button class="cat-btn" data-cat="game_update" type="button">二游更新</button>
+          <button class="cat-btn" data-cat="upcoming_acg" type="button">新游预告</button>
+          <button class="cat-btn" data-cat="global_market" type="button">全球市场</button>
+          <button class="cat-btn" data-cat="mena_market" type="button">中东市场</button>
+        </div>
+        <div class="search-group">
+          <input id="search-input" class="search-input" type="text" placeholder="搜索版本、角色、网红或机构..." />
+          <button class="reset-btn" id="reset-all-btn" type="button">重置</button>
+        </div>
+      </div>
+      <div class="pill-group" id="game-pills">
+        <span class="row-label">按游戏筛选</span>
+        <button class="game-btn active" data-game="all" type="button">全部</button>
+        <button class="game-btn" data-game="异环" type="button">异环</button>
+        <button class="game-btn" data-game="ANANTA" type="button">ANANTA</button>
+        <button class="game-btn" data-game="绝区零" type="button">绝区零</button>
+        <button class="game-btn" data-game="鸣潮" type="button">鸣潮</button>
+        <button class="game-btn" data-game="原神" type="button">原神</button>
+        <button class="game-btn" data-game="崩坏：星穹铁道" type="button">崩坏：星穹铁道</button>
+        <button class="game-btn" data-game="胜利女神：妮姬" type="button">胜利女神：妮姬</button>
+        <button class="game-btn" data-game="明日方舟：终末地" type="button">明日方舟：终末地</button>
+        <button class="game-btn" data-game="恋与深空" type="button">恋与深空</button>
+        <button class="game-btn" data-game="无限暖暖" type="button">无限暖暖</button>
+        <button class="game-btn" data-game="蓝色星原：旅谣" type="button">蓝色星原：旅谣</button>
+        <button class="game-btn" data-game="蔚蓝档案" type="button">蔚蓝档案</button>
+        <button class="game-btn" data-game="重返未来：1999" type="button">重返未来：1999</button>
+      </div>
+    </div>
+
+    <div class="status-bar">
+      <span id="result-summary">正在统计...</span>
+      <span>全部附带可点击外部链接</span>
+    </div>
+
+    <div id="content"></div>
+  </div>
+
+  <script>
+    const SECTIONS = [
+      { key: "game_update", label: "重点二游近期更新" },
+      { key: "upcoming_acg", label: "即将上线新游（定档 / 测试 / 预约）" },
+      { key: "global_market", label: "全球市场动作（网红 KOL / 跨界联动 / 线下活动）" },
+      { key: "mena_market", label: "中东地区市场动作（GCC 沙特与阿联酋 / 本地 KOL / 发行合作）" }
+    ];
+
+    const WEEKDAYS = ["周日", "周一", "周二", "周三", "周四", "周五", "周六"];
+
+    let items = [];
+    let mode = "daily";
+    let selectedDate = "";
+    let selectedCat = "all";
+    let selectedGame = "all";
+    let searchKeyword = "";
+
+    function isValidHttps(url) {
+      return typeof url === "string" && url.startsWith("https://");
+    }
+
+    function parseLocalDate(str) {
+      const [y, m, d] = (str || "").split("-").map(Number);
+      if (!y || !m || !d) return null;
+      return new Date(y, m - 1, d);
+    }
+
+    function formatShortMD(str) {
+      const dt = parseLocalDate(str);
+      if (!dt) return str || "--";
+      return `${String(dt.getMonth() + 1).padStart(2, "0")}.${String(dt.getDate()).padStart(2, "0")}`;
+    }
+
+    function formatWeekday(str) {
+      const dt = parseLocalDate(str);
+      return dt ? WEEKDAYS[dt.getDay()] : "";
+    }
+
+    function getWeekKey(str) {
+      const dt = parseLocalDate(str);
+      if (!dt) return "未归期";
+      const diffToMon = (dt.getDay() + 6) % 7;
+      const mon = new Date(dt);
+      mon.setDate(dt.getDate() - diffToMon);
+      const sun = new Date(mon);
+      sun.setDate(mon.getDate() + 6);
+      const fmt = (d) =>
+        `${d.getFullYear()}.${String(d.getMonth() + 1).padStart(2, "0")}.${String(d.getDate()).padStart(2, "0")}`;
+      return `${fmt(mon)} - ${fmt(sun)}`;
+    }
+
+    function getMonthKey(str) {
+      const dt = parseLocalDate(str);
+      if (!dt) return "未归期";
+      return `${dt.getFullYear()}年${String(dt.getMonth() + 1).padStart(2, "0")}月`;
+    }
+
+    function getFilteredItems() {
+      const kw = searchKeyword.trim().toLowerCase();
+      return items.filter((item) => {
+        const dateOk = !selectedDate || item.date === selectedDate;
+        const catOk = selectedCat === "all" || item.category === selectedCat;
+        const gameOk = selectedGame === "all" || item.game === selectedGame;
+        const kwOk = !kw || [item.game, item.title, item.summary, item.region, item.source_name]
+          .filter(Boolean)
+          .join(" ")
+          .toLowerCase()
+          .includes(kw);
+        return dateOk && catOk && gameOk && kwOk;
+      });
+    }
+
+    function renderDateStrip() {
+      const strip = document.getElementById("date-strip");
+      const countByDate = {};
+      items.forEach((x) => {
+        if (x.date) countByDate[x.date] = (countByDate[x.date] || 0) + 1;
+      });
+
+      const dateSet = new Set(Object.keys(countByDate));
+      const base = parseLocalDate(items[0]?.date || "2026-12-11") || new Date();
+      for (let i = 0; i < 14; i++) {
+        const d = new Date(base);
+        d.setDate(base.getDate() - i);
+        const s = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+        dateSet.add(s);
+      }
+
+      const sortedDates = Array.from(dateSet).sort((a, b) => b.localeCompare(a));
+      strip.innerHTML = sortedDates
+        .map((dStr) => {
+          const cnt = countByDate[dStr] || 0;
+          const active = selectedDate === dStr ? "active" : "";
+          return `
+            <button class="date-pill ${active}" data-date="${dStr}" type="button">
+              <span class="wk">${formatWeekday(dStr)}</span>
+              <span class="md">${formatShortMD(dStr)}</span>
+              <span class="dot">${cnt > 0 ? `${cnt}条` : "·"}</span>
+            </button>
+          `;
+        })
+        .join("");
+
+      strip.querySelectorAll(".date-pill").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const d = btn.dataset.date;
+          selectedDate = selectedDate === d ? "" : d;
+          renderDateStrip();
+          renderContent();
+        });
+      });
+    }
+
+    function renderCardsSection(sec, list) {
+      const cards = list
+        .map((item) => {
+          const linkEl = isValidHttps(item.url)
+            ? `<a class="card-link" href="${item.url}" target="_blank" rel="noopener noreferrer">${item.source_name || "查看原文"} ↗</a>`
+            : `<span class="brand-sub">暂无可用链接</span>`;
+          return `
+            <article class="card">
+              <div>
+                <div class="card-banner cat-${item.category}">
+                  <span class="banner-game">${item.game || "行业动态"}</span>
+                  <span class="banner-region">${item.region || "全球"}</span>
+                </div>
+                <div class="card-body">
+                  <div class="card-date">收录日期：${item.date || "未标注"}</div>
+                  <h3 class="card-title">${item.title}</h3>
+                  <p class="card-desc">${item.summary}</p>
+                </div>
+              </div>
+              <div class="card-footer">${linkEl}</div>
+            </article>
+          `;
+        })
+        .join("");
+
+      return `
+        <section class="section">
+          <h2 class="section-title">
+            <span>${sec.label}</span>
+            <span class="section-count">${list.length} 条</span>
+          </h2>
+          ${list.length ? `<div class="grid">${cards}</div>` : `<div class="empty">当前筛选下暂无条目。</div>`}
+        </section>
+      `;
+    }
+
+    function renderPeriodDigest(periodLabel, keyFn, list) {
+      if (!list.length) {
+        return `<div class="empty">当前条件下暂无可用于生成${periodLabel}的条目。</div>`;
+      }
+      const groups = {};
+      list.forEach((item) => {
+        const k = keyFn(item.date);
+        if (!groups[k]) groups[k] = [];
+        groups[k].push(item);
+      });
+
+      return Object.entries(groups)
+        .sort((a, b) => b[0].localeCompare(a[0]))
+        .map(([periodKey, rows]) => {
+          const rowsHtml = rows
+            .map((r) => {
+              const secName = (SECTIONS.find((s) => s.key === r.category) || {}).label || "";
+              const linkPart = isValidHttps(r.url)
+                ? ` · <a class="card-link" href="${r.url}" target="_blank" rel="noopener noreferrer">原文 ↗</a>`
+                : "";
+              return `
+                <div class="digest-item">
+                  <strong>[${r.date || ""}] [${r.game || ""}]</strong> ${r.title}
+                  <div class="brand-sub">${secName} · ${r.region || ""} — ${r.summary}${linkPart}</div>
+                </div>
+              `;
+            })
+            .join("");
+
+          return `
+            <div class="digest-box">
+              <h3>${periodLabel} · ${periodKey}（共 ${rows.length} 条）</h3>
+              ${rowsHtml}
+            </div>
+          `;
+        })
+        .join("");
+    }
+
+    function renderContent() {
+      const container = document.getElementById("content");
+      const filtered = getFilteredItems();
+
+      const dateText = selectedDate ? `日期：${selectedDate}` : "全部日期";
+      document.getElementById("result-summary").textContent =
+        `当前显示 ${filtered.length} 条已核实情报（${dateText}）`;
+
+      if (mode === "weekly") {
+        container.innerHTML = renderPeriodDigest("周报汇总", getWeekKey, filtered);
+        return;
+      }
+      if (mode === "monthly") {
+        container.innerHTML = renderPeriodDigest("月报汇总", getMonthKey, filtered);
+        return;
+      }
+
+      const activeSections =
+        selectedCat === "all"
+          ? SECTIONS
+          : SECTIONS.filter((s) => s.key === selectedCat);
+
+      const sectionsHtml = activeSections
+        .map((sec) => {
+          const secItems = filtered.filter((x) => x.category === sec.key);
+          if (selectedCat === "all" && secItems.length === 0 && filtered.length > 0) {
+            return "";
+          }
+          return renderCardsSection(sec, secItems);
+        })
+        .join("");
+
+      container.innerHTML = sectionsHtml || `<div class="empty">当前筛选条件下暂无条目，点击上方“重置”可查看全部内容。</div>`;
+    }
+
+    document.querySelectorAll(".tab-btn[data-mode]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab-btn[data-mode]").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        mode = btn.dataset.mode;
+        renderContent();
+      });
+    });
+
+    document.querySelectorAll(".cat-btn[data-cat]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".cat-btn[data-cat]").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        selectedCat = btn.dataset.cat;
+        renderContent();
+      });
+    });
+
+    document.querySelectorAll("#game-pills .game-btn[data-game]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#game-pills .game-btn[data-game]").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        selectedGame = btn.dataset.game;
+        if (selectedDate && getFilteredItems().length === 0) {
+          selectedDate = "";
+          renderDateStrip();
+        }
+        renderContent();
+      });
+    });
+
+    document.getElementById("search-input").addEventListener("input", (e) => {
+      searchKeyword = e.target.value;
+      renderContent();
+    });
+
+    document.getElementById("show-all-dates-btn").addEventListener("click", () => {
+      selectedDate = "";
+      renderDateStrip();
+      renderContent();
+    });
+
+    document.getElementById("reset-all-btn").addEventListener("click", () => {
+      selectedDate = "";
+      selectedCat = "all";
+      selectedGame = "all";
+      searchKeyword = "";
+      document.getElementById("search-input").value = "";
+      document.querySelectorAll(".cat-btn[data-cat]").forEach((b) => b.classList.toggle("active", b.dataset.cat === "all"));
+      document.querySelectorAll("#game-pills .game-btn").forEach((b) => b.classList.toggle("active", b.dataset.game === "all"));
+      renderDateStrip();
+      renderContent();
+    });
+
+    fetch("./briefings.json", { cache: "no-store" })
+      .then((res) => {
+        if (!res.ok) throw new Error("无法加载 briefings.json");
+        return res.json();
+      })
+      .then((data) => {
+        items = Array.isArray(data.items) ? data.items : [];
+        document.getElementById("meta-bar").textContent =
+          `最新数据日期：${data.updated_at || "未标注"} · 共收录 ${items.length} 条核实动态`;
+        renderDateStrip();
+        renderContent();
+      })
+      .catch((err) => {
+        document.getElementById("meta-bar").textContent = "数据加载失败";
+        document.getElementById("content").innerHTML = `<div class="empty">${err.message}</div>`;
+      });
+  </script>
+</body>
+</html>
