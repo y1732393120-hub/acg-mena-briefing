@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>二游 × 中东与全球市场情报看板</title>
+  <style>
+    :root {
+      --bg: #f6f3ec;
+      --surface: #fbf9f5;
+      --card: #fffefa;
+      --text: #262320;
+      --muted: #6b645c;
+      --line: #e3ddd2;
+      --accent: #7a2323;
+      --accent-soft: #f4e8e8;
+      --chip-bg: #efeae0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 26px 18px 64px;
+    }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 20px;
+    }
+    .brand-title {
+      margin: 0;
+      font-size: 22px;
+      letter-spacing: 0.2px;
+      color: var(--text);
+    }
+    .brand-sub {
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .mode-tabs {
+      display: flex;
+      gap: 8px;
+      background: var(--surface);
+      padding: 4px;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+    }
+    .tab-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 6px 14px;
+      border-radius: 7px;
+      font-size: 13.5px;
+      cursor: pointer;
+    }
+    .tab-btn.active {
+      background: var(--accent);
+      color: #fbf9f5;
+      font-weight: 600;
+    }
+    .date-strip-box {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 18px;
+    }
+    .date-strip-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .date-strip {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+    }
+    .date-pill {
+      min-width: 68px;
+      border: 1px solid var(--line);
+      background: var(--card);
+      color: var(--text);
+      border-radius: 10px;
+      padding: 8px 10px;
+      text-align: center;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .date-pill .wk {
+      display: block;
+      font-size: 11px;
+      color: var(--muted);
+    }
+    .date-pill .md {
+      display: block;
+      font-size: 14px;
+      font-weight: 700;
+      margin: 2px 0;
+    }
+    .date-pill .dot {
+      display: block;
+      font-size: 11px;
+      color: var(--accent);
+    }
+    .date-pill.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fffefa;
+    }
+    .date-pill.active .wk,
+    .date-pill.active .dot {
+      color: #f3dcdc;
+    }
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 22px;
+      align-items: center;
+    }
+    .f-btn {
+      border: 1px solid var(--line);
+      background: var(--card);
+      color: var(--text);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      cursor: pointer;
+    }
+    .f-btn.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+      font-weight: 600;
+    }
+    select {
+      border: 1px solid var(--line);
+      background: var(--card);
+      color: var(--text);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12.5px;
+    }
+    .section {
+      margin-bottom: 28px;
+    }
+    .section-title {
+      margin: 0 0 12px;
+      font-size: 17px;
+      color: var(--accent);
+      border-bottom: 1.5px solid var(--accent);
+      padding-bottom: 6px;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+    .section-count {
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: 400;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(315px, 1fr));
+      gap: 14px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 15px 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .meta-line {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 8px;
+      font-size: 11.5px;
+    }
+    .tag {
+      background: var(--chip-bg);
+      color: #4a443d;
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+    .tag.game {
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .card-title {
+      margin: 0 0 6px;
+      font-size: 15px;
+      color: var(--text);
+    }
+    .card-desc {
+      margin: 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .card-link {
+      font-size: 12.5px;
+      color: var(--accent);
+      text-decoration: none;
+      word-break: break-all;
+    }
+    .card-link:hover {
+      text-decoration: underline;
+    }
+    .digest-box {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--accent);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 18px;
+    }
+    .digest-box h3 {
+      margin: 0 0 10px;
+      font-size: 16px;
+      color: var(--accent);
+    }
+    .digest-item {
+      padding: 8px 0;
+      border-bottom: 1px dashed var(--line);
+      font-size: 13.5px;
+    }
+    .digest-item:last-child {
+      border-bottom: none;
+    }
+    .empty {
+      background: var(--surface);
+      border: 1px dashed var(--line);
+      border-radius: 10px;
+      padding: 16px;
+      color: var(--muted);
+      font-size: 13.5px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div>
+        <h1 class="brand-title">二游 × 中东与全球市场情报看板</h1>
+        <div class="brand-sub" id="meta-bar">正在读取 briefings.json...</div>
+      </div>
+      <div class="mode-tabs">
+        <button class="tab-btn active" data-mode="daily">每日视图</button>
+        <button class="tab-btn" data-mode="weekly">周报汇总</button>
+        <button class="tab-btn" data-mode="monthly">月报汇总</button>
+      </div>
+    </div>
+
+    <div class="date-strip-box" id="date-strip-box">
+      <div class="date-strip-head">
+        <span>按日期查看更新（点选日期可切换看某天）</span>
+        <button class="f-btn" id="show-all-dates-btn" type="button">查看全部日期</button>
+      </div>
+      <div class="date-strip" id="date-strip"></div>
+    </div>
+
+    <div class="filters">
+      <button class="f-btn active" data-cat="all">全部板块</button>
+      <button class="f-btn" data-cat="game_update">重点二游近期更新</button>
+      <button class="f-btn" data-cat="upcoming_acg">即将上线二游</button>
+      <button class="f-btn" data-cat="global_market">全球市场动作</button>
+      <button class="f-btn" data-cat="mena_market">中东地区市场动作</button>
+      <select id="game-filter" aria-label="筛选游戏">
+        <option value="all">全部游戏/范围</option>
+        <option value="ANANTA">ANANTA</option>
+        <option value="异环">异环</option>
+        <option value="绝区零">绝区零</option>
+        <option value="原神">原神</option>
+        <option value="鸣潮">鸣潮</option>
+        <option value="崩坏：星穹铁道">崩坏：星穹铁道</option>
+        <option value="Silver Palace">Silver Palace</option>
+        <option value="雨のちハレ女">雨のちハレ女</option>
+        <option value="芙娅之魂">芙娅之魂</option>
+        <option value="新游与发行合作">新游与发行合作</option>
+        <option value="区域市场与生态">区域市场与生态</option>
+      </select>
+    </div>
+
+    <div id="content"></div>
+  </div>
+
+  <script>
+    const SECTIONS = [
+      { key: "game_update", label: "重点二游近期更新" },
+      { key: "upcoming_acg", label: "即将上线二游（测试 / 定档 / 预约资讯）" },
+      { key: "global_market", label: "全球市场动作（联动 / 线下活动）" },
+      { key: "mena_market", label: "中东地区市场动作（GCC 沙特、阿联酋及阿语市场为主）" }
+    ];
+
+    const WEEKDAYS = ["周日", "周一", "周二", "周三", "周四", "周五", "周六"];
+
+    let items = [];
+    let mode = "daily";
+    let selectedDate = "";
+    let selectedCat = "all";
+    let selectedGame = "all";
+
+    function isValidHttps(url) {
+      return typeof url === "string" && url.startsWith("https://");
+    }
+
+    function parseLocalDate(str) {
+      const [y, m, d] = (str || "").split("-").map(Number);
+      if (!y || !m || !d) return null;
+      return new Date(y, m - 1, d);
+    }
+
+    function formatShortMD(str) {
+      const dt = parseLocalDate(str);
+      if (!dt) return str || "--";
+      const mm = String(dt.getMonth() + 1).padStart(2, "0");
+      const dd = String(dt.getDate()).padStart(2, "0");
+      return `${mm}.${dd}`;
+    }
+
+    function formatWeekday(str) {
+      const dt = parseLocalDate(str);
+      if (!dt) return "";
+      return WEEKDAYS[dt.getDay()];
+    }
+
+    function getWeekKey(str) {
+      const dt = parseLocalDate(str);
+      if (!dt) return "未归期";
+      const day = dt.getDay();
+      const diffToMon = (day + 6) % 7;
+      const mon = new Date(dt);
+      mon.setDate(dt.getDate() - diffToMon);
+      const sun = new Date(mon);
+      sun.setDate(mon.getDate() + 6);
+      const fmt = (d) =>
+        `${d.getFullYear()}.${String(d.getMonth() + 1).padStart(2, "0")}.${String(d.getDate()).padStart(2, "0")}`;
+      return `${fmt(mon)} - ${fmt(sun)}`;
+    }
+
+    function getMonthKey(str) {
+      const dt = parseLocalDate(str);
+      if (!dt) return "未归期";
+      return `${dt.getFullYear()}年${String(dt.getMonth() + 1).padStart(2, "0")}月`;
+    }
+
+    function renderDateStrip() {
+      const strip = document.getElementById("date-strip");
+      const countByDate = {};
+      items.forEach((x) => {
+        if (x.date) countByDate[x.date] = (countByDate[x.date] || 0) + 1;
+      });
+
+      const dateSet = new Set(Object.keys(countByDate));
+      const base = parseLocalDate("2026-12-11") || new Date();
+      for (let i = 0; i < 14; i++) {
+        const d = new Date(base);
+        d.setDate(base.getDate() - i);
+        const s = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+        dateSet.add(s);
+      }
+
+      const sortedDates = Array.from(dateSet).sort((a, b) => b.localeCompare(a));
+      strip.innerHTML = sortedDates
+        .map((dStr) => {
+          const cnt = countByDate[dStr] || 0;
+          const active = selectedDate === dStr ? "active" : "";
+          return `
+            <button class="date-pill ${active}" data-date="${dStr}" type="button">
+              <span class="wk">${formatWeekday(dStr)}</span>
+              <span class="md">${formatShortMD(dStr)}</span>
+              <span class="dot">${cnt > 0 ? `${cnt}条` : "·"}</span>
+            </button>
+          `;
+        })
+        .join("");
+
+      strip.querySelectorAll(".date-pill").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const d = btn.dataset.date;
+          selectedDate = selectedDate === d ? "" : d;
+          renderDateStrip();
+          renderContent();
+        });
+      });
+    }
+
+    function getFilteredItems() {
+      return items.filter((item) => {
+        const dateOk = !selectedDate || item.date === selectedDate;
+        const catOk = selectedCat === "all" || item.category === selectedCat;
+        const gameOk = selectedGame === "all" || item.game === selectedGame;
+        return dateOk && catOk && gameOk;
+      });
+    }
+
+    function renderCardsSection(sec, list) {
+      const cards = list
+        .map((item) => {
+          const linkEl = isValidHttps(item.url)
+            ? `<a class="card-link" href="${item.url}" target="_blank" rel="noopener noreferrer">查看原文：${item.source_name || item.url}</a>`
+            : `<span class="brand-sub">暂无可用链接</span>`;
+          return `
+            <article class="card">
+              <div>
+                <div class="meta-line">
+                  <span class="tag game">${item.game || "未标注"}</span>
+                  <span class="tag">${item.region || "区域待确认"}</span>
+                  <span class="tag">${item.date || ""}</span>
+                </div>
+                <h3 class="card-title">${item.title}</h3>
+                <p class="card-desc">${item.summary}</p>
+              </div>
+              <div>${linkEl}</div>
+            </article>
+          `;
+        })
+        .join("");
+
+      return `
+        <section class="section">
+          <h2 class="section-title">
+            <span>${sec.label}</span>
+            <span class="section-count">${list.length} 条</span>
+          </h2>
+          ${list.length ? `<div class="grid">${cards}</div>` : `<div class="empty">当前筛选下暂无条目。</div>`}
+        </section>
+      `;
+    }
+
+    function renderPeriodDigest(periodLabel, keyFn, list) {
+      if (!list.length) {
+        return `<div class="empty">当前条件下暂无可用于生成${periodLabel}的条目。</div>`;
+      }
+      const groups = {};
+      list.forEach((item) => {
+        const k = keyFn(item.date);
+        if (!groups[k]) groups[k] = [];
+        groups[k].push(item);
+      });
+
+      return Object.entries(groups)
+        .sort((a, b) => b[0].localeCompare(a[0]))
+        .map(([periodKey, rows]) => {
+          const rowsHtml = rows
+            .map((r) => {
+              const secName = (SECTIONS.find((s) => s.key === r.category) || {}).label || "";
+              const linkPart = isValidHttps(r.url)
+                ? ` · <a class="card-link" href="${r.url}" target="_blank" rel="noopener noreferrer">原文</a>`
+                : "";
+              return `
+                <div class="digest-item">
+                  <strong>[${r.date || ""}] [${r.game || ""}]</strong> ${r.title}
+                  <div class="brand-sub">${secName} · ${r.region || ""} — ${r.summary}${linkPart}</div>
+                </div>
+              `;
+            })
+            .join("");
+
+          return `
+            <div class="digest-box">
+              <h3>${periodLabel} · ${periodKey}（共 ${rows.length} 条）</h3>
+              ${rowsHtml}
+            </div>
+          `;
+        })
+        .join("");
+    }
+
+    function renderContent() {
+      const container = document.getElementById("content");
+      const filtered = getFilteredItems();
+
+      if (mode === "weekly") {
+        container.innerHTML = renderPeriodDigest("周报汇总", getWeekKey, filtered);
+        return;
+      }
+      if (mode === "monthly") {
+        container.innerHTML = renderPeriodDigest("月报汇总", getMonthKey, filtered);
+        return;
+      }
+
+      const activeSections =
+        selectedCat === "all"
+          ? SECTIONS
+          : SECTIONS.filter((s) => s.key === selectedCat);
+
+      container.innerHTML = activeSections
+        .map((sec) => renderCardsSection(sec, filtered.filter((x) => x.category === sec.key)))
+        .join("");
+    }
+
+    document.querySelectorAll(".tab-btn[data-mode]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab-btn[data-mode]").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        mode = btn.dataset.mode;
+        renderContent();
+      });
+    });
+
+    document.querySelectorAll(".f-btn[data-cat]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".f-btn[data-cat]").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        selectedCat = btn.dataset.cat;
+        renderContent();
+      });
+    });
+
+    document.getElementById("game-filter").addEventListener("change", (e) => {
+      selectedGame = e.target.value;
+      renderContent();
+    });
+
+    document.getElementById("show-all-dates-btn").addEventListener("click", () => {
+      selectedDate = "";
+      renderDateStrip();
+      renderContent();
+    });
+
+    fetch("./briefings.json", { cache: "no-store" })
+      .then((res) => {
+        if (!res.ok) throw new Error("无法加载 briefings.json");
+        return res.json();
+      })
+      .then((data) => {
+        items = Array.isArray(data.items) ? data.items : [];
+        document.getElementById("meta-bar").textContent =
+          `最新数据日期：${data.updated_at || "未标注"} · 已收录 ${items.length} 条核实动态（点击下方日期可切换看某天）`;
+        renderDateStrip();
+        renderContent();
+      })
+      .catch((err) => {
+        document.getElementById("meta-bar").textContent = "数据加载失败";
+        document.getElementById("content").innerHTML = `<div class="empty">${err.message}</div>`;
+      });
+  </script>
+</body>
+</html>
