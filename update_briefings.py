@@ -84,7 +84,7 @@ def main():
         if item["url"] not in seen_urls and item.get("id") not in seen_ids:
             existing_items.insert(0, item)
             seen_urls.add(item["url"])
-            seen_ids.add(item["id"])
+            seen_ids.add(item.get("id"))
             added += 1
 
     existing_items.sort(key=lambda x: x.get("date", ""), reverse=True)
