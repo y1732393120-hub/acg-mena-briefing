@@ -52,7 +52,7 @@ def main():
 
     client = genai.Client(api_key=api_key)
     response = client.models.generate_content(
-        model="gemini-2.5-flash",
+        model="gemini-3.5-flash-lite",
         contents=PROMPT,
         config=types.GenerateContentConfig(
             tools=[{"google_search": {}}],
@@ -84,7 +84,7 @@ def main():
         if item["url"] not in seen_urls and item.get("id") not in seen_ids:
             existing_items.insert(0, item)
             seen_urls.add(item["url"])
-            seen_ids.add(item.get("id"))
+            seen_ids.add(item["id"])
             added += 1
 
     existing_items.sort(key=lambda x: x.get("date", ""), reverse=True)
