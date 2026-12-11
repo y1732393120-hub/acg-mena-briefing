@@ -2,41 +2,48 @@ import json
 import os
 import re
 from datetime import datetime, timezone, timedelta
-from google import genai
-from google.genai import types
+import requests
+from openai import OpenAI
 
 # 使用东八区时间作为更新日期
 TODAY = datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d")
 FILE_PATH = "briefings.json"
 
-PROMPT = f"""
-今天是 {TODAY}。请你联网搜索最近 48 小时内的真实公开资讯，整理为 JSON 数组返回。
-严格遵守以下要求：
-1. 覆盖四个板块（category 字段只能取以下 4 个值之一）：
-   - "game_update"：重点二游近期更新，重点追踪以下 13 款产品：
-     异环、ANANTA、绝区零、鸣潮、原神、崩坏：星穹铁道、胜利女神：妮姬、明日方舟：终末地、恋与深空、无限暖暖、蓝色星原：旅谣、蔚蓝档案、重返未来：1999
-   - "upcoming_acg"：即将上线的二次元新游（定档、测试招募、预约、PV 发布等）
-   - "global_market"：二游全球市场动作，重点关注品牌/IP 跨界联动、海外网红/KOL/VTuber 合作推广、线下展会、快闪店及社媒破圈事件
-   - "mena_market"：中东 GCC（沙特、阿联酋为主）及阿语市场的二次元/游戏发行、本地网红/KOL 营销、线下活动、本地化合作与生态动态
-2. 拒绝任何空洞套话、趋势废话或编造内容，每条必须包含具体事实（时间、版本号、角色名、合作网红/KOL 名称、联名品牌或具体活动城市）。
-3. 每条必须附带 100% 真实、完整、以 https:// 开头的可访问原文链接（url 字段），找不到真实链接的条目直接丢弃。
-4. 总共输出 6 到 10 条最有价值的新动态，尽量兼顾不同板块。
-5. game 字段请尽量统一使用上述中文游戏名（如“胜利女神：妮姬”、“恋与深空”等），方便网页端筛选。
-6. 只输出纯 JSON 数组，不要加任何解释文字，格式如下：
-[
-  {{
-    "id": "简短英文唯一标识-日期",
-    "date": "{TODAY}",
-    "category": "game_update",
-    "region": "具体区域，如 全球 / 日韩 / 沙特与阿联酋",
-    "game": "游戏名或新游名称",
-    "title": "一句话具体事实标题（中文）",
-    "summary": "2 句话以内的核心事实摘要（中文）",
-    "url": "https://真实完整链接",
-    "source_name": "来源媒体或官网名称"
-  }}
+SEARCH_QUERIES = [
+    ("game_update", "Genshin Impact OR Honkai Star Rail OR Wuthering Waves OR Zenless Zone Zero OR NIKKE OR Love and Deepspace OR Infinity Nikki update news"),
+    ("game_update", "Neverness to Everness OR ANANTA OR Arknights Endfield OR Azur Promilia OR Blue Archive OR Reverse 1999 update news"),
+    ("upcoming_acg", "upcoming anime gacha RPG game release date beta test pre-registration 2026"),
+    ("global_market", "gacha anime game collaboration OR VTuber OR influencer marketing OR pop-up store event"),
+    ("mena_market", "Saudi Arabia OR UAE OR MENA anime game OR gacha gaming event esports localization"),
 ]
-"""
+
+def search_tavily(api_key: str):
+    all_results = []
+    seen_urls = set()
+    for category_hint, query in SEARCH_QUERIES:
+        resp = requests.post(
+            "https://api.tavily.com/search",
+            json={
+                "api_key": api_key,
+                "query": query,
+                "search_depth": "basic",
+                "time_range": "week",
+                "max_results": 7,
+            },
+            timeout=30,
+        )
+        resp.raise_for_status()
+        for r in resp.json().get("results", []):
+            url = r.get("url", "")
+            if url.startswith("https://") and url not in seen_urls:
+                seen_urls.add(url)
+                all_results.append({
+                    "category_hint": category_hint,
+                    "title": r.get("title", ""),
+                    "url": url,
+                    "content": (r.get("content") or "")[:400],
+                })
+    return all_results, seen_urls
 
 def extract_json_array(text: str):
     text = text.strip()
@@ -46,26 +53,61 @@ def extract_json_array(text: str):
     return json.loads(match.group(0))
 
 def main():
-    api_key = os.environ.get("GEMINI_API_KEY")
-    if not api_key:
-        raise RuntimeError("未检测到 GEMINI_API_KEY 环境变量")
+    tavily_key = os.environ.get("TAVILY_API_KEY")
+    deepseek_key = os.environ.get("DEEPSEEK_API_KEY")
+    if not tavily_key or not deepseek_key:
+        raise RuntimeError("请检查 GitHub Secrets 中是否已配置 TAVILY_API_KEY 和 DEEPSEEK_API_KEY")
 
-    client = genai.Client(api_key=api_key)
-    response = client.models.generate_content(
-        model="gemini-3.5-flash-lite",
-        contents=PROMPT,
-        config=types.GenerateContentConfig(
-            tools=[{"google_search": {}}],
-            temperature=0.2,
-        ),
+    raw_results, allowed_urls = search_tavily(tavily_key)
+    if not raw_results:
+        print("本次未搜索到新资讯。")
+        return
+
+    prompt = f"""
+今天是 {TODAY}。以下是刚刚从海外实时抓取的原始网页资讯列表（JSON 格式）：
+{json.dumps(raw_results, ensure_ascii=False)}
+
+请你从中筛选出 6 到 10 条最有价值的真实资讯，翻译并整理为中文 JSON 数组返回。
+严格遵守以下规则：
+1. category 字段只能取以下 4 个值之一：
+   - "game_update"（重点追踪 13 款二游：异环、ANANTA、绝区零、鸣潮、原神、崩坏：星穹铁道、胜利女神：妮姬、明日方舟：终末地、恋与深空、无限暖暖、蓝色星原：旅谣、蔚蓝档案、重返未来：1999）
+   - "upcoming_acg"（即将上线的二次元新游定档/测试/预约）
+   - "global_market"（全球市场动作：网红/KOL/VTuber 合作、跨界联动、线下活动）
+   - "mena_market"（中东 GCC 沙特/阿联酋及阿语市场动态、本地化、线下活动或 KOL 营销）
+2. url 字段必须原封不动使用上面原始列表中的 url，严禁修改或编造任何链接。
+3. 拒绝空洞套话，title 和 summary 必须写出具体事实（版本号、角色、时间、联名方、KOL 名称或城市）。
+4. game 字段尽量统一使用上述 13 款游戏的标准中文名，方便网页筛选。
+5. 只输出纯 JSON 数组，不要输出任何额外解释，格式如下：
+[
+  {{
+    "id": "简短英文唯一标识-{TODAY}",
+    "date": "{TODAY}",
+    "category": "game_update",
+    "region": "全球 / 日韩 / 欧美 / 沙特与阿联酋",
+    "game": "游戏名或机构名",
+    "title": "一句话中文具体事实标题",
+    "summary": "2 句话以内的中文核心事实摘要",
+    "url": "必须与原始列表完全一致的 https:// 链接",
+    "source_name": "来源媒体或官网名称"
+  }}
+]
+"""
+
+    client = OpenAI(api_key=deepseek_key, base_url="https://api.deepseek.com")
+    response = client.chat.completions.create(
+        model="deepseek-chat",
+        messages=[
+            {"role": "system", "content": "你是一个严谨的海外二次元与游戏市场情报编辑，只输出合法的 JSON 数组。"},
+            {"role": "user", "content": prompt},
+        ],
+        temperature=0.2,
     )
 
-    new_items = extract_json_array(response.text)
+    new_items = extract_json_array(response.choices[0].message.content)
     valid_new = [
         item for item in new_items
         if isinstance(item, dict)
-        and isinstance(item.get("url"), str)
-        and item["url"].startswith("https://")
+        and item.get("url") in allowed_urls
         and item.get("title")
     ]
 
@@ -94,7 +136,7 @@ def main():
     with open(FILE_PATH, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
 
-    print(f"更新完成：新增 {added} 条，总计 {len(existing_items)} 条。")
+    print(f"更新完成：搜索到 {len(raw_results)} 条原始结果，新增入库 {added} 条，总计 {len(existing_items)} 条。")
 
 if __name__ == "__main__":
     main()
