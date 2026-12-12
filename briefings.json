@@ -1,6 +1,127 @@
 {
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-12",
   "items": [
+    {
+      "id": "esports-nations-cup-riyadh-2026-12-12",
+      "date": "2026-12-12",
+      "category": "mena_market",
+      "region": "沙特与阿联酋",
+      "game": "Esports Nations Cup",
+      "title": "利雅得将于 2027 年 11 月举办首届电竞国家杯",
+      "summary": "沙特确认利雅得承办首届 Esports Nations Cup，赛事以国家队形式参赛，定于 2027 年 11 月举行。",
+      "url": "https://www.facebook.com/thegulfmagazine/posts/riyadh-to-host-the-esports-nations-cup-2027-saudi-arabia-is-gearing-up-to-welcom/122232277208554672",
+      "source_name": "Gulf Magazine"
+    },
+    {
+      "id": "esl-pro-league-riyadh-move-2026-12-12",
+      "date": "2026-12-12",
+      "category": "mena_market",
+      "region": "沙特与阿联酋",
+      "game": "ESL FACEIT Group",
+      "title": "ESL Pro League 第 25 赛季从沙特移至斯德哥尔摩举办",
+      "summary": "受中东局势影响，原定在沙特举行的 CS2 赛事改至 ESL 斯德哥尔摩演播室，于 2027 年 3 月 5 日至 15 日进行；2026 电竞世界杯亦已从利雅得移至巴黎。",
+      "url": "https://esportsradar.gg/efg-moves-pro-league-25-to-stockholm-as-middle-east-uncertainty-resurfaces",
+      "source_name": "The Esports Radar"
+    },
+    {
+      "id": "nikke-parco-shibuya-2026-12-12",
+      "date": "2026-12-12",
+      "category": "global_market",
+      "region": "日韩",
+      "game": "胜利女神：妮姬",
+      "title": "《胜利女神：妮姬》在涩谷 PARCO 开设快闪店与周边专区",
+      "summary": "Shift Up 的《NIKKE》于涩谷 PARCO 举办线下快闪活动，集中贩售限定周边，延续其在东京数字广告与漫展的高曝光策略。",
+      "url": "https://japan.asoventure.jp/en/article/nikke-parco-shibuya-pop-up-guide-2026",
+      "source_name": "Japan Guide / AsoVenture"
+    },
+    {
+      "id": "knives-out-black-clover-2026-12-12",
+      "date": "2026-12-12",
+      "category": "global_market",
+      "region": "全球",
+      "game": "Knives Out",
+      "title": "《Knives Out》×《黑色五叶草》联动 12 月 17 日开启，阿斯塔、尤诺、诺艾尔登场",
+      "summary": "联动包含 SP 载具「反魔法摩托」、阿斯塔主题飞行外观与诺艾尔套装，预约可获三次联动抽卡机会。",
+      "url": "https://www.rygames.store/en/knives-out-black-clover-collaboration-december-17-2026-asta-yuno-noelle-anti-magic-motorcycle",
+      "source_name": "RYGAMES NEWSROOM"
+    },
+    {
+      "id": "rewinding-cadence-beta-2026-12-12",
+      "date": "2026-12-12",
+      "category": "upcoming_acg",
+      "region": "全球",
+      "game": "Rewinding Cadence",
+      "title": "时间循环 RPG《Rewinding Cadence》全球首曝并开启首轮封闭测试报名",
+      "summary": "Saroasis Studios 公布这款以「每次死亡改写历史」为核心的开放世界叙事 RPG，同步放出官方预告片并开放 First Loop 封闭测试注册。",
+      "url": "https://www.gamespress.com/en-GB/Time-Loop-RPG-Rewinding-Cadence-Reveals-Itself-and-Opens-First-Loop-Be",
+      "source_name": "Games Press"
+    },
+    {
+      "id": "silver-palace-launch-2026-12-12",
+      "date": "2026-12-12",
+      "category": "upcoming_acg",
+      "region": "全球",
+      "game": "Silver Palace",
+      "title": "《Silver Palace》1.0 定档 12 月 14 日全球上线，送五星角色与坐骑",
+      "summary": "开服玩家可免费获得一名五星角色及其专属 Motif、飞马坐骑、外观道具与大量抽卡货币，预注册奖励同步开放。",
+      "url": "https://showgamer.com/en/guides/9023-silver-palace-1-0-data-vyhoda-bannery-personazhi-i-besplatnye-nagrady",
+      "source_name": "ShowGamer"
+    },
+    {
+      "id": "nikke-winter-update-2026-12-12",
+      "date": "2026-12-12",
+      "category": "game_update",
+      "region": "日韩",
+      "game": "胜利女神：妮姬",
+      "title": "《胜利女神：妮姬》上线冬季更新，新增圣诞剧情与新角色",
+      "summary": "本次冬季版本围绕圣诞节推出全新故事线与角色内容，官方同步释出更新宣传。",
+      "url": "https://themagicrain.com/2026/12/goddess-of-victory-nikke-launches-winter-update-with-new-christmas-story-and-characters",
+      "source_name": "The Magic Rain"
+    },
+    {
+      "id": "nte-16-launch-2026-12-12",
+      "date": "2026-12-12",
+      "category": "game_update",
+      "region": "全球",
+      "game": "异环",
+      "title": "《异环》1.6 版本「Crimson Vows and Final Bows」定档 12 月 23 日",
+      "summary": "新版本推出 Nitsa 与 Ellie 两名 S 级角色，并加入 Anomaly Rumble、Dvorak Super Cup 自行车赛与自走棋玩法。",
+      "url": "https://gamingonphone.com/news/neverness-to-everness-version-1-6-update-brings-two-new-characters-vehicles-gameplay-modes-events-and-more",
+      "source_name": "GamingOnPhone"
+    },
+    {
+      "id": "hsr-50-drip-2026-12-12",
+      "date": "2026-12-12",
+      "category": "game_update",
+      "region": "全球",
+      "game": "崩坏：星穹铁道",
+      "title": "《崩坏：星穹铁道》5.0 立绘曝光：Firefly Afterflare、Hearthlorn 与终末开拓者",
+      "summary": "5.0 版本预计 2027 年 2 月 3 日上线，Firefly Afterflare 将随版本登场，Hearthlorn 卡池随后开放，终末开拓者列为可玩角色。",
+      "url": "https://www.sportskeeda.com/esports/hsr-5-0-drip-marketing-reveals-firefly-afterflare-hearthlorn-finality-trailblazer-playable-characters",
+      "source_name": "Sportskeeda"
+    },
+    {
+      "id": "hsr-tga-tifa-2026-12-12",
+      "date": "2026-12-12",
+      "category": "game_update",
+      "region": "全球",
+      "game": "崩坏：星穹铁道",
+      "title": "TGA 2026 公布《崩坏：星穹铁道》×《最终幻想7 重制版》蒂法联动",
+      "summary": "TGA 2026 现场公开蒂法·洛克哈特将加入《崩坏：星穹铁道》，延续该作此前与 Fate 系列等 IP 的联动路线。",
+      "url": "https://tech.yahoo.com/gaming/articles/tga-26-tifa-comes-swinging-035959508.html",
+      "source_name": "Yahoo Tech"
+    },
+    {
+      "id": "hsr-48-zzz-collab-2026-12-12",
+      "date": "2026-12-12",
+      "category": "game_update",
+      "region": "全球",
+      "game": "崩坏：星穹铁道",
+      "title": "《崩坏：星穹铁道》将推出 4.8 版本并与《绝区零》联动",
+      "summary": "米哈游旗下《崩坏：星穹铁道》确认将上线 4.8 版本，同时与同社作品《绝区零》展开联动，相关时间节点指向 2026 年 9 月。",
+      "url": "https://virus.hr/en/upcoming/honkai-star-rail-will-receive-update-48-and-a-collaboration-with-zenless-zone-zero",
+      "source_name": "virus.hr"
+    },
     {
       "id": "free-fire-morocco-2026-12-11",
       "date": "2026-12-11",
