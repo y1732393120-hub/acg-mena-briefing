@@ -10,7 +10,7 @@ NOW_CST = datetime.now(timezone(timedelta(hours=8)))
 TODAY = NOW_CST.strftime("%Y-%m-%d")
 FILE_PATH = "briefings.json"
 WATCHLIST_PATH = "watchlist.json"
-WATCHLIST_TTL_DAYS = 21  # 自动追踪词保留 21 天，过期自动移出
+WATCHLIST_TTL_DAYS = 21  # AI 自动追踪词保留 21 天
 
 FIXED_GAMES = [
     "异环", "ANANTA", "绝区零", "鸣潮", "原神", "崩坏：星穹铁道",
@@ -21,33 +21,45 @@ FIXED_GAMES = [
 BASE_QUERIES = [
     {
         "category_hint": "breaking_radar",
-        "query": "world premiere OR reveal trailer OR announced OR The Game Awards OR State of Play OR Nintendo Direct RPG anime game",
-        "include_domains": ["gematsu.com", "ign.com", "gamespot.com", "4gamer.net", "famitsu.com"],
+        "topic": "news",
+        "query": "video game major announcement new game reveal trailer release date",
+        "include_domains": ["gematsu.com", "ign.com", "gamespot.com", "videogameschronicle.com", "eurogamer.net", "automaton-media.com"],
+        "max_results": 8,
+    },
+    {
+        "category_hint": "breaking_radar",
+        "topic": "news",
+        "query": "trending viral game industry news big studio update breakout hit Steam console",
         "max_results": 8,
     },
     {
         "category_hint": "game_update",
-        "query": "Genshin Impact OR Honkai Star Rail OR Wuthering Waves OR Zenless Zone Zero OR NIKKE OR Love and Deepspace OR Infinity Nikki update news",
+        "topic": "general",
+        "query": "Genshin Impact Honkai Star Rail Wuthering Waves Zenless Zone Zero NIKKE Love and Deepspace Infinity Nikki update news",
         "max_results": 7,
     },
     {
         "category_hint": "game_update",
-        "query": "Neverness to Everness OR ANANTA OR Arknights Endfield OR Azur Promilia OR Blue Archive OR Reverse 1999 update news",
+        "topic": "general",
+        "query": "Neverness to Everness ANANTA Arknights Endfield Azur Promilia Blue Archive Reverse 1999 update news",
         "max_results": 7,
     },
     {
         "category_hint": "upcoming_acg",
+        "topic": "general",
         "query": "upcoming anime gacha RPG game release date beta test pre-registration",
         "max_results": 6,
     },
     {
         "category_hint": "global_market",
-        "query": "gacha anime game collaboration OR VTuber OR influencer marketing OR pop-up store event",
+        "topic": "general",
+        "query": "gacha anime game collaboration VTuber influencer marketing pop-up store event",
         "max_results": 6,
     },
     {
         "category_hint": "mena_market",
-        "query": "Saudi Arabia OR UAE OR MENA anime game OR gacha gaming event esports localization",
+        "topic": "general",
+        "query": "Saudi Arabia UAE MENA anime game gacha gaming event esports localization",
         "max_results": 6,
     },
 ]
@@ -73,12 +85,13 @@ def save_watchlist(watchlist):
 def search_tavily(api_key: str, watchlist: list):
     queries = list(BASE_QUERIES)
 
-    # 将 AI 自学习追踪池中的热词自动加入搜索
+    # 将 AI 自学习追踪池中的热词自动加入新闻搜索
     if watchlist:
-        topics = [x["topic"] for x in watchlist[:6]]
-        dynamic_q = " OR ".join(f'"{t}"' for t in topics) + " game news update trailer"
+        topics = [x["topic"] for x in watchlist[:5]]
+        dynamic_q = " ".join(topics) + " game news update"
         queries.append({
             "category_hint": "breaking_radar",
+            "topic": "news",
             "query": dynamic_q,
             "max_results": 6,
         })
@@ -88,4 +101,147 @@ def search_tavily(api_key: str, watchlist: list):
 
     for q_cfg in queries:
         payload = {
-            "api_key":
+            "api_key": api_key,
+            "query": q_cfg["query"],
+            "topic": q_cfg.get("topic", "general"),
+            "search_depth": "basic",
+            "time_range": "week",
+            "max_results": q_cfg.get("max_results", 6),
+        }
+        if q_cfg.get("include_domains"):
+            payload["include_domains"] = q_cfg["include_domains"]
+
+        resp = requests.post("https://api.tavily.com/search", json=payload, timeout=30)
+        resp.raise_for_status()
+        for r in resp.json().get("results", []):
+            url = r.get("url", "")
+            if url.startswith("https://") and url not in seen_urls:
+                seen_urls.add(url)
+                all_results.append({
+                    "category_hint": q_cfg["category_hint"],
+                    "title": r.get("title", ""),
+                    "url": url,
+                    "content": (r.get("content") or "")[:400],
+                })
+    return all_results, seen_urls
+
+
+def extract_json_object(text: str):
+    text = text.strip()
+    match = re.search(r"\{.*\}", text, re.S)
+    if not match:
+        raise ValueError("模型未返回有效的 JSON 对象")
+    return json.loads(match.group(0))
+
+
+def main():
+    tavily_key = os.environ.get("TAVILY_API_KEY")
+    deepseek_key = os.environ.get("DEEPSEEK_API_KEY")
+    if not tavily_key or not deepseek_key:
+        raise RuntimeError("请检查 GitHub Secrets 中是否已配置 TAVILY_API_KEY 和 DEEPSEEK_API_KEY")
+
+    watchlist = load_watchlist()
+    raw_results, allowed_urls = search_tavily(tavily_key, watchlist)
+    if not raw_results:
+        print("本次未搜索到新资讯。")
+        save_watchlist(watchlist)
+        return
+
+    prompt = f"""
+今天是 {TODAY}。以下是刚刚从全球一线游戏媒体和海外搜索抓取的原始资讯列表（JSON 格式）：
+{json.dumps(raw_results, ensure_ascii=False)}
+
+请你从中筛选出 10 到 14 条最有价值的真实资讯，翻译并整理为中文 JSON 对象返回。
+严格遵守以下规则：
+1. category 字段只能取以下 5 个值之一：
+   - "breaking_radar"：【最高优先级，必须至少挑选 3 到 5 条！】全球游戏前沿资讯与重磅雷达。不局限于任何特定展会，凡是不在常规 13 款二游名单内的重磅新作公布、大厂战略/投融资动向、Steam/主机爆款黑马、前沿游戏技术或高热度行业大事件，全部归入此板块。
+   - "game_update"：常规重点追踪的 13 款二游更新（{"、".join(FIXED_GAMES)}）。
+   - "upcoming_acg"：即将上线的二次元新游定档/测试/预约。
+   - "global_market"：全球市场动作（网红/KOL/VTuber 合作、跨界联动、线下活动）。
+   - "mena_market"：中东 GCC（沙特/阿联酋）及阿语市场动态、本地化、线下活动或 KOL 营销。
+2. url 字段必须原封不动使用上面原始列表中的 url，严禁修改或编造任何链接。
+3. 拒绝空洞套话，title 和 summary 必须写出具体事实（游戏名、厂商、版本号、时间、联名方、KOL 名称或城市）。
+4. game 字段：如果是 13 款重点二游，请使用标准中文名；如果是前沿重磅板块的新作或大事件，请写清晰的游戏名或厂商名。
+5. 自学习追踪池（new_watchlist_topics）：从你选入 breaking_radar 的资讯里，提取 1 到 3 个值得未来 3 周持续跟进的新作或热点英文名称（如具体游戏英文名），系统后续会自动追踪它们。
+6. 只输出纯 JSON 对象，不要输出任何额外解释，格式如下：
+{{
+  "items": [
+    {{
+      "id": "简短英文唯一标识-{TODAY}",
+      "date": "{TODAY}",
+      "category": "breaking_radar",
+      "region": "全球 / 日韩 / 欧美 / 沙特与阿联酋",
+      "game": "游戏名或厂商名",
+      "title": "一句话中文具体事实标题",
+      "summary": "2 句话以内的中文核心事实摘要",
+      "url": "必须与原始列表完全一致的 https:// 链接",
+      "source_name": "来源媒体或官网名称"
+    }}
+  ],
+  "new_watchlist_topics": ["Example Game Name"]
+}}
+"""
+
+    client = OpenAI(api_key=deepseek_key, base_url="https://api.deepseek.com")
+    response = client.chat.completions.create(
+        model="deepseek-chat",
+        messages=[
+            {"role": "system", "content": "你是一个敏锐的全球游戏行业前沿情报主编，擅长捕捉行业重磅新作、爆款与大厂动态，只输出合法的 JSON 对象。"},
+            {"role": "user", "content": prompt},
+        ],
+        temperature=0.2,
+    )
+
+    parsed = extract_json_object(response.choices[0].message.content)
+    new_items = parsed.get("items", [])
+    new_topics = parsed.get("new_watchlist_topics", [])
+
+    # 更新 AI 自学习追踪池（去重，最多保留 8 个最活跃词）
+    existing_topics_lower = {x["topic"].lower() for x in watchlist}
+    for t in new_topics:
+        if isinstance(t, str) and 2 <= len(t.strip()) <= 40:
+            clean_t = t.strip()
+            if clean_t.lower() not in existing_topics_lower:
+                watchlist.insert(0, {"topic": clean_t, "added_at": TODAY})
+                existing_topics_lower.add(clean_t.lower())
+    watchlist = watchlist[:8]
+    save_watchlist(watchlist)
+
+    valid_new = [
+        item for item in new_items
+        if isinstance(item, dict)
+        and item.get("url") in allowed_urls
+        and item.get("title")
+    ]
+
+    if os.path.exists(FILE_PATH):
+        with open(FILE_PATH, "r", encoding="utf-8") as f:
+            data = json.load(f)
+    else:
+        data = {"updated_at": TODAY, "items": []}
+
+    existing_items = data.get("items", [])
+    seen_urls = {x.get("url") for x in existing_items}
+    seen_ids = {x.get("id") for x in existing_items}
+
+    added = 0
+    for item in valid_new:
+        if item["url"] not in seen_urls and item.get("id") not in seen_ids:
+            existing_items.insert(0, item)
+            seen_urls.add(item["url"])
+            seen_ids.add(item["id"])
+            added += 1
+
+    existing_items.sort(key=lambda x: x.get("date", ""), reverse=True)
+    data["updated_at"] = TODAY
+    data["watchlist"] = [x["topic"] for x in watchlist]
+    data["items"] = existing_items
+
+    with open(FILE_PATH, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
+
+    print(f"更新完成：原始结果 {len(raw_results)} 条，新增入库 {added} 条，当前动态追踪词：{data['watchlist']}")
+
+
+if __name__ == "__main__":
+    main()
