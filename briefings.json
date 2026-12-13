@@ -2,6 +2,61 @@
   "updated_at": "2026-12-13",
   "items": [
     {
+      "id": "gacha-market-2026-takeover-2026-12-13",
+      "date": "2026-12-13",
+      "category": "global_market",
+      "region": "全球",
+      "game": "Gacha 市场",
+      "title": "行业分析：抽卡游戏 2026 年全面占领 PC 时长、主机商店与奖项提名",
+      "summary": "视频以市场数据与技术变迁解析抽卡游戏从 niche 手游扩张至 PC 与主机平台，并探讨玩家对抽卡机制爱恨交织的心理动因。",
+      "url": "https://www.youtube.com/watch?v=d1x-f41SRpY",
+      "source_name": "YouTube"
+    },
+    {
+      "id": "silver-palace-2027-preview-2026-12-13",
+      "date": "2026-12-13",
+      "category": "upcoming_acg",
+      "region": "全球",
+      "game": "Silver Palace",
+      "title": "2027 年重点二游前瞻：《Silver Palace》《Ananta》《Nexus Anima》等入选",
+      "summary": "YouTube 前瞻盘点 7 款 2027 年值得关注的抽卡新作，涵盖《Silver Palace》预约里程碑、《Ananta》定档与《Sea of Remnants》测试信息。",
+      "url": "https://www.youtube.com/watch?v=QpwQhBDVxG4",
+      "source_name": "YouTube"
+    },
+    {
+      "id": "injustice3-static-shock-2026-12-13",
+      "date": "2026-12-13",
+      "category": "breaking_radar",
+      "region": "欧美",
+      "game": "Injustice 3",
+      "title": "《Injustice 3》预告揭示 Static Shock 加入超人阵营引发剧情争议",
+      "summary": "Yahoo 报道《Injustice 3》新预告中 Static 与 Supergirl 交战并最终站到超人一方，社区围绕该角色塑造展开激烈讨论。",
+      "url": "https://sg.news.yahoo.com/injustice-3-making-big-mistake-160000951.html",
+      "source_name": "Yahoo News Singapore"
+    },
+    {
+      "id": "duet-night-abyss-2026-12-13",
+      "date": "2026-12-13",
+      "category": "breaking_radar",
+      "region": "全球",
+      "game": "Duet Night Abyss",
+      "title": "双叙事混合动作 RPG《Duet Night Abyss》已于 2026 年 1 月 19 日上线",
+      "summary": "Automaton 报道该作主打全角色与武器收集的双线叙事幻想冒险，定位为高规格混合动作 RPG，已正式推出。",
+      "url": "https://automaton-media.com/dna260607st",
+      "source_name": "Automaton Media"
+    },
+    {
+      "id": "lost-order-cygames-2026-12-13",
+      "date": "2026-12-13",
+      "category": "breaking_radar",
+      "region": "日韩",
+      "game": "Lost Order",
+      "title": "《最终幻想战略版》总监新作《Lost Order》由 Cygames 发行，确认含抽卡系统",
+      "summary": "IGN 独家披露 Cygames 新 RPG《Lost Order》采用回合制战斗与元素克制，四名主角围绕主线展开，额外角色需抽卡获取，但官方保证全剧情可零氪通关。",
+      "url": "https://www.ign.com/articles/lost-order-is-a-new-rpg-from-final-fantasy-tactics-director-heres-what-we-know-exclusive",
+      "source_name": "IGN"
+    },
+    {
       "id": "arknights-endfield-20-2027-2026-12-13",
       "date": "2026-12-13",
       "category": "game_update",
@@ -608,6 +663,8 @@
     }
   ],
   "watchlist": [
+    "Duet Night Abyss",
+    "Lost Order",
     "The Fall of Sil Myrrha",
     "Humankind II",
     "Rewinding Cadence",
