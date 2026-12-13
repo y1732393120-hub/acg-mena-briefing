@@ -22,14 +22,14 @@ BASE_QUERIES = [
     {
         "category_hint": "breaking_radar",
         "topic": "news",
-        "query": "video game major announcement new game reveal trailer release date",
+        "query": "new AAA action RPG open world anime JRPG game reveal trailer announced release date",
         "include_domains": ["gematsu.com", "ign.com", "gamespot.com", "videogameschronicle.com", "eurogamer.net", "automaton-media.com"],
         "max_results": 8,
     },
     {
         "category_hint": "breaking_radar",
         "topic": "news",
-        "query": "trending viral game industry news big studio update breakout hit Steam console",
+        "query": "major game studio new IP cross-platform anime RPG gacha AAA game industry news",
         "max_results": 8,
     },
     {
@@ -154,15 +154,17 @@ def main():
 请你从中筛选出 10 到 14 条最有价值的真实资讯，翻译并整理为中文 JSON 对象返回。
 严格遵守以下规则：
 1. category 字段只能取以下 5 个值之一：
-   - "breaking_radar"：【最高优先级，必须至少挑选 3 到 5 条！】全球游戏前沿资讯与重磅雷达。不局限于任何特定展会，凡是不在常规 13 款二游名单内的重磅新作公布、大厂战略/投融资动向、Steam/主机爆款黑马、前沿游戏技术或高热度行业大事件，全部归入此板块。
+   - "breaking_radar"：【最高优先级，必须挑选 3 到 5 条】全球游戏前沿重磅雷达。
+     * 重点收录：不在常规 13 款名单内的**高规格二次元新作、中重度跨端 RPG/动作/开放世界游戏、主机/PC 3A 级大作首发（如 Atlus/SE/卡普空/索尼/任天堂/米哈游/腾讯/网易等大厂新动向）、以及高热度行业战略或投融资大事件**。
+     * 严格排除：纯休闲/超休闲手游、小体量独立恶搞模拟游戏、无名小作坊像素/解谜小游戏、以及纯攻略/折扣促销水文。
    - "game_update"：常规重点追踪的 13 款二游更新（{"、".join(FIXED_GAMES)}）。
-   - "upcoming_acg"：即将上线的二次元新游定档/测试/预约。
+   - "upcoming_acg"：即将上线的中重度二次元新游定档/测试/预约。
    - "global_market"：全球市场动作（网红/KOL/VTuber 合作、跨界联动、线下活动）。
    - "mena_market"：中东 GCC（沙特/阿联酋）及阿语市场动态、本地化、线下活动或 KOL 营销。
 2. url 字段必须原封不动使用上面原始列表中的 url，严禁修改或编造任何链接。
 3. 拒绝空洞套话，title 和 summary 必须写出具体事实（游戏名、厂商、版本号、时间、联名方、KOL 名称或城市）。
 4. game 字段：如果是 13 款重点二游，请使用标准中文名；如果是前沿重磅板块的新作或大事件，请写清晰的游戏名或厂商名。
-5. 自学习追踪池（new_watchlist_topics）：从你选入 breaking_radar 的资讯里，提取 1 到 3 个值得未来 3 周持续跟进的新作或热点英文名称（如具体游戏英文名），系统后续会自动追踪它们。
+5. 自学习追踪池（new_watchlist_topics）：仅从 breaking_radar 中提取 1 到 3 个**高规格二次元新作、中重度 RPG/动作大作或 3A 级重磅 IP** 的英文官方名称（严禁把休闲小游戏、独立小品放进追踪池），系统后续会自动追踪它们。
 6. 只输出纯 JSON 对象，不要输出任何额外解释，格式如下：
 {{
   "items": [
@@ -186,7 +188,7 @@ def main():
     response = client.chat.completions.create(
         model="deepseek-chat",
         messages=[
-            {"role": "system", "content": "你是一个敏锐的全球游戏行业前沿情报主编，擅长捕捉行业重磅新作、爆款与大厂动态，只输出合法的 JSON 对象。"},
+            {"role": "system", "content": "你是一个专注于二次元与中重度 3A/跨端大作的全球游戏行业情报主编，严格过滤休闲和独立小品游戏，只输出合法的 JSON 对象。"},
             {"role": "user", "content": prompt},
         ],
         temperature=0.2,
