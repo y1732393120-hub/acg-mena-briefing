@@ -1,6 +1,94 @@
 {
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-13",
   "items": [
+    {
+      "id": "esl-pro-league-s25-relocate-2026-12-13",
+      "date": "2026-12-13",
+      "category": "mena_market",
+      "region": "沙特与阿联酋",
+      "game": "ESL Pro League",
+      "title": "ESL Pro League 第 25 赛季因中东局势从沙特迁至瑞典斯德哥尔摩",
+      "summary": "CS2 赛事 ESL Pro League S25 原定 2027 年 3 月 3 日至 15 日在沙特举行，现改至 ESL 斯德哥尔摩演播室。受同一原因影响，2026 年电竞世界杯已从利雅得移至巴黎。",
+      "url": "https://insider-gaming.com/esl-pro-league-season-25-moved-from-saudi-arabia",
+      "source_name": "Insider Gaming"
+    },
+    {
+      "id": "miku-colorful-stage-spark-pulse-2026-12-13",
+      "date": "2026-12-13",
+      "category": "global_market",
+      "region": "日韩",
+      "game": "HATSUNE MIKU: COLORFUL STAGE!",
+      "title": "《HATSUNE MIKU: COLORFUL STAGE!》开启「Spark the Pulse」活动与「Back to Back Gacha」",
+      "summary": "活动推出★3 [Spilled Relief] 镜音铃与★2 [A Reliable Ally] 小豆泽心羽，活动徽章可在兑换商店换取新成员与道具，并配套「Spark the Pulse After Live」演出。",
+      "url": "https://www.haveagood-holiday.com/en/articles/hatsune-miku-colorful-stage-spark-the-pulse-back-to-back-gacha",
+      "source_name": "Have a Good Holiday"
+    },
+    {
+      "id": "hololive-lalaport-popup-2026-12-13",
+      "date": "2026-12-13",
+      "category": "global_market",
+      "region": "全球",
+      "game": "Hololive",
+      "title": "Hololive 快闪店进驻马来西亚吉隆坡 Lalaport BBCC 商场",
+      "summary": "ZEN Shopee 于 2026 年 12 月 7 日发布实地探访视频，展示位于 Lalaport BBCC 的 Hololive 线下快闪店，属 VTuber 线下零售联动活动。",
+      "url": "https://www.facebook.com/100065318357007/videos/a-visit-to-hololive-popup-shop-at-lalaport-hololive-lalaportbbcc/1688242216285691",
+      "source_name": "ZEN Shopee (Facebook)"
+    },
+    {
+      "id": "azure-haven-cn-dec-2026-12-13",
+      "date": "2026-12-13",
+      "category": "upcoming_acg",
+      "region": "全球",
+      "game": "Azure Haven",
+      "title": "回合制新游《Azure Haven》TapTap 显示 2026 年 12 月中国上线，具体日期未定、预约已开",
+      "summary": "该作分别于 2026 年 7 月和 10 月在 Android 平台完成两轮战术测试，TapTap 页面标注中国区 12 月发售但未公布确切日期，目前预约通道开放中。",
+      "url": "https://www.gamescreed.com/blogs/15-upcoming-gacha-games-2027",
+      "source_name": "GamesCreed"
+    },
+    {
+      "id": "rewinding-cadence-prereg-2026-12-13",
+      "date": "2026-12-13",
+      "category": "upcoming_acg",
+      "region": "全球",
+      "game": "Rewinding Cadence",
+      "title": "时间循环题材二次元开放世界 RPG《Rewinding Cadence》开放全球预约与首轮 PC 封闭测试报名",
+      "summary": "Proxima Beta 与 Saroasis Studios 上线全球官网并开启预约，游戏确认登陆 iOS、Android、Steam、Epic 及官方启动器。首轮「First Loop」封闭测试仅限 PC，支持英日双语，报名自 2026 年 12 月 8 日 09:00（UTC+8）开放。",
+      "url": "https://www.enduins.com/news/rewinding-cadence-launches-global-website-and-opens-pre-registration",
+      "source_name": "Enduins"
+    },
+    {
+      "id": "endfield-20-rhodes-island-tga-2026-12-13",
+      "date": "2026-12-13",
+      "category": "game_update",
+      "region": "全球",
+      "game": "明日方舟：终末地",
+      "title": "《明日方舟：终末地》TGA 2026 公布 2.0 版本预告，罗德岛将登陆 Gypsosia 新章节",
+      "summary": "发行商 GRYPHLINE 在 TGA 2026 首曝 2.0 版本预告，游戏临近一周年，新章节设在 Gypsosia，原作核心势力罗德岛陆行舰将登场。该作同时拿下 TGA 最佳移动游戏。",
+      "url": "https://www.gamespress.com/en-US/GRYPHLINEs-Arknights-Endfield-Wins-Best-Mobile-Game-at-The-Game-Awards",
+      "source_name": "Games Press"
+    },
+    {
+      "id": "endfield-3000-oroberyl-2026-12-13",
+      "date": "2026-12-13",
+      "category": "game_update",
+      "region": "全球",
+      "game": "明日方舟：终末地",
+      "title": "《明日方舟：终末地》12 月 12 日起发放 3000 奥罗贝里尔，需在版本维护前创建角色并解锁邮件",
+      "summary": "玩家须在版本更新与维护前完成角色创建并解锁邮件功能，方可领取 3000 奥罗贝里尔奖励。该福利与 2.0 版本「重返罗德岛」预告同步推进。",
+      "url": "https://kaption.one/news",
+      "source_name": "Kaption"
+    },
+    {
+      "id": "hsr-48-tifa-zzz-collab-2026-12-13",
+      "date": "2026-12-13",
+      "category": "game_update",
+      "region": "全球",
+      "game": "崩坏：星穹铁道",
+      "title": "《崩坏：星穹铁道》4.8 版本 12 月 23 日上线，联动《绝区零》艾莲与雅，TGA 公布蒂法参战",
+      "summary": "4.8 版本「Traveler from the Film Reel」将于 2026 年 12 月 23 日推出，引入《绝区零》联动角色艾莲与星见雅。TGA 2026 上还公开了《最终幻想7》蒂法加入星穹铁道的消息。",
+      "url": "https://www.cgmagonline.com/news/tga-2026-tifa-comes-out-swinging-in-honkai-star-rail",
+      "source_name": "CGMagazine"
+    },
     {
       "id": "esports-nations-cup-riyadh-2026-12-12",
       "date": "2026-12-12",
