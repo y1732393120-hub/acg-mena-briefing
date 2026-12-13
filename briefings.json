@@ -2,6 +2,28 @@
   "updated_at": "2026-12-13",
   "items": [
     {
+      "id": "arknights-endfield-20-2027-2026-12-13",
+      "date": "2026-12-13",
+      "category": "game_update",
+      "region": "全球",
+      "game": "明日方舟：终末地",
+      "title": "《明日方舟：终末地》2.0 版本预告公布，2027 年初上线",
+      "summary": "GRYPHLINE 在 TGA 期间发布 2.0 版本预告，2027 年初登陆 PS5、PC、iOS 与 Android，Exiles 将袭击文明带并直指罗德岛。",
+      "url": "https://www.nettosgameroom.com/2026/12/new-trailer-revealed-for-upcoming.html",
+      "source_name": "Netto's Game Room"
+    },
+    {
+      "id": "humankind-ii-tga-2026-12-13",
+      "date": "2026-12-13",
+      "category": "breaking_radar",
+      "region": "欧美",
+      "game": "Humankind II",
+      "title": "Amplitude Studios 在 TGA 2026 公布《Humankind II》，定档 3 月 16 日",
+      "summary": "《人类》续作在 TGA 2026 首曝新实机预告，展示全新玩法与巨型地貌景观，确认将于 3 月 16 日发售。",
+      "url": "https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-announcements-and-games",
+      "source_name": "GameSpot"
+    },
+    {
       "id": "gacha-oversaturation-debate-2026-12-13",
       "date": "2026-12-13",
       "category": "global_market",
@@ -586,6 +608,8 @@
     }
   ],
   "watchlist": [
+    "The Fall of Sil Myrrha",
+    "Humankind II",
     "Rewinding Cadence",
     "Worst Class Ever",
     "Injustice 3"
