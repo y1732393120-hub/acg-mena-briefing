@@ -358,6 +358,9 @@
     .card-footer {
       border-top: 1px dashed var(--border);
       padding-top: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
     }
 
     .source-link {
@@ -460,8 +463,8 @@
 
     let allItems = [];
     let state = {
-      view: "daily",      // daily | weekly | monthly
-      date: null,         // YYYY-MM-DD or null
+      view: "daily",
+      date: null,
       category: "all",
       game: "全部",
       keyword: ""
@@ -482,6 +485,16 @@
         /💡\s*洞察([：:])/g,
         '<span class="insight-break"></span>💡 <strong class="insight-label">洞察$1</strong>'
       );
+    }
+
+    function getItemSources(it) {
+      if (Array.isArray(it.sources) && it.sources.length > 0) {
+        return it.sources.filter(s => s && s.url);
+      }
+      if (it.url) {
+        return [{ name: it.source_name || "查看原文", url: it.url }];
+      }
+      return [];
     }
 
     function getWeekday(dateStr) {
@@ -549,7 +562,8 @@
         }
         if (state.keyword) {
           const kw = state.keyword.toLowerCase();
-          const text = `${it.game || ""} ${it.title || ""} ${it.summary || ""} ${it.region || ""} ${it.source_name || ""}`.toLowerCase();
+          const srcsText = getItemSources(it).map(s => s.name).join(" ");
+          const text = `${it.game || ""} ${it.title || ""} ${it.summary || ""} ${it.region || ""} ${srcsText}`.toLowerCase();
           if (!text.includes(kw)) return false;
         }
         return true;
@@ -575,24 +589,29 @@
       area.innerHTML = targetSections.map(sec => {
         const secItems = items.filter(it => it.category === sec.key);
         const cardsHtml = secItems.length
-          ? `<div class="grid">${secItems.map(it => `
-              <article class="card">
-                <div class="card-head">
-                  <div class="card-game">${escapeHtml(it.game || "行业动态")}</div>
-                  <div class="card-region">${escapeHtml(it.region || "全球")}</div>
-                </div>
-                <div class="card-body">
-                  <div class="card-date">收录日期：${escapeHtml(it.date || "")}</div>
-                  <h3 class="card-title">${escapeHtml(it.title || "")}</h3>
-                  <p class="card-summary">${formatSummary(it.summary)}</p>
-                  <div class="card-footer">
-                    <a class="source-link" href="${escapeHtml(it.url || '#')}" target="_blank" rel="noopener noreferrer">
-                      ${escapeHtml(it.source_name || "查看原文")} ↗
-                    </a>
+          ? `<div class="grid">${secItems.map(it => {
+              const sources = getItemSources(it);
+              const linksHtml = sources.map(s => `
+                <a class="source-link" href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer">
+                  ${escapeHtml(s.name || "查看原文")} ↗
+                </a>
+              `).join("");
+
+              return `
+                <article class="card">
+                  <div class="card-head">
+                    <div class="card-game">${escapeHtml(it.game || "行业动态")}</div>
+                    <div class="card-region">${escapeHtml(it.region || "全球")}</div>
                   </div>
-                </div>
-              </article>
-            `).join("")}</div>`
+                  <div class="card-body">
+                    <div class="card-date">收录日期：${escapeHtml(it.date || "")}</div>
+                    <h3 class="card-title">${escapeHtml(it.title || "")}</h3>
+                    <p class="card-summary">${formatSummary(it.summary)}</p>
+                    <div class="card-footer">${linksHtml}</div>
+                  </div>
+                </article>
+              `;
+            }).join("")}</div>`
           : `<div class="empty-box">当前筛选下暂无条目。</div>`;
 
         return `
