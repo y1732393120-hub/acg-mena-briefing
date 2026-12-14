@@ -2,6 +2,61 @@
   "updated_at": "2026-12-14",
   "items": [
     {
+      "id": "tga2026-sil-myrrha-reveal-2026-12-14",
+      "date": "2026-12-14",
+      "category": "breaking_radar",
+      "region": "欧美",
+      "game": "希尔·米拉的陨落（The Fall of Sil Myrrha）",
+      "title": "《奇娅》团队在 TGA 2026 公布新作《希尔·米拉的陨落》",
+      "summary": "曾开发《奇娅》（Chants of Sennaar）的团队在 TGA 2026 公布新作《希尔·米拉的陨落》（The Fall of Sil Myrrha），包含巨人、飞艇与解谜元素。💡 洞察：以独特解谜叙事见长的独立团队转向更宏大的奇幻世界观，反映中型精品工作室在 3A 与独立之间寻找差异化生存空间的趋势。",
+      "url": "https://www.getrekt.com/news/the-game-awards-2026-live-winners-reveals",
+      "source_name": "GetRekt"
+    },
+    {
+      "id": "tga2026-switch2-lineup-2026-12-14",
+      "date": "2026-12-14",
+      "category": "breaking_radar",
+      "region": "全球",
+      "game": "任天堂 Switch 2（Nintendo Switch 2）",
+      "title": "TGA 2026 公布大量 Switch 2 平台新作阵容",
+      "summary": "TGA 2026 期间公布了多款登陆任天堂 Switch 2（Nintendo Switch 2）的新作与移植作品，涵盖多个类型。💡 洞察：Switch 2 在首个完整年末商战前密集曝光阵容，显示任天堂正加速构建次世代平台的内容护城河，对第三方跨端发行策略形成强吸引力。",
+      "url": "https://www.youtube.com/watch?v=3A7m0X5dJcU",
+      "source_name": "YouTube"
+    },
+    {
+      "id": "tga2026-gta6-goty-2026-12-14",
+      "date": "2026-12-14",
+      "category": "breaking_radar",
+      "region": "欧美",
+      "game": "侠盗猎车手6（Grand Theft Auto 6）",
+      "title": "《侠盗猎车手6》斩获 TGA 2026 年度游戏大奖",
+      "summary": "在 TGA 2026 颁奖典礼上，《侠盗猎车手6》（Grand Theft Auto 6）如预期夺得年度游戏（GOTY）大奖，任天堂亦收获多个奖项。💡 洞察：GTA6 的 GOTY 加冕印证了其作为行业现象级产品的统治力，将极大抬高开放世界赛道的技术与内容门槛，并影响未来两年发行商的档期避让策略。",
+      "url": "https://www.nintendolife.com/features/round-up-everything-announced-at-the-game-awards-2026-all-switch-2-reveals",
+      "source_name": "Nintendo Life"
+    },
+    {
+      "id": "tga2026-duskbloods-release-2026-12-14",
+      "date": "2026-12-14",
+      "category": "breaking_radar",
+      "region": "日韩",
+      "game": "黄昏血族（The Duskbloods）",
+      "title": "FromSoftware 新作《黄昏血族》公布发售日与 Switch 2 限定机",
+      "summary": "FromSoftware 在 TGA 2026 公布多人动作游戏《黄昏血族》（The Duskbloods）新预告与发售日期，支持最多 8 人在线对战，并推出 Switch 2 限定版主机。💡 洞察：这是 FromSoftware 首次深度切入多人 PvPvE 赛道，结合 Switch 2 独占限定机策略，显示其与任天堂的深度绑定及对跨端联机市场的战略试探。",
+      "url": "https://blog.bestbuy.ca/video-games/the-game-awards-2026",
+      "source_name": "Best Buy Blog"
+    },
+    {
+      "id": "tga2026-witcher4-reveal-2026-12-14",
+      "date": "2026-12-14",
+      "category": "breaking_radar",
+      "region": "欧美",
+      "game": "巫师4（The Witcher 4）",
+      "title": "TGA 2026 公布《巫师4》全新预告片",
+      "summary": "CD Projekt Red 在 TGA 2026 上发布了《巫师4》（The Witcher 4）的全新预告片，展示了更多剧情与画面细节。💡 洞察：作为波兰大厂的旗舰级 3A 开放世界 RPG，其持续曝光将巩固 CDPR 在叙事驱动型大作赛道的头部地位，并对同期竞品形成宣发挤压。",
+      "url": "https://www.polygon.com/the-game-awards-2026-biggest-reveals-trailers-announcements",
+      "source_name": "Polygon"
+    },
+    {
       "id": "silver-palace-launch-2026-12-14",
       "date": "2026-12-14",
       "category": "upcoming_acg",
@@ -729,13 +784,13 @@
     }
   ],
   "watchlist": [
+    "白银之城 (Silver Palace)",
+    "黄昏血族 (The Duskbloods)",
+    "巫师4 (The Witcher 4)",
     "Code Phantom",
     "Duet Night Abyss",
     "Lost Order",
     "The Fall of Sil Myrrha",
-    "Humankind II",
-    "Rewinding Cadence",
-    "Worst Class Ever",
-    "Injustice 3"
+    "Humankind II"
   ]
 }

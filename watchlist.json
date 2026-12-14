@@ -1,5 +1,20 @@
 [
   {
+    "topic": "Silver Palace",
+    "cn": "白银之城",
+    "added_at": "2026-12-14"
+  },
+  {
+    "topic": "The Duskbloods",
+    "cn": "黄昏血族",
+    "added_at": "2026-12-14"
+  },
+  {
+    "topic": "The Witcher 4",
+    "cn": "巫师4",
+    "added_at": "2026-12-14"
+  },
+  {
     "topic": "Code Phantom",
     "added_at": "2026-12-14"
   },
@@ -17,18 +32,6 @@
   },
   {
     "topic": "Humankind II",
-    "added_at": "2026-12-13"
-  },
-  {
-    "topic": "Rewinding Cadence",
-    "added_at": "2026-12-13"
-  },
-  {
-    "topic": "Worst Class Ever",
-    "added_at": "2026-12-13"
-  },
-  {
-    "topic": "Injustice 3",
     "added_at": "2026-12-13"
   }
 ]
