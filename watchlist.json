@@ -1,5 +1,10 @@
 [
   {
+    "topic": "Persona 6",
+    "cn": "女神异闻录6",
+    "added_at": "2026-12-14"
+  },
+  {
     "topic": "Silver Palace",
     "cn": "白银之城",
     "added_at": "2026-12-14"
@@ -16,22 +21,12 @@
   },
   {
     "topic": "Code Phantom",
+    "cn": "代号：幻影",
     "added_at": "2026-12-14"
   },
   {
     "topic": "Duet Night Abyss",
-    "added_at": "2026-12-13"
-  },
-  {
-    "topic": "Lost Order",
-    "added_at": "2026-12-13"
-  },
-  {
-    "topic": "The Fall of Sil Myrrha",
-    "added_at": "2026-12-13"
-  },
-  {
-    "topic": "Humankind II",
+    "cn": "二重螺旋",
     "added_at": "2026-12-13"
   }
 ]
