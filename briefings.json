@@ -2,6 +2,50 @@
   "updated_at": "2026-12-14",
   "items": [
     {
+      "id": "armored-core-prisoners-vigil-2026-12-14",
+      "date": "2026-12-14",
+      "category": "breaking_radar",
+      "region": "日韩",
+      "game": "装甲核心：囚徒的守夜（Armored Core: Prisoner's Vigil）",
+      "title": "FromSoftware 公布《装甲核心：囚徒的守夜》，2027 年发售并首度支持跨平台联机",
+      "summary": "FromSoftware 在 TGA 2026 公布《装甲核心：囚徒的守夜》（Armored Core: Prisoner's Vigil），将于 2027 年登陆 PS5、Xbox Series X|S 与 PC，并首次为该系列引入跨平台合作模式。💡 洞察：硬核机甲 IP 加入跨平台联机，显示 FromSoftware 在保持核心难度调性的同时，正主动扩大用户盘子，试图将《装甲核心》打造成与《艾尔登法环》并行的第二增长曲线。",
+      "url": "https://accountshark.net/blog/the-game-awards-2026-winners-announcements-gta-6-game-of-the-year-bioshock-witcher-4",
+      "source_name": "AccountShark"
+    },
+    {
+      "id": "bioshock-return-tga-2026-12-14",
+      "date": "2026-12-14",
+      "category": "breaking_radar",
+      "region": "欧美",
+      "game": "生化奇兵：纪念（BioShock: Memento Mori）",
+      "title": "《生化奇兵》重制版与全新项目《生化奇兵：纪念》在 TGA 2026 双线公布",
+      "summary": "TGA 2026 正式揭晓《生化奇兵》重制版（BioShock Remake）与全新项目《生化奇兵：纪念》（BioShock: Memento Mori），后者为系列全新叙事作品。💡 洞察：2K 以“重制+新作”双线重启这一叙事驱动型 FPS 标杆 IP，意在填补沉浸式模拟射击赛道的空白，并测试经典 IP 在当代玩家群体中的商业号召力。",
+      "url": "https://www.facebook.com/groups/512769024347350/posts/1316156697341908",
+      "source_name": "GAME PULSE"
+    },
+    {
+      "id": "witcher4-tga-trailer-2026-12-14",
+      "date": "2026-12-14",
+      "category": "breaking_radar",
+      "region": "欧美",
+      "game": "巫师4（The Witcher 4）",
+      "title": "《巫师4》TGA 2026 新预告确认杰洛特回归，定档 2028 年",
+      "summary": "CD Projekt Red 在 TGA 2026 放出《巫师4》（The Witcher 4）官方剧情预告，确认杰洛特回归并担任重要角色，Lady Gaga 将饰演主要角色，游戏定于 2028 年发售。💡 洞察：顶流 3A 续作绑定全球流行文化巨星，标志着 CDPR 试图将《巫师》IP 从游戏圈层推向更广泛的大众娱乐市场，也为 2028 年的 3A 档期竞争定下基调。",
+      "url": "https://uk.news.yahoo.com/game-awards-2026-major-announcements-000000752.html",
+      "source_name": "Yahoo News UK"
+    },
+    {
+      "id": "persona6-tga-teaser-2026-12-14",
+      "date": "2026-12-14",
+      "category": "breaking_radar",
+      "region": "日韩",
+      "game": "女神异闻录6（Persona 6）",
+      "title": "ATLUS 在 TGA 2026 首曝《女神异闻录6》主角先导预告",
+      "summary": "ATLUS 在 TGA 2026 三十周年交响演出后正式放出《女神异闻录6》（Persona 6）先导预告，首次公开主角设计，确认登陆 PS5 与 Xbox Series X，下一波情报预计在 2027 年 3 月的 Persona Super Live 演唱会。💡 洞察：作为日式潮酷都市 RPG 的绝对标杆，P6 的正式亮相将重新定义未来两年二次元都市题材的美术与叙事风向，并可能带动 ATLUS 母公司世嘉的股价与跨媒体授权价值。",
+      "url": "https://personacentral.com/p6-orchestral-tga-performance",
+      "source_name": "Persona Central"
+    },
+    {
       "id": "tga2026-sil-myrrha-reveal-2026-12-14",
       "date": "2026-12-14",
       "category": "breaking_radar",
@@ -784,13 +828,12 @@
     }
   ],
   "watchlist": [
+    "装甲核心：囚徒的守夜 (Armored Core: Prisoner's Vigil)",
+    "女神异闻录6 (Persona 6)",
     "白银之城 (Silver Palace)",
     "黄昏血族 (The Duskbloods)",
     "巫师4 (The Witcher 4)",
-    "Code Phantom",
-    "Duet Night Abyss",
-    "Lost Order",
-    "The Fall of Sil Myrrha",
-    "Humankind II"
+    "代号：幻影 (Code Phantom)",
+    "二重螺旋 (Duet Night Abyss)"
   ]
 }
