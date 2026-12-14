@@ -1,6 +1,72 @@
 {
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "items": [
+    {
+      "id": "silver-palace-launch-2026-12-14",
+      "date": "2026-12-14",
+      "category": "upcoming_acg",
+      "region": "全球",
+      "game": "Silver Palace",
+      "title": "虚幻5开放世界动作RPG《Silver Palace》今日正式发售",
+      "summary": "《Silver Palace》于2026年12月14日发售，基于虚幻引擎5打造高精度二次元画面，融合开放世界探索、实时战斗、角色切换与QTE终结技。",
+      "url": "https://gamereleases.gg/2026/12/14/silver-palace",
+      "source_name": "GameReleases.gg"
+    },
+    {
+      "id": "reverse-1999-4-0-2026-12-14",
+      "date": "2026-12-14",
+      "category": "game_update",
+      "region": "全球",
+      "game": "重返未来：1999",
+      "title": "《重返未来：1999》4.0版本12月17日上线，聚焦亚瑟王传说",
+      "summary": "4.0版本以亚瑟王与圆桌骑士为主题，带来新六星角色与新玩法模式，12月17日登陆PC与移动端。",
+      "url": "https://www.ign.com/videos/reverse-1999-official-update-40-trailer",
+      "source_name": "IGN"
+    },
+    {
+      "id": "hsr-4-8-zzz-collab-2026-12-14",
+      "date": "2026-12-14",
+      "category": "game_update",
+      "region": "全球",
+      "game": "崩坏：星穹铁道",
+      "title": "《崩坏：星穹铁道》4.8版本12月23日上线，联动《绝区零》送免费Astra Yao",
+      "summary": "4.8版本「Traveler from the Film Reel」将于12月23日登陆PC/PS5/iOS/Android，引入《绝区零》的Ellen Joe与Astra Yao作为可玩角色，并伴随新剧情与活动奖励。",
+      "url": "https://noisypixel.net/honkai-star-rail-version-4-8-zenless-zone-zero-collaboration-free-astra-yao",
+      "source_name": "Noisy Pixel"
+    },
+    {
+      "id": "code-phantom-release-2026-12-14",
+      "date": "2026-12-14",
+      "category": "breaking_radar",
+      "region": "全球",
+      "game": "Code Phantom",
+      "title": "机甲动作游戏《Code Phantom》定档2027年2月10日并推出Steam试玩",
+      "summary": "PV Games确认《Code Phantom》将于2027年2月10日发售，是一款设定在异次元宇宙的机甲跑酷动作游戏，Steam Demo同步上线。",
+      "url": "https://www.facebook.com/MechaAlliance/posts/pv-games-codephantomrrrs-game-code-phantom-is-confirmed-to-be-released-on-10th-f/1750924156400481",
+      "source_name": "Mecha Alliance (Facebook)"
+    },
+    {
+      "id": "rewinding-cadence-cbt-2026-12-14",
+      "date": "2026-12-14",
+      "category": "breaking_radar",
+      "region": "全球",
+      "game": "Rewinding Cadence",
+      "title": "腾讯系Saroasis开放世界时间循环RPG《Rewinding Cadence》公布全球首测",
+      "summary": "Saroasis Studios（腾讯关联）发布《Rewinding Cadence》全球揭幕预告并开启首次封闭测试招募，主打42天时间循环改写命运的开放世界动作RPG。",
+      "url": "https://insider-gaming.com/rewinding-cadence-global-reveal-trailer-beta-test",
+      "source_name": "Insider Gaming"
+    },
+    {
+      "id": "street-fighter-6-8m-2026-12-14",
+      "date": "2026-12-14",
+      "category": "breaking_radar",
+      "region": "日韩",
+      "game": "街头霸王6",
+      "title": "《街头霸王6》全球销量突破800万份，卡普空官宣里程碑",
+      "summary": "卡普空宣布《街头霸王6》自2023年6月发售以来累计销量达800万份，较六个月前的720万份增长80万。",
+      "url": "https://www.globalgamedaily.com/en/global-news/studios-and-business",
+      "source_name": "Global Game Daily"
+    },
     {
       "id": "gacha-market-2026-takeover-2026-12-13",
       "date": "2026-12-13",
@@ -663,6 +729,7 @@
     }
   ],
   "watchlist": [
+    "Code Phantom",
     "Duet Night Abyss",
     "Lost Order",
     "The Fall of Sil Myrrha",
