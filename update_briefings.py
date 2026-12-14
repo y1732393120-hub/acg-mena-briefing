@@ -22,7 +22,7 @@ BASE_QUERIES = [
     {
         "category_hint": "breaking_radar",
         "topic": "news",
-        "query": "The Game Awards State of Play Nintendo Direct Summer Game Fest biggest new game announcements world premiere trailers",
+        "query": "The Game Awards 2026 teaser trailer reveal Persona Atlus JRPG AAA new game",
         "max_results": 10,
     },
     {
@@ -133,7 +133,7 @@ def search_tavily(api_key: str, watchlist: list):
                     "category_hint": q_cfg["category_hint"],
                     "title": r.get("title", ""),
                     "url": url,
-                    "content": (r.get("content") or "")[:450],
+                    "content": (r.get("content") or "")[:1200],
                 })
     return all_results, seen_urls
 
