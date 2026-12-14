@@ -22,14 +22,14 @@ BASE_QUERIES = [
     {
         "category_hint": "breaking_radar",
         "topic": "news",
-        "query": "new AAA action RPG open world anime JRPG game reveal trailer announced release date",
-        "include_domains": ["gematsu.com", "ign.com", "gamespot.com", "videogameschronicle.com", "eurogamer.net", "automaton-media.com"],
-        "max_results": 8,
+        "query": "The Game Awards State of Play Nintendo Direct Summer Game Fest biggest new game announcements world premiere trailers",
+        "max_results": 10,
     },
     {
         "category_hint": "breaking_radar",
         "topic": "news",
-        "query": "major game studio new IP cross-platform anime RPG gacha AAA game industry news",
+        "query": "new AAA action RPG open world anime JRPG game reveal trailer announced release date",
+        "include_domains": ["gematsu.com", "ign.com", "gamespot.com", "videogameschronicle.com", "eurogamer.net", "automaton-media.com"],
         "max_results": 8,
     },
     {
@@ -82,6 +82,18 @@ def save_watchlist(watchlist):
         json.dump(watchlist, f, ensure_ascii=False, indent=2)
 
 
+def format_watchlist_display(watchlist):
+    result = []
+    for x in watchlist:
+        en = x.get("topic", "").strip()
+        cn = x.get("cn", "").strip()
+        if cn and cn.lower() != en.lower():
+            result.append(f"{cn} ({en})")
+        else:
+            result.append(en)
+    return result
+
+
 def search_tavily(api_key: str, watchlist: list):
     queries = list(BASE_QUERIES)
 
@@ -121,7 +133,7 @@ def search_tavily(api_key: str, watchlist: list):
                     "category_hint": q_cfg["category_hint"],
                     "title": r.get("title", ""),
                     "url": url,
-                    "content": (r.get("content") or "")[:400],
+                    "content": (r.get("content") or "")[:450],
                 })
     return all_results, seen_urls
 
@@ -151,20 +163,23 @@ def main():
 今天是 {TODAY}。以下是刚刚从全球一线游戏媒体和海外搜索抓取的原始资讯列表（JSON 格式）：
 {json.dumps(raw_results, ensure_ascii=False)}
 
-请你从中筛选出 10 到 14 条最有价值的真实资讯，翻译并整理为中文 JSON 对象返回。
+请你作为资深游戏行业战略分析师，从中筛选出 10 到 14 条最有价值的真实资讯，翻译并整理为中文 JSON 对象返回。
 严格遵守以下规则：
 1. category 字段只能取以下 5 个值之一：
-   - "breaking_radar"：【最高优先级，必须挑选 3 到 5 条】全球游戏前沿重磅雷达。
-     * 重点收录：不在常规 13 款名单内的**高规格二次元新作、中重度跨端 RPG/动作/开放世界游戏、主机/PC 3A 级大作首发（如 Atlus/SE/卡普空/索尼/任天堂/米哈游/腾讯/网易等大厂新动向）、以及高热度行业战略或投融资大事件**。
-     * 严格排除：纯休闲/超休闲手游、小体量独立恶搞模拟游戏、无名小作坊像素/解谜小游戏、以及纯攻略/折扣促销水文。
+   - "breaking_radar"：【最高优先级，必须挑选 4 到 6 条】全球游戏前沿重磅雷达。
+     * 优先收录：TGA 等全球顶级展会公布的重磅新作、高规格二次元新作、中重度跨端 RPG/开放世界/3A 大作首发（如《女神异闻录6》《巫师4》《最终幻想》《生化奇兵》《战神》等大厂动向），以及行业投融资/战略大事件。
+     * 严格排除：纯休闲/超休闲手游、无名小作坊独立恶搞游戏、纯攻略/打折促销水文。
    - "game_update"：常规重点追踪的 13 款二游更新（{"、".join(FIXED_GAMES)}）。
    - "upcoming_acg"：即将上线的中重度二次元新游定档/测试/预约。
    - "global_market"：全球市场动作（网红/KOL/VTuber 合作、跨界联动、线下活动）。
    - "mena_market"：中东 GCC（沙特/阿联酋）及阿语市场动态、本地化、线下活动或 KOL 营销。
-2. url 字段必须原封不动使用上面原始列表中的 url，严禁修改或编造任何链接。
-3. 拒绝空洞套话，title 和 summary 必须写出具体事实（游戏名、厂商、版本号、时间、联名方、KOL 名称或城市）。
-4. game 字段：如果是 13 款重点二游，请使用标准中文名；如果是前沿重磅板块的新作或大事件，请写清晰的游戏名或厂商名。
-5. 自学习追踪池（new_watchlist_topics）：仅从 breaking_radar 中提取 1 到 3 个**高规格二次元新作、中重度 RPG/动作大作或 3A 级重磅 IP** 的英文官方名称（严禁把休闲小游戏、独立小品放进追踪池），系统后续会自动追踪它们。
+2. 【强制中英双语】：
+   - game 字段：13 款重点二游直接用标准中文名；其他所有海外新作、大作或厂商，**必须给出中文译名并附带英文原名**，格式为 `中文名（English Name）`（例如：`女神异闻录6（Persona 6）`、`巫师4（The Witcher 4）`），严禁只写纯英文！
+   - title 和 summary 中提到的英文游戏名，首次出现时也必须配上中文译名。
+3. 【强制输出行业洞察（Insight）】：
+   - summary 字段不能只做新闻复读机，必须采用两段式结构：`具体核心事实（时间/平台/内容）。💡 洞察：一句话点破其商业价值、赛道竞争冲击、IP 破圈信号或大厂战略意图。`
+4. url 字段必须原封不动使用上面原始列表中的 url，严禁修改或编造任何链接。
+5. 自学习追踪池（new_watchlist_topics）：仅从 breaking_radar 中提取 1 到 3 个高规格二次元新作、中重度 RPG 或 3A 大作，每个必须同时提供英文官方名（en）和中文译名（cn）。
 6. 只输出纯 JSON 对象，不要输出任何额外解释，格式如下：
 {{
   "items": [
@@ -173,14 +188,16 @@ def main():
       "date": "{TODAY}",
       "category": "breaking_radar",
       "region": "全球 / 日韩 / 欧美 / 沙特与阿联酋",
-      "game": "游戏名或厂商名",
+      "game": "女神异闻录6（Persona 6）",
       "title": "一句话中文具体事实标题",
-      "summary": "2 句话以内的中文核心事实摘要",
+      "summary": "ATLUS 在 TGA 2026 正式首曝《女神异闻录6》（Persona 6）先导预告。💡 洞察：作为日式潮酷 RPG 标杆，其新作动向将直接影响未来两年二次元都市题材的美术与叙事风向标。",
       "url": "必须与原始列表完全一致的 https:// 链接",
       "source_name": "来源媒体或官网名称"
     }}
   ],
-  "new_watchlist_topics": ["Example Game Name"]
+  "new_watchlist_topics": [
+    {{"en": "Persona 6", "cn": "女神异闻录6"}}
+  ]
 }}
 """
 
@@ -188,24 +205,32 @@ def main():
     response = client.chat.completions.create(
         model="deepseek-chat",
         messages=[
-            {"role": "system", "content": "你是一个专注于二次元与中重度 3A/跨端大作的全球游戏行业情报主编，严格过滤休闲和独立小品游戏，只输出合法的 JSON 对象。"},
+            {"role": "system", "content": "你是一个专注于二次元与中重度 3A/跨端大作的全球游戏行业战略分析师，擅长提炼商业洞察，所有海外游戏必配中文译名，只输出合法的 JSON 对象。"},
             {"role": "user", "content": prompt},
         ],
-        temperature=0.2,
+        temperature=0.25,
     )
 
     parsed = extract_json_object(response.choices[0].message.content)
     new_items = parsed.get("items", [])
     new_topics = parsed.get("new_watchlist_topics", [])
 
-    # 更新 AI 自学习追踪池（去重，最多保留 8 个最活跃词）
+    # 更新 AI 自学习追踪池（支持中英双语展示，去重，最多保留 8 个）
     existing_topics_lower = {x["topic"].lower() for x in watchlist}
     for t in new_topics:
-        if isinstance(t, str) and 2 <= len(t.strip()) <= 40:
-            clean_t = t.strip()
-            if clean_t.lower() not in existing_topics_lower:
-                watchlist.insert(0, {"topic": clean_t, "added_at": TODAY})
-                existing_topics_lower.add(clean_t.lower())
+        if isinstance(t, dict) and t.get("en"):
+            clean_en = str(t["en"]).strip()
+            clean_cn = str(t.get("cn") or "").strip()
+        elif isinstance(t, str):
+            clean_en = t.strip()
+            clean_cn = ""
+        else:
+            continue
+
+        if 2 <= len(clean_en) <= 45 and clean_en.lower() not in existing_topics_lower:
+            watchlist.insert(0, {"topic": clean_en, "cn": clean_cn, "added_at": TODAY})
+            existing_topics_lower.add(clean_en.lower())
+
     watchlist = watchlist[:8]
     save_watchlist(watchlist)
 
@@ -236,7 +261,7 @@ def main():
 
     existing_items.sort(key=lambda x: x.get("date", ""), reverse=True)
     data["updated_at"] = TODAY
-    data["watchlist"] = [x["topic"] for x in watchlist]
+    data["watchlist"] = format_watchlist_display(watchlist)
     data["items"] = existing_items
 
     with open(FILE_PATH, "w", encoding="utf-8") as f:
