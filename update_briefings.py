@@ -213,4 +213,88 @@ def main():
       "id": "简短英文唯一标识-{TODAY}",
       "date": "{TODAY}",
       "category": "breaking_radar",
-      "region": "全球 / 中国 / 日韩 / 欧美 /
+      "region": "全球 / 中国 / 日韩 / 欧美 / 沙特与阿联酋",
+      "game": "女神异闻录6（Persona 6）",
+      "title": "一句话中文具体事实标题",
+      "summary": "具体核心事实。💡 洞察：一句话点破商业价值或行业趋势。",
+      "url": "必须与原始列表完全一致的 https:// 链接",
+      "source_name": "来源媒体名称（如 触乐网 / 游戏葡萄 / Gematsu）"
+    }}
+  ],
+  "new_watchlist_topics": [
+    {{"en": "Persona 6", "cn": "女神异闻录6"}}
+  ]
+}}
+"""
+
+    client = OpenAI(api_key=deepseek_key, base_url="https://api.deepseek.com")
+    response = client.chat.completions.create(
+        model="deepseek-chat",
+        messages=[
+            {"role": "system", "content": "你是一个专注于二次元与中重度 3A/跨端大作的全球游戏行业战略分析师，兼顾商业洞察与游戏文化深度，所有海外游戏必配中文译名，只输出合法的 JSON 对象。"},
+            {"role": "user", "content": prompt},
+        ],
+        temperature=0.25,
+    )
+
+    parsed = extract_json_object(response.choices[0].message.content)
+    new_items = parsed.get("items", [])
+    new_topics = parsed.get("new_watchlist_topics", [])
+
+    # 更新 AI 自学习追踪池（支持中英双语展示，去重，最多保留 8 个）
+    existing_topics_lower = {x["topic"].lower() for x in watchlist}
+    for t in new_topics:
+        if isinstance(t, dict) and t.get("en"):
+            clean_en = str(t["en"]).strip()
+            clean_cn = str(t.get("cn") or "").strip()
+        elif isinstance(t, str):
+            clean_en = t.strip()
+            clean_cn = ""
+        else:
+            continue
+
+        if 2 <= len(clean_en) <= 45 and clean_en.lower() not in existing_topics_lower:
+            watchlist.insert(0, {"topic": clean_en, "cn": clean_cn, "added_at": TODAY})
+            existing_topics_lower.add(clean_en.lower())
+
+    watchlist = watchlist[:8]
+    save_watchlist(watchlist)
+
+    valid_new = [
+        item for item in new_items
+        if isinstance(item, dict)
+        and item.get("url") in allowed_urls
+        and item.get("title")
+    ]
+
+    if os.path.exists(FILE_PATH):
+        with open(FILE_PATH, "r", encoding="utf-8") as f:
+            data = json.load(f)
+    else:
+        data = {"updated_at": TODAY, "items": []}
+
+    existing_items = data.get("items", [])
+    seen_urls = {x.get("url") for x in existing_items}
+    seen_ids = {x.get("id") for x in existing_items}
+
+    added = 0
+    for item in valid_new:
+        if item["url"] not in seen_urls and item.get("id") not in seen_ids:
+            existing_items.insert(0, item)
+            seen_urls.add(item["url"])
+            seen_ids.add(item["id"])
+            added += 1
+
+    existing_items.sort(key=lambda x: x.get("date", ""), reverse=True)
+    data["updated_at"] = TODAY
+    data["watchlist"] = format_watchlist_display(watchlist)
+    data["items"] = existing_items
+
+    with open(FILE_PATH, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
+
+    print(f"更新完成：原始结果 {len(raw_results)} 条，新增入库 {added} 条，当前动态追踪词：{data['watchlist']}")
+
+
+if __name__ == "__main__":
+    main()
