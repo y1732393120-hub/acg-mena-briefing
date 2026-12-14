@@ -2,6 +2,270 @@
   "updated_at": "2026-12-14",
   "items": [
     {
+      "id": "infinity-nikki-code-2026-12-14",
+      "date": "2026-12-14",
+      "category": "game_update",
+      "region": "中国",
+      "game": "无限暖暖",
+      "title": "《无限暖暖》发布 Nikki 专属印象内容，兑换码「致独一无二的暖暖」送 100 钻石",
+      "summary": "《无限暖暖》官方发布 Nikki 专属印象内容，以 Nonconformity、Imaginative、Kindhearted、Knowledgeable、Infinity 五个关键词诠释角色内涵。同步发放兑换码「致独一无二的暖暖」，福利为钻石 ×100，生效时间为 2026 年 12 月 4 日 12:00 至 12 月 31 日 23:59（UTC+8），玩家需在获得美鸭梨后于游戏内设置-其他-兑换码处使用。💡 洞察：以角色人格化叙事配合小额钻石兑换码，是叠纸维系女性向用户情感连接与日活的高性价比运营手段，也为 2.11 版本后的长草期提供轻量留存抓手。",
+      "url": "https://news.17173.com/content/12072026/200929953.shtml",
+      "source_name": "17173",
+      "sources": [
+        {
+          "name": "17173",
+          "url": "https://news.17173.com/content/12072026/200929953.shtml"
+        }
+      ]
+    },
+    {
+      "id": "genshin-7-2-2026-12-14",
+      "date": "2026-12-14",
+      "category": "game_update",
+      "region": "中国",
+      "game": "原神",
+      "title": "《原神》7.2 版本「坏灭肇始之时」11 月 4 日上线后持续拉动付费，42 天版本周期稳定收入回升",
+      "summary": "《原神》7.2 版本「坏灭肇始之时」于 11 月 4 日上线，推出新角色、主线剧情及探索区域。Sensor Tower 指出，自 2024 年底以来游戏在中国大陆市场保持约 42 天的大版本更新周期，收入随版本更新呈现周期性回升，11 月中国大陆 App Store 收入实现显著增长。网易云游戏 iOS 客户端 3.0.54 版本（12 月 8 日）亦同步标注 7.2 版本上线信息。💡 洞察：稳定的 42 天版本节奏将角色与剧情长期积累转化为持续付费需求，是《原神》穿越生命周期维持基本盘的核心运营范式。",
+      "url": "https://www.ithome.com/1/038/831.htm",
+      "source_name": "IT之家",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/038/831.htm"
+        },
+        {
+          "name": "网易云游戏",
+          "url": "https://www.yuduo.cn/app/wangyiyunyouxi/apple"
+        },
+        {
+          "name": "Genshin Impact Wiki",
+          "url": "https://genshin-impact.fandom.com/wiki/Ley_Line_Overflow/2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "hsr-4-8-zzz-collab-2026-12-14",
+      "date": "2026-12-14",
+      "category": "game_update",
+      "region": "中国",
+      "game": "崩坏：星穹铁道",
+      "title": "《崩坏：星穹铁道》4.8 版本 12 月 23 日联动《绝区零》，登录免费送限定五星耀嘉音",
+      "summary": "《崩坏：星穹铁道》4.8 版本将于 12 月 23 日上线，与《绝区零》展开联动。版本期间登录即可免费领取限定五星角色耀嘉音及养成材料，艾莲与耀嘉音跃迁活动同步开启，对应限定五星光锥「雨天不换班」「如她般闪耀」登场。卡池第一期复刻知更鸟·夏日与光锥「高歌」，第二期复刻砂金·浪花与光锥「夏日冲浪」。活动含联动玩法「『嗯呐』阿卡迪亚交响曲！」与「收容从掷骰开始」，签到送宠物「伊欧斯」，商店上架瑶光新衣装「流光」等。前瞻还透露 5.0 版本将前往「无名之地」，并与《最终幻想 7 重制版》系列于 2027 年 Q3 联动（TGA 已公布蒂法并肩作战预告）。💡 洞察：米哈游首次以「星铁×绝区零」内部 IP 联动+免费送限定五星的组合拳拉新促活，同时借 FF7 联动向全球 JRPG 用户破圈，是二次元内部生态协同与外部 IP 借力的双重实验。",
+      "url": "https://news.18183.com/yxxw/202612/9247098.html",
+      "source_name": "18183",
+      "sources": [
+        {
+          "name": "18183",
+          "url": "https://news.18183.com/yxxw/202612/9247098.html"
+        },
+        {
+          "name": "Noisy Pixel",
+          "url": "https://noisypixel.net/honkai-star-rail-version-4-8-zenless-zone-zero-collaboration-free-astra-yao"
+        }
+      ]
+    },
+    {
+      "id": "wuthering-waves-4-0-2026-12-14",
+      "date": "2026-12-14",
+      "category": "game_update",
+      "region": "中国",
+      "game": "鸣潮",
+      "title": "《鸣潮》4.0 版本 12 月 22 日上线，12 月 14-21 日声骸双倍掉落预热",
+      "summary": "《鸣潮》4.0 版本定档 2026 年 12 月 22 日（UTC+8），上线前最后一周（12 月 14 日 04:00 至 12 月 21 日 03:59 服务器时间）开启「Chord Cleansing」限时声骸双倍掉落活动，玩家消耗结晶波片挑战 Tacet Suppression 每日最多 3 次双倍奖励，需联觉等级 19 级。4.0 前瞻直播已公布新地图布法罗山脉、新载具隧铠、新角色安娜/露希尔及赛博朋克联动返场，并送出 10 抽+800 星声等福利。💡 洞察：版本末期双倍掉落是标准的留存托底手段，4.0 作为年度篇章承载新联邦世界观扩张与联动返场，是库洛冲击年末流水与拉新的关键一役。",
+      "url": "https://www.animonlifeofficial.com/animon-hub/wuthering-waves-chord-cleansing-echo-double-drop-december-2026",
+      "source_name": "Animon Life Official",
+      "sources": [
+        {
+          "name": "Animon Life Official",
+          "url": "https://www.animonlifeofficial.com/animon-hub/wuthering-waves-chord-cleansing-echo-double-drop-december-2026"
+        },
+        {
+          "name": "TapTap",
+          "url": "https://www.taptap.cn/moment/880564413256435992?group_id=330015"
+        },
+        {
+          "name": "哔哩哔哩",
+          "url": "https://www.bilibili.com/video/BV1rxCjzrEvk"
+        }
+      ]
+    },
+    {
+      "id": "silver-palace-launch-2026-12-14",
+      "date": "2026-12-14",
+      "category": "upcoming_acg",
+      "region": "全球",
+      "game": "白银之城（Silver Palace）",
+      "title": "《白银之城》12 月 14 日全球上线，首发卡池灰姑娘，兑换码 SILVERPALACE1214 同步生效",
+      "summary": "Elementa Games 开发的《白银之城》于 2026 年 12 月 14 日 11:00（UTC+8）全球上线，登陆 PC（官方客户端与 Epic Games Store）、iOS、Android 与 PS5，预下载已开放。服务器分为美洲、亚洲、欧洲及港澳台，数据不互通；存储需求 PC 115GB、iOS 40GB、Android 35GB、PS5 75GB。预注册奖励含 4 星角色 Cordelia | Delinquent、模拟射击 ×20、盎司 ×80,000 等。首发限定 5 星角色灰姑娘（Outlaw 职业）卡池「蚂蚁的复仇」持续至 2027 年 1 月 4 日，后续 Red Rose（1 月 4 日）、Bunsen（1 月 25 日）接档。兑换码 SILVERPALACE1214 于 12 月 14 日生效、12 月 21 日 23:59（UTC+8）过期。💡 洞察：年末档期硬刚《鸣潮》4.0 与《原神》7.2，新游以高规格 PC 端容量与 PS5 同步发行锚定中重度用户，首发卡池节奏紧凑，考验长线留存与付费转化。",
+      "url": "https://www.animonlifeofficial.com/animon-hub/silver-palace-launch-faq-servers-download-size-rewards",
+      "source_name": "Animon Life Official",
+      "sources": [
+        {
+          "name": "Animon Life Official",
+          "url": "https://www.animonlifeofficial.com/animon-hub/silver-palace-launch-faq-servers-download-size-rewards"
+        },
+        {
+          "name": "LDShop",
+          "url": "https://www.ldshop.gg/blog/silver-palace/silver-palace-codes.html"
+        },
+        {
+          "name": "Animon Life Official",
+          "url": "https://www.animonlifeofficial.com/animon-hub/silver-palace-version-calendar-red-rose-bunsen-banners"
+        }
+      ]
+    },
+    {
+      "id": "ananta-release-2027-2026-12-14",
+      "date": "2026-12-14",
+      "category": "upcoming_acg",
+      "region": "中国",
+      "game": "无限大（ANANTA）",
+      "title": "网易都市开放世界 RPG《无限大》定档 2027 年 1 月 15 日，预约量突破 2500 万",
+      "summary": "网易 Naked Rain 工作室开发的都市开放世界 RPG《无限大》确认将于 2027 年 1 月 15 日全球上线，登陆 PS5、PC（含 Steam）、iOS 与 Android，免费游玩。TGA 期间公布的 8 分钟实机预告首次展示女主角昭昭、重霄与 Nova 两座城市、武术战斗系统及多角色切换玩法。官方强调游戏不设角色抽卡，所有角色通过剧情解锁，预约量已突破 2500 万，达 3500 万将全员赠送免费时装。💡 洞察：「无角色抽卡+都市开放世界」是对二次元 gacha 商业模式的正面挑战，若跑通将倒逼赛道从卡池驱动转向内容驱动，对米哈游、库洛等构成结构性威胁。",
+      "url": "https://www.ldshop.gg/blog/ananta/ananta-release-date.html",
+      "source_name": "LDShop",
+      "sources": [
+        {
+          "name": "LDShop",
+          "url": "https://www.ldshop.gg/blog/ananta/ananta-release-date.html"
+        },
+        {
+          "name": "Instagram",
+          "url": "https://www.instagram.com/reel/DgqK8bLh6Dx"
+        },
+        {
+          "name": "YouTube（Launchpad）",
+          "url": "https://www.youtube.com/watch?v=9GOf_fNQfKo"
+        }
+      ]
+    },
+    {
+      "id": "clash-royale-4-9b-2026-12-14",
+      "date": "2026-12-14",
+      "category": "global_market",
+      "region": "欧美",
+      "game": "皇室战争（Clash Royale）",
+      "title": "《皇室战争》累计收入达 49 亿美元，2016 年上线 10 个月即入账 8.62 亿美元",
+      "summary": "据 Sensor Tower 与 AppMagic 数据复盘，《皇室战争》累计收入已达 49 亿美元。AppMagic 统计其 2016 年上线 10 个月收入 8.624 亿美元；Sensor Tower 统计其上线 12 个月内突破 10 亿美元，约为《部落冲突》同期速度的 5 倍。2017 年 Sensor Tower 计 9.527 亿美元、AppMagic 计 9.403 亿美元。Supercell 2016 年总收入约 23 亿美元。💡 洞察：Supercell 以极简竞技玩法+高频赛季内容构建了长线印钞机模型，其「轻玩法、重运营」路径仍是全球中度竞技手游的标杆范式。",
+      "url": "https://www.youtube.com/watch?v=ClgMaen0uyA",
+      "source_name": "YouTube",
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=ClgMaen0uyA"
+        }
+      ]
+    },
+    {
+      "id": "sensor-tower-global-top10-nov-2026-12-14",
+      "date": "2026-12-14",
+      "category": "global_market",
+      "region": "全球",
+      "game": "2026 年 11 月全球手游收入与下载量 TOP10（Sensor Tower）",
+      "title": "Sensor Tower：11 月全球手游收入榜 ROBLOX 蝉联榜首，《Gossip Harbor》升至第二",
+      "summary": "Sensor Tower 公布 2026 年 11 月全球手游收入与下载量 TOP10。《ROBLOX》继续稳居全球收入榜榜首，平台内《NFL Universe Football》动漫风格内容、《Dandy's World》1.0 版本及感恩节社区共建活动持续拉动参与与付费；《Gossip Harbor》升至第 2 名，凭借恐龙乐园、圣诞卡牌收集与胡桃夹子主题活动分阶段上线带动付费；《MONOPOLY GO!》《Royal Match》《王者荣耀》分列第 3 至第 5。下载榜方面，《Joshi ji – Open World Car Game》《Amochiroom Puzzle: Room Sort》《Projeto Grau 2》《Steal Eggs: Monster Escape》位列第 7 至第 10。💡 洞察：成熟头部产品靠大型更新与跨界联动维持兴趣，新兴产品则以低门槛、本地化题材在新兴市场扩张，全球手游市场呈现「头部固化+长尾本地化」的双轨格局。",
+      "url": "https://www.199it.com/archives/1868293.html",
+      "source_name": "199IT",
+      "sources": [
+        {
+          "name": "199IT",
+          "url": "https://www.199it.com/archives/1868293.html"
+        }
+      ]
+    },
+    {
+      "id": "sensor-tower-cn-nov-2026-12-14",
+      "date": "2026-12-14",
+      "category": "global_market",
+      "region": "中国",
+      "game": "中国手游发行商 11 月全球收入榜（Sensor Tower）",
+      "title": "Sensor Tower：11 月 35 家中国厂商合计吸金 19 亿美元，米哈游环比增 78%、鹰角增 81%",
+      "summary": "Sensor Tower 数据显示，2026 年 11 月共 35 家中国手游发行商入围全球收入榜 TOP 100，合计收入约 19 亿美元，占全球 TOP 100 的 39.5%。腾讯、点点互动、柠檬微趣、网易稳居前四；腾讯环比增 5%，《胜利女神：妮姬》四周年庆收入环比增约 180% 并登顶全球 RPG 手游收入榜，《三角洲行动》「微光」赛季叠加《影之刃零》联动使移动端收入于 11 月 4-5 日环比飙升 245%/124% 并登顶全球手游畅销总榜。米哈游因《崩坏：星穹铁道》4.7 版本「此刻，将群星付之一笑」新限定五星「星神·阿哈」上线，单日收入创年内第二高，11 月全球手游收入环比增 78%；鹰角网络因《明日方舟》11 月 1 日「时间啊，向前！」限定干员塔露拉活动，收入环比增 81%。💡 洞察：头部厂商增长高度依赖「版本更新+限定卡池+跨界联动」的三板斧，节日运营与 IP 联动已成为中国厂商全球收入脉冲式增长的核心引擎。",
+      "url": "https://www.ithome.com/1/038/831.htm",
+      "source_name": "IT之家",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/038/831.htm"
+        },
+        {
+          "name": "东方财富网",
+          "url": "https://caifuhao.eastmoney.com/news/20261210113624362621440"
+        },
+        {
+          "name": "凤凰网",
+          "url": "https://tech.ifeng.com/c/8yh4dXXMkbT"
+        }
+      ]
+    },
+    {
+      "id": "exodus-demo-2026-12-14",
+      "date": "2026-12-14",
+      "category": "breaking_radar",
+      "region": "欧美",
+      "game": "出埃及记（Exodus）",
+      "title": "前 BioWare 团队科幻 RPG《出埃及记》Demo 现已可玩，填补《质量效应 5》取消后的市场真空",
+      "summary": "由前 BioWare 开发者组建的 Archetype Entertainment 宣布，类《质量效应》科幻 RPG《出埃及记》Demo 现已开放试玩。团队公开表示 BioWare 关闭及《质量效应 5》取消虽令人遗憾，但为《出埃及记》创造了填补市场空白的机遇。💡 洞察：BioWare 衰退留下的科幻叙事 RPG 真空正被前核心成员承接，若 Demo 口碑转化顺利，有望在 2027 年窗口抢占硬核科幻 RPG 用户心智。",
+      "url": "https://www.eurogamer.net/exodus-demo-released-mass-effect-sci-fi-rpg",
+      "source_name": "Eurogamer",
+      "sources": [
+        {
+          "name": "Eurogamer",
+          "url": "https://www.eurogamer.net/exodus-demo-released-mass-effect-sci-fi-rpg"
+        }
+      ]
+    },
+    {
+      "id": "armored-core-prisoners-vigil-2026-12-14",
+      "date": "2026-12-14",
+      "category": "breaking_radar",
+      "region": "日韩",
+      "game": "装甲核心：囚徒的守夜（Armored Core: Prisoner's Vigil）",
+      "title": "FromSoftware 公布系列最大规模新作《装甲核心：囚徒的守夜》，2027 年多平台发售",
+      "summary": "FromSoftware 在 TGA 2026 正式公布《装甲核心：囚徒的守夜》，定档 2027 年登陆 PS5、Xbox Series X/S 与 PC。官方称其为系列史上规模最大的一作，玩家可深度组装定制机甲执行高强度任务，并首次支持跨平台联机合作、PvP 对战与机甲设计共享。剧情围绕政府与平民派系争夺人造太阳展开，玩家扮演政府监狱部队成员被迫上前线。💡 洞察：在《暮血》为 Switch 2 独占的背景下，本作是 FromSoftware 面向全平台的核心单机产品，跨平台联机与设计共享将显著拉长产品生命周期，进一步巩固其硬核动作赛道统治力。",
+      "url": "https://www.gematsu.com/2026/12/armored-core-prisoners-vigil-announced-for-ps5-xbox-series-and-pc",
+      "source_name": "Gematsu",
+      "sources": [
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/armored-core-prisoners-vigil-announced-for-ps5-xbox-series-and-pc"
+        },
+        {
+          "name": "Game Watcher",
+          "url": "https://www.gamewatcher.com/armored-core-prisoners-vigil-reveal"
+        },
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/armored-core-prisoners-vigil-is-the-next-fromsoftware-game-on-ps5"
+        }
+      ]
+    },
+    {
+      "id": "tga2026-recap-2026-12-14",
+      "date": "2026-12-14",
+      "category": "breaking_radar",
+      "region": "全球",
+      "game": "TGA 2026 年度游戏颁奖典礼（The Game Awards 2026）",
+      "title": "TGA 2026 落幕：GTA 6 六项大奖领跑，超 20 款新作首曝",
+      "summary": "2026 年 TGA 颁奖典礼于 12 月 10 日在洛杉矶 Peacock Theater 举行，《侠盗猎车手 VI》斩获年度游戏、最佳游戏指导等六项大奖成最大赢家。整场发布会节奏获媒体好评，共曝光《王国之心 4》新世界（疯狂动物城、幽灵公馆）、《小龙斯派罗：彼岸之境》2027 年 4 月 2 日发售、《装甲核心：囚徒的守夜》2027 年推出、《生化奇兵》新作《Memento Mori》与初代重制版、KOTOR 重制、辛普森：横冲直撞重制、Injustice 3（2027 年 4 月）、Persona 6 音乐预告、生化危机 Veronica（2027 年秋）等重磅内容。💡 洞察：TGA 已从颁奖礼彻底转型为全球最大游戏宣发窗口，2027 年产品管线密集度创近年新高，主机与 PC 3A 赛道将迎来新一轮军备竞赛。",
+      "url": "https://www.polygon.com/the-game-awards-2026-biggest-reveals-trailers-announcements",
+      "source_name": "Polygon",
+      "sources": [
+        {
+          "name": "Polygon",
+          "url": "https://www.polygon.com/the-game-awards-2026-biggest-reveals-trailers-announcements"
+        },
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/that-was-the-best-game-awards-ever-2001007453"
+        },
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/features/round-up-what-was-announced-at-the-game-awards-2026"
+        }
+      ]
+    },
+    {
       "id": "epic-seven-psyche-update-2026-12-14",
       "date": "2026-12-14",
       "category": "game_update",
@@ -10,7 +274,13 @@
       "title": "《第七史诗》12月10日上线新英雄Psyche，兑换码更新",
       "summary": "《第七史诗》于2026年12月10日推出新英雄Psyche，同步发布新兑换码，并提醒玩家合理分配天空石、优先培养安洁莉卡·蒙莫朗西等新手向英雄。💡 洞察：老牌二次元手游通过高频新英雄和兑换码维持核心用户活跃，但攻略导向的运营侧重点显示其拉新乏力，依赖存量用户精细化运营。",
       "url": "https://setsunaepic.com/epic-seven-codes",
-      "source_name": "SetsunaEpic"
+      "source_name": "SetsunaEpic",
+      "sources": [
+        {
+          "name": "SetsunaEpic",
+          "url": "https://setsunaepic.com/epic-seven-codes"
+        }
+      ]
     },
     {
       "id": "nte-1-6-livestream-codes-2026-12-14",
@@ -21,29 +291,13 @@
       "title": "《异环》1.6版本直播兑换码汇总，12月更新内容前瞻",
       "summary": "LDShop汇总《异环》1.6版本直播兑换码及获取渠道，提醒玩家关注官方直播、社媒和游戏内活动以获取限时奖励。💡 洞察：1.6版本是《异环》上线后的关键中期更新，兑换码营销反映其仍处用户拉新与留存并重阶段，版本内容质量将决定能否突破二次元开放世界第二梯队。",
       "url": "https://www.ldshop.gg/blog/nte/nte-codes.html",
-      "source_name": "LDShop"
-    },
-    {
-      "id": "genshin-7-2-phase1-2026-12-14",
-      "date": "2026-12-14",
-      "category": "game_update",
-      "region": "中国",
-      "game": "原神",
-      "title": "《原神》7.2版本第一阶段今日开启，地脉移涌活动结束",
-      "summary": "《原神》7.2版本第一阶段于2026年12月14日开启，地脉移涌活动（12月7日-14日）同日结束，玩家每日可获3次双倍地脉奖励。💡 洞察：7.2版本作为年末重要更新，地脉移涌等减负活动旨在拉升版本初期日活，为后续卡池和新地图内容做用户蓄水。",
-      "url": "https://genshin-impact.fandom.com/wiki/Ley_Line_Overflow/2026-12-07",
-      "source_name": "Genshin Impact Wiki"
-    },
-    {
-      "id": "ananta-pre-launch-2026-12-14",
-      "date": "2026-12-14",
-      "category": "upcoming_acg",
-      "region": "中国",
-      "game": "安南塔（Ananta）",
-      "title": "《安南塔》1月15日上线前情报汇总：战斗、抽卡与地图规模",
-      "summary": "视频汇总《安南塔》1月15日上线前的所有预告信息，涵盖战斗机制、抽卡模式、地图大小及角色自定义技能与战斗风格。💡 洞察：作为2027年初最受期待的二次元开放世界之一，其“非角色抽卡”传闻若属实将颠覆赛道商业模式，上线表现将检验玩家对减负设计的真实付费意愿。",
-      "url": "https://www.youtube.com/watch?v=9GOf_fNQfKo",
-      "source_name": "YouTube（Launchpad）"
+      "source_name": "LDShop",
+      "sources": [
+        {
+          "name": "LDShop",
+          "url": "https://www.ldshop.gg/blog/nte/nte-codes.html"
+        }
+      ]
     },
     {
       "id": "sensor-tower-nov-2026-china-2026-12-14",
@@ -54,7 +308,13 @@
       "title": "Sensor Tower 11月榜：35家中国厂商吸金19亿美元，占百强39.5%",
       "summary": "Sensor Tower 2026年11月全球手游发行商收入榜显示，35家中国厂商合计收入19亿美元，占百强总收入39.5%，腾讯蝉联榜首；《胜利女神：妮姬》海外四周年收入环比暴涨180%。💡 洞察：中国厂商在SLG、合成和头部二次元赛道持续统治，但增长愈发依赖版本大更新驱动，存量竞争下内容运营能力成为分水岭。",
       "url": "https://x.com/huang74541934/status/2130905601664241906",
-      "source_name": "Sensor Tower（隔壁老黄 X）"
+      "source_name": "Sensor Tower（隔壁老黄 X）",
+      "sources": [
+        {
+          "name": "Sensor Tower（隔壁老黄 X）",
+          "url": "https://x.com/huang74541934/status/2130905601664241906"
+        }
+      ]
     },
     {
       "id": "tencent-global-publishing-review-2026-12-14",
@@ -65,7 +325,13 @@
       "title": "罗斯基复盘腾讯游戏出海二十年：从代理到Level Infinite生态",
       "summary": "罗斯基撰文复盘腾讯游戏出海历程，指出其从代理海外端游起步，经《PUBG Mobile》深度区域适配转折，2021年推出Level Infinite品牌，现以《影之刃零》等跨平台精品尝试东方叙事输出。💡 洞察：腾讯出海已从流量买量升级为“自研+本地化+赛事+投资”生态协同，但3A级文化输出产品仍处早期，需验证全球品牌溢价能力。",
       "url": "https://www.zhihu.com/pin/2114464414195790099",
-      "source_name": "罗斯基（知乎）"
+      "source_name": "罗斯基（知乎）",
+      "sources": [
+        {
+          "name": "罗斯基（知乎）",
+          "url": "https://www.zhihu.com/pin/2114464414195790099"
+        }
+      ]
     },
     {
       "id": "netease-infinite-train-2026-12-14",
@@ -76,7 +342,13 @@
       "title": "网易首曝无限流微恐新游《代号：无限列车》，用游戏给游戏预热",
       "summary": "网易公布无限流微恐新作《代号：无限列车》，以“用游戏给游戏预热”的营销方式引发关注，切入微恐赛道并补齐产品矩阵。💡 洞察：微恐品类用户破圈（《超自然行动组》月流水数亿、女性用户占60%-70%），网易以“无限流”差异化卡位，有望在腾讯多线布局中错位发育。",
       "url": "https://youxichaguan.com/archives/225942",
-      "source_name": "游戏茶馆"
+      "source_name": "游戏茶馆",
+      "sources": [
+        {
+          "name": "游戏茶馆",
+          "url": "https://youxichaguan.com/archives/225942"
+        }
+      ]
     },
     {
       "id": "rewinding-cadence-reveal-2026-12-14",
@@ -87,7 +359,17 @@
       "title": "腾讯系Saroasis Studios公布时间循环开放世界RPG《回溯旋律》",
       "summary": "Saroasis Studios（Proxima Beta/腾讯）在TGA 2026公布《回溯旋律》，一款时间循环题材的开放世界动漫风动作RPG，将登陆PC和移动端，已开启全球预注册。💡 洞察：腾讯通过海外子品牌持续加码二次元开放世界，时间循环+骰子决策的差异化设计试图在红海中突围，但需验证其长线内容产能。",
       "url": "https://www.ign.com/videos/rewinding-cadence-official-global-reveal-trailer",
-      "source_name": "IGN"
+      "source_name": "IGN",
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/videos/rewinding-cadence-official-global-reveal-trailer"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/rewinding-cadence-global-reveal-trailer-beta-test"
+        }
+      ]
     },
     {
       "id": "dawnfire-announcement-2026-12-14",
@@ -98,7 +380,13 @@
       "title": "动作冒险RPG《黎明之火》公布，2027年登陆全平台",
       "summary": "《黎明之火》在TGA 2026上公布，是一款支持单人及最多三人合作的奇幻动作冒险RPG，2027年登陆PC、PS5、Xbox Series和Switch 2。💡 洞察：中小团队以合作ARPG切入跨平台市场，试图填补《原神》与《暗黑破坏神》之间的轻度共斗空白，但需面对拥挤的刷宝赛道竞争。",
       "url": "https://www.ign.com/videos/dawnfire-official-announcement-trailer-the-game-awards-2026",
-      "source_name": "IGN"
+      "source_name": "IGN",
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/videos/dawnfire-official-announcement-trailer-the-game-awards-2026"
+        }
+      ]
     },
     {
       "id": "ghost-of-tsushima-anime-trailer-2026-12-14",
@@ -109,7 +397,13 @@
       "title": "《对马岛之魂：传奇》动画首曝预告，2028年上线Crunchyroll",
       "summary": "Crunchyroll发布《对马岛之魂：传奇》动画改编首支预告，由Kamikaze Douga制作，定于2028年播出，风格血腥暴力。💡 洞察：索尼加速第一方游戏IP跨媒介开发，动画化选择多人模式“传奇”而非主线，意在低成本试水并延长IP生命周期，为游戏续作或衍生铺路。",
       "url": "https://www.gamespot.com/articles/ghost-of-tsushima-anime-gets-first-trailer-and-it-looks-gruesome/",
-      "source_name": "GameSpot"
+      "source_name": "GameSpot",
+      "sources": [
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/ghost-of-tsushima-anime-gets-first-trailer-and-it-looks-gruesome/"
+        }
+      ]
     },
     {
       "id": "duskbloods-release-date-2026-12-14",
@@ -120,7 +414,17 @@
       "title": "FromSoftware《暮血》定档2027年3月18日，Switch 2独占",
       "summary": "FromSoftware的PvPvE多人游戏《暮血》在TGA 2026上宣布将于2027年3月18日发售，为Nintendo Switch 2独占，原定2026年延期。💡 洞察：该作是Switch 2早期独占阵容的关键筹码，FromSoftware首次涉足PvPvE赛道，若成功将开辟全新增长曲线并强化任天堂平台硬核吸引力。",
       "url": "https://fextralife.com/everything-announced-at-the-game-awards-2026",
-      "source_name": "Fextralife"
+      "source_name": "Fextralife",
+      "sources": [
+        {
+          "name": "Fextralife",
+          "url": "https://fextralife.com/everything-announced-at-the-game-awards-2026"
+        },
+        {
+          "name": "Best Buy Blog",
+          "url": "https://blog.bestbuy.ca/video-games/the-game-awards-2026"
+        }
+      ]
     },
     {
       "id": "persona-6-tga-teaser-2026-12-14",
@@ -131,18 +435,17 @@
       "title": "《女神异闻录6》TGA 2026新预告公布，主角设计正式揭晓",
       "summary": "Atlus在TGA 2026上通过30周年管弦乐表演后发布了《女神异闻录6》的新预告片，正式展示了主角设计，与5月泄露的概念图一致。💡 洞察：Atlus采用“挤牙膏”式营销持续拉高期待，但预告信息量极少，反映其依赖系列品牌惯性而非实机内容驱动热度，需警惕玩家耐心消耗。",
       "url": "https://www.polygon.com/persona-6-trailer-tga-2026-protagonist-setting-cast",
-      "source_name": "Polygon"
-    },
-    {
-      "id": "armored-core-prisoners-vigil-2026-12-14",
-      "date": "2026-12-14",
-      "category": "breaking_radar",
-      "region": "日韩",
-      "game": "装甲核心：囚徒的守夜（Armored Core: Prisoner's Vigil）",
-      "title": "FromSoftware 公布《装甲核心：囚徒的守夜》，2027 年发售并首度支持跨平台联机",
-      "summary": "FromSoftware 在 TGA 2026 公布《装甲核心：囚徒的守夜》（Armored Core: Prisoner's Vigil），将于 2027 年登陆 PS5、Xbox Series X|S 与 PC，并首次为该系列引入跨平台合作模式。💡 洞察：硬核机甲 IP 加入跨平台联机，显示 FromSoftware 在保持核心难度调性的同时，正主动扩大用户盘子，试图将《装甲核心》打造成与《艾尔登法环》并行的第二增长曲线。",
-      "url": "https://accountshark.net/blog/the-game-awards-2026-winners-announcements-gta-6-game-of-the-year-bioshock-witcher-4",
-      "source_name": "AccountShark"
+      "source_name": "Polygon",
+      "sources": [
+        {
+          "name": "Polygon",
+          "url": "https://www.polygon.com/persona-6-trailer-tga-2026-protagonist-setting-cast"
+        },
+        {
+          "name": "Persona Central",
+          "url": "https://personacentral.com/p6-orchestral-tga-performance"
+        }
+      ]
     },
     {
       "id": "bioshock-return-tga-2026-12-14",
@@ -153,7 +456,13 @@
       "title": "《生化奇兵》重制版与全新项目《生化奇兵：纪念》在 TGA 2026 双线公布",
       "summary": "TGA 2026 正式揭晓《生化奇兵》重制版（BioShock Remake）与全新项目《生化奇兵：纪念》（BioShock: Memento Mori），后者为系列全新叙事作品。💡 洞察：2K 以“重制+新作”双线重启这一叙事驱动型 FPS 标杆 IP，意在填补沉浸式模拟射击赛道的空白，并测试经典 IP 在当代玩家群体中的商业号召力。",
       "url": "https://www.facebook.com/groups/512769024347350/posts/1316156697341908",
-      "source_name": "GAME PULSE"
+      "source_name": "GAME PULSE",
+      "sources": [
+        {
+          "name": "GAME PULSE",
+          "url": "https://www.facebook.com/groups/512769024347350/posts/1316156697341908"
+        }
+      ]
     },
     {
       "id": "witcher4-tga-trailer-2026-12-14",
@@ -164,18 +473,17 @@
       "title": "《巫师4》TGA 2026 新预告确认杰洛特回归，定档 2028 年",
       "summary": "CD Projekt Red 在 TGA 2026 放出《巫师4》（The Witcher 4）官方剧情预告，确认杰洛特回归并担任重要角色，Lady Gaga 将饰演主要角色，游戏定于 2028 年发售。💡 洞察：顶流 3A 续作绑定全球流行文化巨星，标志着 CDPR 试图将《巫师》IP 从游戏圈层推向更广泛的大众娱乐市场，也为 2028 年的 3A 档期竞争定下基调。",
       "url": "https://uk.news.yahoo.com/game-awards-2026-major-announcements-000000752.html",
-      "source_name": "Yahoo News UK"
-    },
-    {
-      "id": "persona6-tga-teaser-2026-12-14",
-      "date": "2026-12-14",
-      "category": "breaking_radar",
-      "region": "日韩",
-      "game": "女神异闻录6（Persona 6）",
-      "title": "ATLUS 在 TGA 2026 首曝《女神异闻录6》主角先导预告",
-      "summary": "ATLUS 在 TGA 2026 三十周年交响演出后正式放出《女神异闻录6》（Persona 6）先导预告，首次公开主角设计，确认登陆 PS5 与 Xbox Series X，下一波情报预计在 2027 年 3 月的 Persona Super Live 演唱会。💡 洞察：作为日式潮酷都市 RPG 的绝对标杆，P6 的正式亮相将重新定义未来两年二次元都市题材的美术与叙事风向，并可能带动 ATLUS 母公司世嘉的股价与跨媒体授权价值。",
-      "url": "https://personacentral.com/p6-orchestral-tga-performance",
-      "source_name": "Persona Central"
+      "source_name": "Yahoo News UK",
+      "sources": [
+        {
+          "name": "Yahoo News UK",
+          "url": "https://uk.news.yahoo.com/game-awards-2026-major-announcements-000000752.html"
+        },
+        {
+          "name": "Polygon",
+          "url": "https://www.polygon.com/the-game-awards-2026-biggest-reveals-trailers-announcements"
+        }
+      ]
     },
     {
       "id": "tga2026-sil-myrrha-reveal-2026-12-14",
@@ -186,7 +494,13 @@
       "title": "《奇娅》团队在 TGA 2026 公布新作《希尔·米拉的陨落》",
       "summary": "曾开发《奇娅》（Chants of Sennaar）的团队在 TGA 2026 公布新作《希尔·米拉的陨落》（The Fall of Sil Myrrha），包含巨人、飞艇与解谜元素。💡 洞察：以独特解谜叙事见长的独立团队转向更宏大的奇幻世界观，反映中型精品工作室在 3A 与独立之间寻找差异化生存空间的趋势。",
       "url": "https://www.getrekt.com/news/the-game-awards-2026-live-winners-reveals",
-      "source_name": "GetRekt"
+      "source_name": "GetRekt",
+      "sources": [
+        {
+          "name": "GetRekt",
+          "url": "https://www.getrekt.com/news/the-game-awards-2026-live-winners-reveals"
+        }
+      ]
     },
     {
       "id": "tga2026-switch2-lineup-2026-12-14",
@@ -197,7 +511,13 @@
       "title": "TGA 2026 公布大量 Switch 2 平台新作阵容",
       "summary": "TGA 2026 期间公布了多款登陆任天堂 Switch 2（Nintendo Switch 2）的新作与移植作品，涵盖多个类型。💡 洞察：Switch 2 在首个完整年末商战前密集曝光阵容，显示任天堂正加速构建次世代平台的内容护城河，对第三方跨端发行策略形成强吸引力。",
       "url": "https://www.youtube.com/watch?v=3A7m0X5dJcU",
-      "source_name": "YouTube"
+      "source_name": "YouTube",
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=3A7m0X5dJcU"
+        }
+      ]
     },
     {
       "id": "tga2026-gta6-goty-2026-12-14",
@@ -208,40 +528,13 @@
       "title": "《侠盗猎车手6》斩获 TGA 2026 年度游戏大奖",
       "summary": "在 TGA 2026 颁奖典礼上，《侠盗猎车手6》（Grand Theft Auto 6）如预期夺得年度游戏（GOTY）大奖，任天堂亦收获多个奖项。💡 洞察：GTA6 的 GOTY 加冕印证了其作为行业现象级产品的统治力，将极大抬高开放世界赛道的技术与内容门槛，并影响未来两年发行商的档期避让策略。",
       "url": "https://www.nintendolife.com/features/round-up-everything-announced-at-the-game-awards-2026-all-switch-2-reveals",
-      "source_name": "Nintendo Life"
-    },
-    {
-      "id": "tga2026-duskbloods-release-2026-12-14",
-      "date": "2026-12-14",
-      "category": "breaking_radar",
-      "region": "日韩",
-      "game": "黄昏血族（The Duskbloods）",
-      "title": "FromSoftware 新作《黄昏血族》公布发售日与 Switch 2 限定机",
-      "summary": "FromSoftware 在 TGA 2026 公布多人动作游戏《黄昏血族》（The Duskbloods）新预告与发售日期，支持最多 8 人在线对战，并推出 Switch 2 限定版主机。💡 洞察：这是 FromSoftware 首次深度切入多人 PvPvE 赛道，结合 Switch 2 独占限定机策略，显示其与任天堂的深度绑定及对跨端联机市场的战略试探。",
-      "url": "https://blog.bestbuy.ca/video-games/the-game-awards-2026",
-      "source_name": "Best Buy Blog"
-    },
-    {
-      "id": "tga2026-witcher4-reveal-2026-12-14",
-      "date": "2026-12-14",
-      "category": "breaking_radar",
-      "region": "欧美",
-      "game": "巫师4（The Witcher 4）",
-      "title": "TGA 2026 公布《巫师4》全新预告片",
-      "summary": "CD Projekt Red 在 TGA 2026 上发布了《巫师4》（The Witcher 4）的全新预告片，展示了更多剧情与画面细节。💡 洞察：作为波兰大厂的旗舰级 3A 开放世界 RPG，其持续曝光将巩固 CDPR 在叙事驱动型大作赛道的头部地位，并对同期竞品形成宣发挤压。",
-      "url": "https://www.polygon.com/the-game-awards-2026-biggest-reveals-trailers-announcements",
-      "source_name": "Polygon"
-    },
-    {
-      "id": "silver-palace-launch-2026-12-14",
-      "date": "2026-12-14",
-      "category": "upcoming_acg",
-      "region": "全球",
-      "game": "Silver Palace",
-      "title": "虚幻5开放世界动作RPG《Silver Palace》今日正式发售",
-      "summary": "《Silver Palace》于2026年12月14日发售，基于虚幻引擎5打造高精度二次元画面，融合开放世界探索、实时战斗、角色切换与QTE终结技。",
-      "url": "https://gamereleases.gg/2026/12/14/silver-palace",
-      "source_name": "GameReleases.gg"
+      "source_name": "Nintendo Life",
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/features/round-up-everything-announced-at-the-game-awards-2026-all-switch-2-reveals"
+        }
+      ]
     },
     {
       "id": "reverse-1999-4-0-2026-12-14",
@@ -252,18 +545,13 @@
       "title": "《重返未来：1999》4.0版本12月17日上线，聚焦亚瑟王传说",
       "summary": "4.0版本以亚瑟王与圆桌骑士为主题，带来新六星角色与新玩法模式，12月17日登陆PC与移动端。",
       "url": "https://www.ign.com/videos/reverse-1999-official-update-40-trailer",
-      "source_name": "IGN"
-    },
-    {
-      "id": "hsr-4-8-zzz-collab-2026-12-14",
-      "date": "2026-12-14",
-      "category": "game_update",
-      "region": "全球",
-      "game": "崩坏：星穹铁道",
-      "title": "《崩坏：星穹铁道》4.8版本12月23日上线，联动《绝区零》送免费Astra Yao",
-      "summary": "4.8版本「Traveler from the Film Reel」将于12月23日登陆PC/PS5/iOS/Android，引入《绝区零》的Ellen Joe与Astra Yao作为可玩角色，并伴随新剧情与活动奖励。",
-      "url": "https://noisypixel.net/honkai-star-rail-version-4-8-zenless-zone-zero-collaboration-free-astra-yao",
-      "source_name": "Noisy Pixel"
+      "source_name": "IGN",
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/videos/reverse-1999-official-update-40-trailer"
+        }
+      ]
     },
     {
       "id": "code-phantom-release-2026-12-14",
@@ -274,18 +562,13 @@
       "title": "机甲动作游戏《Code Phantom》定档2027年2月10日并推出Steam试玩",
       "summary": "PV Games确认《Code Phantom》将于2027年2月10日发售，是一款设定在异次元宇宙的机甲跑酷动作游戏，Steam Demo同步上线。",
       "url": "https://www.facebook.com/MechaAlliance/posts/pv-games-codephantomrrrs-game-code-phantom-is-confirmed-to-be-released-on-10th-f/1750924156400481",
-      "source_name": "Mecha Alliance (Facebook)"
-    },
-    {
-      "id": "rewinding-cadence-cbt-2026-12-14",
-      "date": "2026-12-14",
-      "category": "breaking_radar",
-      "region": "全球",
-      "game": "Rewinding Cadence",
-      "title": "腾讯系Saroasis开放世界时间循环RPG《Rewinding Cadence》公布全球首测",
-      "summary": "Saroasis Studios（腾讯关联）发布《Rewinding Cadence》全球揭幕预告并开启首次封闭测试招募，主打42天时间循环改写命运的开放世界动作RPG。",
-      "url": "https://insider-gaming.com/rewinding-cadence-global-reveal-trailer-beta-test",
-      "source_name": "Insider Gaming"
+      "source_name": "Mecha Alliance (Facebook)",
+      "sources": [
+        {
+          "name": "Mecha Alliance (Facebook)",
+          "url": "https://www.facebook.com/MechaAlliance/posts/pv-games-codephantomrrrs-game-code-phantom-is-confirmed-to-be-released-on-10th-f/1750924156400481"
+        }
+      ]
     },
     {
       "id": "street-fighter-6-8m-2026-12-14",
@@ -296,7 +579,13 @@
       "title": "《街头霸王6》全球销量突破800万份，卡普空官宣里程碑",
       "summary": "卡普空宣布《街头霸王6》自2023年6月发售以来累计销量达800万份，较六个月前的720万份增长80万。",
       "url": "https://www.globalgamedaily.com/en/global-news/studios-and-business",
-      "source_name": "Global Game Daily"
+      "source_name": "Global Game Daily",
+      "sources": [
+        {
+          "name": "Global Game Daily",
+          "url": "https://www.globalgamedaily.com/en/global-news/studios-and-business"
+        }
+      ]
     },
     {
       "id": "gacha-market-2026-takeover-2026-12-13",
@@ -307,7 +596,13 @@
       "title": "行业分析：抽卡游戏 2026 年全面占领 PC 时长、主机商店与奖项提名",
       "summary": "视频以市场数据与技术变迁解析抽卡游戏从 niche 手游扩张至 PC 与主机平台，并探讨玩家对抽卡机制爱恨交织的心理动因。",
       "url": "https://www.youtube.com/watch?v=d1x-f41SRpY",
-      "source_name": "YouTube"
+      "source_name": "YouTube",
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=d1x-f41SRpY"
+        }
+      ]
     },
     {
       "id": "silver-palace-2027-preview-2026-12-13",
@@ -318,7 +613,13 @@
       "title": "2027 年重点二游前瞻：《Silver Palace》《Ananta》《Nexus Anima》等入选",
       "summary": "YouTube 前瞻盘点 7 款 2027 年值得关注的抽卡新作，涵盖《Silver Palace》预约里程碑、《Ananta》定档与《Sea of Remnants》测试信息。",
       "url": "https://www.youtube.com/watch?v=QpwQhBDVxG4",
-      "source_name": "YouTube"
+      "source_name": "YouTube",
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=QpwQhBDVxG4"
+        }
+      ]
     },
     {
       "id": "injustice3-static-shock-2026-12-13",
@@ -329,7 +630,17 @@
       "title": "《Injustice 3》预告揭示 Static Shock 加入超人阵营引发剧情争议",
       "summary": "Yahoo 报道《Injustice 3》新预告中 Static 与 Supergirl 交战并最终站到超人一方，社区围绕该角色塑造展开激烈讨论。",
       "url": "https://sg.news.yahoo.com/injustice-3-making-big-mistake-160000951.html",
-      "source_name": "Yahoo News Singapore"
+      "source_name": "Yahoo News Singapore",
+      "sources": [
+        {
+          "name": "Yahoo News Singapore",
+          "url": "https://sg.news.yahoo.com/injustice-3-making-big-mistake-160000951.html"
+        },
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/the-game-awards-2026-everything-announced"
+        }
+      ]
     },
     {
       "id": "duet-night-abyss-2026-12-13",
@@ -340,7 +651,13 @@
       "title": "双叙事混合动作 RPG《Duet Night Abyss》已于 2026 年 1 月 19 日上线",
       "summary": "Automaton 报道该作主打全角色与武器收集的双线叙事幻想冒险，定位为高规格混合动作 RPG，已正式推出。",
       "url": "https://automaton-media.com/dna260607st",
-      "source_name": "Automaton Media"
+      "source_name": "Automaton Media",
+      "sources": [
+        {
+          "name": "Automaton Media",
+          "url": "https://automaton-media.com/dna260607st"
+        }
+      ]
     },
     {
       "id": "lost-order-cygames-2026-12-13",
@@ -351,7 +668,13 @@
       "title": "《最终幻想战略版》总监新作《Lost Order》由 Cygames 发行，确认含抽卡系统",
       "summary": "IGN 独家披露 Cygames 新 RPG《Lost Order》采用回合制战斗与元素克制，四名主角围绕主线展开，额外角色需抽卡获取，但官方保证全剧情可零氪通关。",
       "url": "https://www.ign.com/articles/lost-order-is-a-new-rpg-from-final-fantasy-tactics-director-heres-what-we-know-exclusive",
-      "source_name": "IGN"
+      "source_name": "IGN",
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/lost-order-is-a-new-rpg-from-final-fantasy-tactics-director-heres-what-we-know-exclusive"
+        }
+      ]
     },
     {
       "id": "arknights-endfield-20-2027-2026-12-13",
@@ -362,7 +685,21 @@
       "title": "《明日方舟：终末地》2.0 版本预告公布，2027 年初上线",
       "summary": "GRYPHLINE 在 TGA 期间发布 2.0 版本预告，2027 年初登陆 PS5、PC、iOS 与 Android，Exiles 将袭击文明带并直指罗德岛。",
       "url": "https://www.nettosgameroom.com/2026/12/new-trailer-revealed-for-upcoming.html",
-      "source_name": "Netto's Game Room"
+      "source_name": "Netto's Game Room",
+      "sources": [
+        {
+          "name": "Netto's Game Room",
+          "url": "https://www.nettosgameroom.com/2026/12/new-trailer-revealed-for-upcoming.html"
+        },
+        {
+          "name": "Games Press",
+          "url": "https://www.gamespress.com/en-US/GRYPHLINEs-Arknights-Endfield-Wins-Best-Mobile-Game-at-The-Game-Awards"
+        },
+        {
+          "name": "Kaption",
+          "url": "https://kaption.one/news"
+        }
+      ]
     },
     {
       "id": "humankind-ii-tga-2026-12-13",
@@ -373,7 +710,13 @@
       "title": "Amplitude Studios 在 TGA 2026 公布《Humankind II》，定档 3 月 16 日",
       "summary": "《人类》续作在 TGA 2026 首曝新实机预告，展示全新玩法与巨型地貌景观，确认将于 3 月 16 日发售。",
       "url": "https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-announcements-and-games",
-      "source_name": "GameSpot"
+      "source_name": "GameSpot",
+      "sources": [
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-announcements-and-games"
+        }
+      ]
     },
     {
       "id": "gacha-oversaturation-debate-2026-12-13",
@@ -384,7 +727,13 @@
       "title": "海外社区热议「抽卡游戏是否过剩」，内容创作者与玩家就市场饱和展开争论",
       "summary": "YouTube与社交平台出现多支讨论「抽卡游戏太多」的视频，围绕市场饱和、内容创作者道德与玩家选择展开争论，反映2026年末二次元赛道竞争加剧的舆论氛围。",
       "url": "https://www.youtube.com/watch?v=T3BZxrK-Qf8",
-      "source_name": "YouTube"
+      "source_name": "YouTube",
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=T3BZxrK-Qf8"
+        }
+      ]
     },
     {
       "id": "ananta-launch-jan-15-2027-2026-12-13",
@@ -395,7 +744,13 @@
       "title": "网易《ANANTA》定档2027年1月15日，预约量突破1700万且无角色抽卡",
       "summary": "Naked Rain与网易开发的都市开放世界二次元RPG《ANANTA》（原Project Mugen）将于2027年1月15日登陆PS5、PC、iOS和Android，全球预约已超1700万，采用免费游玩且无角色抽卡模式。",
       "url": "https://www.instagram.com/p/DgrRlTrlYNB",
-      "source_name": "Peloq Game Store / Instagram"
+      "source_name": "Peloq Game Store / Instagram",
+      "sources": [
+        {
+          "name": "Peloq Game Store / Instagram",
+          "url": "https://www.instagram.com/p/DgrRlTrlYNB"
+        }
+      ]
     },
     {
       "id": "reverse-1999-40-gatekeeper-2026-12-13",
@@ -406,7 +761,13 @@
       "title": "《重返未来：1999》4.0版本「Pa gur yv y porthaur?」12月17日上线，新增两名六星角色",
       "summary": "Bluepoch宣布《重返未来：1999》4.0版本12月17日推出，新增六星角色Huntsworn Lilya与Drake，并开启与Meet F的联动内容。",
       "url": "https://finalweapon.net/2026/12/07/reverse-1999-version-4-0-pa-gur-yv-y-porthaur-release-date",
-      "source_name": "Final Weapon"
+      "source_name": "Final Weapon",
+      "sources": [
+        {
+          "name": "Final Weapon",
+          "url": "https://finalweapon.net/2026/12/07/reverse-1999-version-4-0-pa-gur-yv-y-porthaur-release-date"
+        }
+      ]
     },
     {
       "id": "nte-16-crimson-vows-2026-12-13",
@@ -417,7 +778,13 @@
       "title": "《异环》1.6版本「Crimson Vows and Final Bows」12月23日上线，新增两名S级角色",
       "summary": "Hotta Studio与完美世界在12月9日预览直播中公布《异环》1.6版本将于12月23日登陆PS5、PC、iOS和Android，带来新主线、新角色Nitsa与Ellie及新载具。",
       "url": "https://fextralife.com/neverness-to-everness-everything-revealed-during-the-version-16-showcase",
-      "source_name": "Fextralife"
+      "source_name": "Fextralife",
+      "sources": [
+        {
+          "name": "Fextralife",
+          "url": "https://fextralife.com/neverness-to-everness-everything-revealed-during-the-version-16-showcase"
+        }
+      ]
     },
     {
       "id": "nikke-winter-update-first-christmas-2026-12-13",
@@ -428,7 +795,13 @@
       "title": "《胜利女神：妮姬》冬季更新上线，「First Christmas」圣诞剧情活动开启",
       "summary": "Level Infinite于12月8日宣布《胜利女神：妮姬》冬季更新登陆iOS、Android和Windows PC，推出「First Christmas」圣诞故事活动。",
       "url": "https://danamic.org/2026/12/11/nikke-winter-update-2026-santa-reads-memories-by-taste",
-      "source_name": "Danamic"
+      "source_name": "Danamic",
+      "sources": [
+        {
+          "name": "Danamic",
+          "url": "https://danamic.org/2026/12/11/nikke-winter-update-2026-santa-reads-memories-by-taste"
+        }
+      ]
     },
     {
       "id": "wuwa-40-emberbright-2026-12-13",
@@ -439,7 +812,13 @@
       "title": "《鸣潮》4.0版本「Embers of the Everbright」12月22日上线，开放西部新联邦区域",
       "summary": "《鸣潮》4.0版本将于2026年12月22日10:00（UTC+8）上线，引入以美国西部为灵感的新联邦区域，起点为Buffalo Ro相关地点。",
       "url": "https://www.instagram.com/reel/DguRd8mPKv8",
-      "source_name": "Gachaplayz / Instagram"
+      "source_name": "Gachaplayz / Instagram",
+      "sources": [
+        {
+          "name": "Gachaplayz / Instagram",
+          "url": "https://www.instagram.com/reel/DguRd8mPKv8"
+        }
+      ]
     },
     {
       "id": "funplus-2026-review-slinn-2026-12-13",
@@ -450,7 +829,13 @@
       "title": "FunPlus商务发展副总裁Bob Slinn回顾2026年并展望公司全球布局",
       "summary": "FunPlus发布年度回顾专访，商务发展副总裁Bob Slinn回顾2026年公司在全球市场的业务进展与战略方向。",
       "url": "https://funplus.com/info/2026-in-review-with-bob-slinn-funplus",
-      "source_name": "FunPlus 官网"
+      "source_name": "FunPlus 官网",
+      "sources": [
+        {
+          "name": "FunPlus 官网",
+          "url": "https://funplus.com/info/2026-in-review-with-bob-slinn-funplus"
+        }
+      ]
     },
     {
       "id": "worst-class-ever-steam-nov-2026-12-13",
@@ -461,7 +846,13 @@
       "title": "中国厂商Funcore的校园捣蛋模拟器《Worst Class Ever》登顶11月Steam新作销量榜",
       "summary": "GameDiscoverCo数据显示，因大厂避让GTA VI，11月Steam新作销量榜由低价独立游戏主导，中国厂商Funcore Games的校园捣蛋模拟器《Worst Class Ever》位居榜首。",
       "url": "https://gamedevreports.substack.com/p/weekly-gaming-reports-recap-december-430",
-      "source_name": "GameDev Reports"
+      "source_name": "GameDev Reports",
+      "sources": [
+        {
+          "name": "GameDev Reports",
+          "url": "https://gamedevreports.substack.com/p/weekly-gaming-reports-recap-december-430"
+        }
+      ]
     },
     {
       "id": "gta6-november-launch-2026-12-13",
@@ -472,7 +863,13 @@
       "title": "《GTA VI》历经多次跳票后于2026年11月正式发售，重塑全年行业格局",
       "summary": "Rockstar的《GTA VI》在多次延期后终于11月上市，成为2026年游戏文化的主导事件；其发售窗口迫使多数AA/AAA厂商避让，11月Steam新作榜几乎由低价独立游戏占据。",
       "url": "https://www.rollingstone.com/culture/rs-gaming-lists/best-video-games-2026-1235575544",
-      "source_name": "Rolling Stone"
+      "source_name": "Rolling Stone",
+      "sources": [
+        {
+          "name": "Rolling Stone",
+          "url": "https://www.rollingstone.com/culture/rs-gaming-lists/best-video-games-2026-1235575544"
+        }
+      ]
     },
     {
       "id": "paid-indie-breakout-doubled-2026-12-13",
@@ -483,18 +880,13 @@
       "title": "Sensor Tower：2026年付费独立爆款数量翻倍至33款，首月销量达6990万份",
       "summary": "Sensor Tower数据显示付费独立爆款从2025年的13款增至2026年的33款，首月销量增长119%至6990万份；与此同时Fortnite和Roblox等免费巨头玩家时长与支出下滑。",
       "url": "https://www.youtube.com/watch?v=ElyL8CTdHyI",
-      "source_name": "Bellular News"
-    },
-    {
-      "id": "injustice-3-reveal-tga-2026-12-13",
-      "date": "2026-12-13",
-      "category": "breaking_radar",
-      "region": "欧美",
-      "game": "Injustice 3",
-      "title": "《不义联盟3》在TGA 2026正式公布，首曝预告展示超人激战蝙蝠侠",
-      "summary": "华纳兄弟在TGA 2026上正式揭晓《不义联盟3》，预告片中超人对抗蝙蝠侠、超女对战静电侠，康斯坦丁惊喜登场，预购奖励包含哈莉·奎茵相关内容。",
-      "url": "https://www.ign.com/articles/the-game-awards-2026-everything-announced",
-      "source_name": "IGN"
+      "source_name": "Bellular News",
+      "sources": [
+        {
+          "name": "Bellular News",
+          "url": "https://www.youtube.com/watch?v=ElyL8CTdHyI"
+        }
+      ]
     },
     {
       "id": "esl-pro-league-s25-relocate-2026-12-13",
@@ -505,7 +897,13 @@
       "title": "ESL Pro League 第 25 赛季因中东局势从沙特迁至瑞典斯德哥尔摩",
       "summary": "CS2 赛事 ESL Pro League S25 原定 2027 年 3 月 3 日至 15 日在沙特举行，现改至 ESL 斯德哥尔摩演播室。受同一原因影响，2026 年电竞世界杯已从利雅得移至巴黎。",
       "url": "https://insider-gaming.com/esl-pro-league-season-25-moved-from-saudi-arabia",
-      "source_name": "Insider Gaming"
+      "source_name": "Insider Gaming",
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/esl-pro-league-season-25-moved-from-saudi-arabia"
+        }
+      ]
     },
     {
       "id": "miku-colorful-stage-spark-pulse-2026-12-13",
@@ -516,7 +914,13 @@
       "title": "《HATSUNE MIKU: COLORFUL STAGE!》开启「Spark the Pulse」活动与「Back to Back Gacha」",
       "summary": "活动推出★3 [Spilled Relief] 镜音铃与★2 [A Reliable Ally] 小豆泽心羽，活动徽章可在兑换商店换取新成员与道具，并配套「Spark the Pulse After Live」演出。",
       "url": "https://www.haveagood-holiday.com/en/articles/hatsune-miku-colorful-stage-spark-the-pulse-back-to-back-gacha",
-      "source_name": "Have a Good Holiday"
+      "source_name": "Have a Good Holiday",
+      "sources": [
+        {
+          "name": "Have a Good Holiday",
+          "url": "https://www.haveagood-holiday.com/en/articles/hatsune-miku-colorful-stage-spark-the-pulse-back-to-back-gacha"
+        }
+      ]
     },
     {
       "id": "hololive-lalaport-popup-2026-12-13",
@@ -527,7 +931,13 @@
       "title": "Hololive 快闪店进驻马来西亚吉隆坡 Lalaport BBCC 商场",
       "summary": "ZEN Shopee 于 2026 年 12 月 7 日发布实地探访视频，展示位于 Lalaport BBCC 的 Hololive 线下快闪店，属 VTuber 线下零售联动活动。",
       "url": "https://www.facebook.com/100065318357007/videos/a-visit-to-hololive-popup-shop-at-lalaport-hololive-lalaportbbcc/1688242216285691",
-      "source_name": "ZEN Shopee (Facebook)"
+      "source_name": "ZEN Shopee (Facebook)",
+      "sources": [
+        {
+          "name": "ZEN Shopee (Facebook)",
+          "url": "https://www.facebook.com/100065318357007/videos/a-visit-to-hololive-popup-shop-at-lalaport-hololive-lalaportbbcc/1688242216285691"
+        }
+      ]
     },
     {
       "id": "azure-haven-cn-dec-2026-12-13",
@@ -538,7 +948,13 @@
       "title": "回合制新游《Azure Haven》TapTap 显示 2026 年 12 月中国上线，具体日期未定、预约已开",
       "summary": "该作分别于 2026 年 7 月和 10 月在 Android 平台完成两轮战术测试，TapTap 页面标注中国区 12 月发售但未公布确切日期，目前预约通道开放中。",
       "url": "https://www.gamescreed.com/blogs/15-upcoming-gacha-games-2027",
-      "source_name": "GamesCreed"
+      "source_name": "GamesCreed",
+      "sources": [
+        {
+          "name": "GamesCreed",
+          "url": "https://www.gamescreed.com/blogs/15-upcoming-gacha-games-2027"
+        }
+      ]
     },
     {
       "id": "rewinding-cadence-prereg-2026-12-13",
@@ -549,29 +965,13 @@
       "title": "时间循环题材二次元开放世界 RPG《Rewinding Cadence》开放全球预约与首轮 PC 封闭测试报名",
       "summary": "Proxima Beta 与 Saroasis Studios 上线全球官网并开启预约，游戏确认登陆 iOS、Android、Steam、Epic 及官方启动器。首轮「First Loop」封闭测试仅限 PC，支持英日双语，报名自 2026 年 12 月 8 日 09:00（UTC+8）开放。",
       "url": "https://www.enduins.com/news/rewinding-cadence-launches-global-website-and-opens-pre-registration",
-      "source_name": "Enduins"
-    },
-    {
-      "id": "endfield-20-rhodes-island-tga-2026-12-13",
-      "date": "2026-12-13",
-      "category": "game_update",
-      "region": "全球",
-      "game": "明日方舟：终末地",
-      "title": "《明日方舟：终末地》TGA 2026 公布 2.0 版本预告，罗德岛将登陆 Gypsosia 新章节",
-      "summary": "发行商 GRYPHLINE 在 TGA 2026 首曝 2.0 版本预告，游戏临近一周年，新章节设在 Gypsosia，原作核心势力罗德岛陆行舰将登场。该作同时拿下 TGA 最佳移动游戏。",
-      "url": "https://www.gamespress.com/en-US/GRYPHLINEs-Arknights-Endfield-Wins-Best-Mobile-Game-at-The-Game-Awards",
-      "source_name": "Games Press"
-    },
-    {
-      "id": "endfield-3000-oroberyl-2026-12-13",
-      "date": "2026-12-13",
-      "category": "game_update",
-      "region": "全球",
-      "game": "明日方舟：终末地",
-      "title": "《明日方舟：终末地》12 月 12 日起发放 3000 奥罗贝里尔，需在版本维护前创建角色并解锁邮件",
-      "summary": "玩家须在版本更新与维护前完成角色创建并解锁邮件功能，方可领取 3000 奥罗贝里尔奖励。该福利与 2.0 版本「重返罗德岛」预告同步推进。",
-      "url": "https://kaption.one/news",
-      "source_name": "Kaption"
+      "source_name": "Enduins",
+      "sources": [
+        {
+          "name": "Enduins",
+          "url": "https://www.enduins.com/news/rewinding-cadence-launches-global-website-and-opens-pre-registration"
+        }
+      ]
     },
     {
       "id": "hsr-48-tifa-zzz-collab-2026-12-13",
@@ -582,7 +982,13 @@
       "title": "《崩坏：星穹铁道》4.8 版本 12 月 23 日上线，联动《绝区零》艾莲与雅，TGA 公布蒂法参战",
       "summary": "4.8 版本「Traveler from the Film Reel」将于 2026 年 12 月 23 日推出，引入《绝区零》联动角色艾莲与星见雅。TGA 2026 上还公开了《最终幻想7》蒂法加入星穹铁道的消息。",
       "url": "https://www.cgmagonline.com/news/tga-2026-tifa-comes-out-swinging-in-honkai-star-rail",
-      "source_name": "CGMagazine"
+      "source_name": "CGMagazine",
+      "sources": [
+        {
+          "name": "CGMagazine",
+          "url": "https://www.cgmagonline.com/news/tga-2026-tifa-comes-out-swinging-in-honkai-star-rail"
+        }
+      ]
     },
     {
       "id": "esports-nations-cup-riyadh-2026-12-12",
@@ -593,7 +999,13 @@
       "title": "利雅得将于 2027 年 11 月举办首届电竞国家杯",
       "summary": "沙特确认利雅得承办首届 Esports Nations Cup，赛事以国家队形式参赛，定于 2027 年 11 月举行。",
       "url": "https://www.facebook.com/thegulfmagazine/posts/riyadh-to-host-the-esports-nations-cup-2027-saudi-arabia-is-gearing-up-to-welcom/122232277208554672",
-      "source_name": "Gulf Magazine"
+      "source_name": "Gulf Magazine",
+      "sources": [
+        {
+          "name": "Gulf Magazine",
+          "url": "https://www.facebook.com/thegulfmagazine/posts/riyadh-to-host-the-esports-nations-cup-2027-saudi-arabia-is-gearing-up-to-welcom/122232277208554672"
+        }
+      ]
     },
     {
       "id": "esl-pro-league-riyadh-move-2026-12-12",
@@ -604,7 +1016,13 @@
       "title": "ESL Pro League 第 25 赛季从沙特移至斯德哥尔摩举办",
       "summary": "受中东局势影响，原定在沙特举行的 CS2 赛事改至 ESL 斯德哥尔摩演播室，于 2027 年 3 月 5 日至 15 日进行；2026 电竞世界杯亦已从利雅得移至巴黎。",
       "url": "https://esportsradar.gg/efg-moves-pro-league-25-to-stockholm-as-middle-east-uncertainty-resurfaces",
-      "source_name": "The Esports Radar"
+      "source_name": "The Esports Radar",
+      "sources": [
+        {
+          "name": "The Esports Radar",
+          "url": "https://esportsradar.gg/efg-moves-pro-league-25-to-stockholm-as-middle-east-uncertainty-resurfaces"
+        }
+      ]
     },
     {
       "id": "nikke-parco-shibuya-2026-12-12",
@@ -615,7 +1033,13 @@
       "title": "《胜利女神：妮姬》在涩谷 PARCO 开设快闪店与周边专区",
       "summary": "Shift Up 的《NIKKE》于涩谷 PARCO 举办线下快闪活动，集中贩售限定周边，延续其在东京数字广告与漫展的高曝光策略。",
       "url": "https://japan.asoventure.jp/en/article/nikke-parco-shibuya-pop-up-guide-2026",
-      "source_name": "Japan Guide / AsoVenture"
+      "source_name": "Japan Guide / AsoVenture",
+      "sources": [
+        {
+          "name": "Japan Guide / AsoVenture",
+          "url": "https://japan.asoventure.jp/en/article/nikke-parco-shibuya-pop-up-guide-2026"
+        }
+      ]
     },
     {
       "id": "knives-out-black-clover-2026-12-12",
@@ -626,7 +1050,13 @@
       "title": "《Knives Out》×《黑色五叶草》联动 12 月 17 日开启，阿斯塔、尤诺、诺艾尔登场",
       "summary": "联动包含 SP 载具「反魔法摩托」、阿斯塔主题飞行外观与诺艾尔套装，预约可获三次联动抽卡机会。",
       "url": "https://www.rygames.store/en/knives-out-black-clover-collaboration-december-17-2026-asta-yuno-noelle-anti-magic-motorcycle",
-      "source_name": "RYGAMES NEWSROOM"
+      "source_name": "RYGAMES NEWSROOM",
+      "sources": [
+        {
+          "name": "RYGAMES NEWSROOM",
+          "url": "https://www.rygames.store/en/knives-out-black-clover-collaboration-december-17-2026-asta-yuno-noelle-anti-magic-motorcycle"
+        }
+      ]
     },
     {
       "id": "rewinding-cadence-beta-2026-12-12",
@@ -637,7 +1067,13 @@
       "title": "时间循环 RPG《Rewinding Cadence》全球首曝并开启首轮封闭测试报名",
       "summary": "Saroasis Studios 公布这款以「每次死亡改写历史」为核心的开放世界叙事 RPG，同步放出官方预告片并开放 First Loop 封闭测试注册。",
       "url": "https://www.gamespress.com/en-GB/Time-Loop-RPG-Rewinding-Cadence-Reveals-Itself-and-Opens-First-Loop-Be",
-      "source_name": "Games Press"
+      "source_name": "Games Press",
+      "sources": [
+        {
+          "name": "Games Press",
+          "url": "https://www.gamespress.com/en-GB/Time-Loop-RPG-Rewinding-Cadence-Reveals-Itself-and-Opens-First-Loop-Be"
+        }
+      ]
     },
     {
       "id": "silver-palace-launch-2026-12-12",
@@ -648,7 +1084,13 @@
       "title": "《Silver Palace》1.0 定档 12 月 14 日全球上线，送五星角色与坐骑",
       "summary": "开服玩家可免费获得一名五星角色及其专属 Motif、飞马坐骑、外观道具与大量抽卡货币，预注册奖励同步开放。",
       "url": "https://showgamer.com/en/guides/9023-silver-palace-1-0-data-vyhoda-bannery-personazhi-i-besplatnye-nagrady",
-      "source_name": "ShowGamer"
+      "source_name": "ShowGamer",
+      "sources": [
+        {
+          "name": "ShowGamer",
+          "url": "https://showgamer.com/en/guides/9023-silver-palace-1-0-data-vyhoda-bannery-personazhi-i-besplatnye-nagrady"
+        }
+      ]
     },
     {
       "id": "nikke-winter-update-2026-12-12",
@@ -659,7 +1101,13 @@
       "title": "《胜利女神：妮姬》上线冬季更新，新增圣诞剧情与新角色",
       "summary": "本次冬季版本围绕圣诞节推出全新故事线与角色内容，官方同步释出更新宣传。",
       "url": "https://themagicrain.com/2026/12/goddess-of-victory-nikke-launches-winter-update-with-new-christmas-story-and-characters",
-      "source_name": "The Magic Rain"
+      "source_name": "The Magic Rain",
+      "sources": [
+        {
+          "name": "The Magic Rain",
+          "url": "https://themagicrain.com/2026/12/goddess-of-victory-nikke-launches-winter-update-with-new-christmas-story-and-characters"
+        }
+      ]
     },
     {
       "id": "nte-16-launch-2026-12-12",
@@ -670,7 +1118,13 @@
       "title": "《异环》1.6 版本「Crimson Vows and Final Bows」定档 12 月 23 日",
       "summary": "新版本推出 Nitsa 与 Ellie 两名 S 级角色，并加入 Anomaly Rumble、Dvorak Super Cup 自行车赛与自走棋玩法。",
       "url": "https://gamingonphone.com/news/neverness-to-everness-version-1-6-update-brings-two-new-characters-vehicles-gameplay-modes-events-and-more",
-      "source_name": "GamingOnPhone"
+      "source_name": "GamingOnPhone",
+      "sources": [
+        {
+          "name": "GamingOnPhone",
+          "url": "https://gamingonphone.com/news/neverness-to-everness-version-1-6-update-brings-two-new-characters-vehicles-gameplay-modes-events-and-more"
+        }
+      ]
     },
     {
       "id": "hsr-50-drip-2026-12-12",
@@ -681,29 +1135,21 @@
       "title": "《崩坏：星穹铁道》5.0 立绘曝光：Firefly Afterflare、Hearthlorn 与终末开拓者",
       "summary": "5.0 版本预计 2027 年 2 月 3 日上线，Firefly Afterflare 将随版本登场，Hearthlorn 卡池随后开放，终末开拓者列为可玩角色。",
       "url": "https://www.sportskeeda.com/esports/hsr-5-0-drip-marketing-reveals-firefly-afterflare-hearthlorn-finality-trailblazer-playable-characters",
-      "source_name": "Sportskeeda"
-    },
-    {
-      "id": "hsr-tga-tifa-2026-12-12",
-      "date": "2026-12-12",
-      "category": "game_update",
-      "region": "全球",
-      "game": "崩坏：星穹铁道",
-      "title": "TGA 2026 公布《崩坏：星穹铁道》×《最终幻想7 重制版》蒂法联动",
-      "summary": "TGA 2026 现场公开蒂法·洛克哈特将加入《崩坏：星穹铁道》，延续该作此前与 Fate 系列等 IP 的联动路线。",
-      "url": "https://tech.yahoo.com/gaming/articles/tga-26-tifa-comes-swinging-035959508.html",
-      "source_name": "Yahoo Tech"
-    },
-    {
-      "id": "hsr-48-zzz-collab-2026-12-12",
-      "date": "2026-12-12",
-      "category": "game_update",
-      "region": "全球",
-      "game": "崩坏：星穹铁道",
-      "title": "《崩坏：星穹铁道》将推出 4.8 版本并与《绝区零》联动",
-      "summary": "米哈游旗下《崩坏：星穹铁道》确认将上线 4.8 版本，同时与同社作品《绝区零》展开联动，相关时间节点指向 2026 年 9 月。",
-      "url": "https://virus.hr/en/upcoming/honkai-star-rail-will-receive-update-48-and-a-collaboration-with-zenless-zone-zero",
-      "source_name": "virus.hr"
+      "source_name": "Sportskeeda",
+      "sources": [
+        {
+          "name": "Sportskeeda",
+          "url": "https://www.sportskeeda.com/esports/hsr-5-0-drip-marketing-reveals-firefly-afterflare-hearthlorn-finality-trailblazer-playable-characters"
+        },
+        {
+          "name": "Yahoo Tech",
+          "url": "https://tech.yahoo.com/gaming/articles/tga-26-tifa-comes-swinging-035959508.html"
+        },
+        {
+          "name": "virus.hr",
+          "url": "https://virus.hr/en/upcoming/honkai-star-rail-will-receive-update-48-and-a-collaboration-with-zenless-zone-zero"
+        }
+      ]
     },
     {
       "id": "free-fire-morocco-2026-12-11",
@@ -714,7 +1160,13 @@
       "title": "《Free Fire》摩洛哥之战集锦：摩洛哥与阿尔及利亚战队靠关键复活翻盘",
       "summary": "TikTok赛事集锦显示，MENA区域对抗中摩洛哥与阿尔及利亚队伍凭借改变局势的复活操作扭转回合，赛事覆盖沙特阿拉伯与摩洛哥等市场。",
       "url": "https://www.tiktok.com/@dizziin/video/7715965124917349653",
-      "source_name": "TikTok @dizziin"
+      "source_name": "TikTok @dizziin",
+      "sources": [
+        {
+          "name": "TikTok @dizziin",
+          "url": "https://www.tiktok.com/@dizziin/video/7715965124917349653"
+        }
+      ]
     },
     {
       "id": "mena-moba-cagr-2026-12-11",
@@ -725,7 +1177,13 @@
       "title": "移动MOBA市场报告预测2026至2033年复合年增长率10%，点名沙特、土耳其等重点区域",
       "summary": "市场分析将中东与非洲列为增长区域，覆盖沙特阿拉伯、土耳其、阿联酋等市场，与北美、欧洲、亚太、拉美并列纳入区域拆分。",
       "url": "https://www.linkedin.com/pulse/mobile-moba-games-market-trend-analysis-suggests-significant-kigqf",
-      "source_name": "LinkedIn Market Pulse"
+      "source_name": "LinkedIn Market Pulse",
+      "sources": [
+        {
+          "name": "LinkedIn Market Pulse",
+          "url": "https://www.linkedin.com/pulse/mobile-moba-games-market-trend-analysis-suggests-significant-kigqf"
+        }
+      ]
     },
     {
       "id": "tower-of-god-hololive-2026-12-11",
@@ -736,7 +1194,13 @@
       "title": "网漫改编手游《Tower of God: New World》与Hololive开启联动活动",
       "summary": "Netmarble于4月1日发布联动预告视频，正式合作活动于4月9日上线，是韩国厂商与日本VTuber团体跨市场合作的案例。",
       "url": "https://www.animenewsnetwork.com/all?topic=vtubers",
-      "source_name": "Anime News Network"
+      "source_name": "Anime News Network",
+      "sources": [
+        {
+          "name": "Anime News Network",
+          "url": "https://www.animenewsnetwork.com/all?topic=vtubers"
+        }
+      ]
     },
     {
       "id": "hololive-lalaport-2027-2026-12-11",
@@ -747,7 +1211,13 @@
       "title": "Hololive与三井购物公园LaLaport联动「HoloPort 2027」定档1月1日至21日",
       "summary": "联动将在日本全国18处数字标牌播放角卷绵芽的新年问候视频，并推出以「Fabulous」为主题的新绘周边商品。",
       "url": "https://collabo-cafe.com/en/events/category/news",
-      "source_name": "Collabo Cafe"
+      "source_name": "Collabo Cafe",
+      "sources": [
+        {
+          "name": "Collabo Cafe",
+          "url": "https://collabo-cafe.com/en/events/category/news"
+        }
+      ]
     },
     {
       "id": "ananta-release-2027-2026-12-11",
@@ -758,7 +1228,13 @@
       "title": "《ANANTA》定档2027年1月15日全球上线，支持游戏中随时切换主角性别",
       "summary": "Naked Rain开发、网易发行的免费都市开放世界RPG将登陆PS5、PC（Steam/Windows）、iOS与Android；玩家可在男女主角间随时切换并保留服装与日常活动进度。",
       "url": "https://www.instagram.com/reel/DgrX-4BCOD3",
-      "source_name": "Legion Of Gamez (Instagram)"
+      "source_name": "Legion Of Gamez (Instagram)",
+      "sources": [
+        {
+          "name": "Legion Of Gamez (Instagram)",
+          "url": "https://www.instagram.com/reel/DgrX-4BCOD3"
+        }
+      ]
     },
     {
       "id": "rewinding-cadence-prereg-2026-12-11",
@@ -769,7 +1245,13 @@
       "title": "时间循环RPG《Rewinding Cadence》开放全球预约，启动「First Loop」封闭测试招募",
       "summary": "Proxima Beta与开发商Saroasis Studios上线全球官网并开启预注册，游戏主打死亡回溯改写命运、骰子决策与分支剧情，登陆PC与移动端。",
       "url": "https://www.facebook.com/enduinsgaming/posts/proxima-beta-and-developer-saroasis-studios-have-launched-the-official-global-we/1628142716018862",
-      "source_name": "Enduins Gaming"
+      "source_name": "Enduins Gaming",
+      "sources": [
+        {
+          "name": "Enduins Gaming",
+          "url": "https://www.facebook.com/enduinsgaming/posts/proxima-beta-and-developer-saroasis-studios-have-launched-the-official-global-we/1628142716018862"
+        }
+      ]
     },
     {
       "id": "silver-palace-conan-launch-2026-12-11",
@@ -780,7 +1262,17 @@
       "title": "《Silver Palace》12月14日全球上线，官宣与柯南·道尔遗产会联动",
       "summary": "发行商Elementa在12月5日预 launch 特别节目中宣布与Conan Doyle Estate达成全球联动；游戏为虚幻引擎5打造的开放世界侦探动作RPG，由Silver Studio开发。",
       "url": "https://yomimono.id/silver-palace-adds-conan-doyle-estate-collaboration-ahead-of-december-14-launch",
-      "source_name": "Yomimono"
+      "source_name": "Yomimono",
+      "sources": [
+        {
+          "name": "Yomimono",
+          "url": "https://yomimono.id/silver-palace-adds-conan-doyle-estate-collaboration-ahead-of-december-14-launch"
+        },
+        {
+          "name": "GACHAREVENUE 档期追踪",
+          "url": "https://revenue.ennead.cc/upcoming"
+        }
+      ]
     },
     {
       "id": "wuwa-40-arc-2026-12-11",
@@ -791,7 +1283,13 @@
       "title": "《鸣潮》4.0版本12月22日开启全新故事篇章",
       "summary": "AppGamer汇总12月手游RPG动态时确认，《鸣潮》4.0版本将于2026年12月22日上线并启动新剧情线；同月《绝区零》与《崩坏：星穹铁道》还将进行双游戏联动。",
       "url": "https://www.appgamer.com/new-mobile-rpgs-for-december-2026",
-      "source_name": "AppGamer"
+      "source_name": "AppGamer",
+      "sources": [
+        {
+          "name": "AppGamer",
+          "url": "https://www.appgamer.com/new-mobile-rpgs-for-december-2026"
+        }
+      ]
     },
     {
       "id": "hsr-48-special-program-2026-12-11",
@@ -802,7 +1300,13 @@
       "title": "《崩坏：星穹铁道》4.8版本「胶片中的旅人」特别节目于12月11日19:30（UTC+8）播出",
       "summary": "官方Facebook公布4.8版本特别节目定档2026年12月11日19:30（UTC+8），预告中出现「终焉的幻影回归」相关线索。",
       "url": "https://www.facebook.com/HonkaiStarRail/posts/honkai-star-rail-version-48-traveler-from-the-film-reel-special-program-20261211/1222771126759731",
-      "source_name": "Honkai: Star Rail 官方Facebook"
+      "source_name": "Honkai: Star Rail 官方Facebook",
+      "sources": [
+        {
+          "name": "Honkai: Star Rail 官方Facebook",
+          "url": "https://www.facebook.com/HonkaiStarRail/posts/honkai-star-rail-version-48-traveler-from-the-film-reel-special-program-20261211/1222771126759731"
+        }
+      ]
     },
     {
       "id": "genshin-73-tsaritsa-2026-12-11",
@@ -813,7 +1317,13 @@
       "title": "《原神》7.3版本「她所爱的世界」12月16日上线，至冬女皇Anastasya与Danica实装",
       "summary": "7.3版本将于2026年12月16日发布，带来新角色、卡池与武器；其中Anastasya为至冬女皇（Tsaritsa），与Danica一同登场，版本主题为提瓦特终局之战。",
       "url": "https://gamewith.net/genshin-impact?from=90",
-      "source_name": "GameWith"
+      "source_name": "GameWith",
+      "sources": [
+        {
+          "name": "GameWith",
+          "url": "https://gamewith.net/genshin-impact?from=90"
+        }
+      ]
     },
     {
       "id": "ananta-launch-test-1211",
@@ -824,18 +1334,13 @@
       "title": "ANANTA 公布全球正式上线时间为 2027 年 1 月 15 日，上海线下试玩招募进行中",
       "summary": "官方披露全球正式上线时间为 2027 年 1 月 15 日；线下试玩报名时间为 2026 年 12 月 8 日至 12 月 18 日，试玩活动定于 2027 年 1 月 8 日至 1 月 9 日在上海举行。",
       "url": "https://www.anantagame.com/news/activity/20261208/41400_1322252.html",
-      "source_name": "ANANTA 官网公告"
-    },
-    {
-      "id": "silver-palace-1214-1211",
-      "date": "2026-12-11",
-      "category": "upcoming_acg",
-      "region": "全球（PC / PS5 / iOS / Android）",
-      "game": "Silver Palace",
-      "title": "开放世界动作 RPG《Silver Palace》1.0 版定档 2026 年 12 月 14 日全球上线",
-      "summary": "由 Silver Studio 开发、采用虚幻引擎 5 打造，主打维多利亚风格都市“Silvernia”调查与实时切人动作战斗；预下载于 12 月 11 日开启，12 月 14 日（UTC+8）正式上线。",
-      "url": "https://revenue.ennead.cc/upcoming",
-      "source_name": "GACHAREVENUE 档期追踪"
+      "source_name": "ANANTA 官网公告",
+      "sources": [
+        {
+          "name": "ANANTA 官网公告",
+          "url": "https://www.anantagame.com/news/activity/20261208/41400_1322252.html"
+        }
+      ]
     },
     {
       "id": "rainy-day-sunny-girl-1211",
@@ -846,7 +1351,13 @@
       "title": "Game Freak × CHRONOGATE 二次元模拟新作《雨のちハレ女》定档 12 月 17 日日本上线",
       "summary": "由大森滋执导，结合 Weathernews 气象数据影响巡逻、战斗与洗衣养成玩法，官方确认 2026 年 12 月 17 日上线日服双端。",
       "url": "https://revenue.ennead.cc/upcoming",
-      "source_name": "GACHAREVENUE 档期追踪"
+      "source_name": "GACHAREVENUE 档期追踪",
+      "sources": [
+        {
+          "name": "GACHAREVENUE 档期追踪",
+          "url": "https://revenue.ennead.cc/upcoming"
+        }
+      ]
     },
     {
       "id": "fyoras-soul-schedule-1211",
@@ -857,7 +1368,13 @@
       "title": "开放世界魂系二游《芙娅之魂（Fyoras Soul）》持续推进预约与档期追踪",
       "summary": "主打无精力条探索、人偶伙伴招募与余烬机制，TapTap 预约量约 30 万，当前追踪公测窗口指向 2026 年 12 月下旬至 2027 年 1 月中旬。",
       "url": "https://revenue.ennead.cc/upcoming",
-      "source_name": "GACHAREVENUE 档期追踪"
+      "source_name": "GACHAREVENUE 档期追踪",
+      "sources": [
+        {
+          "name": "GACHAREVENUE 档期追踪",
+          "url": "https://revenue.ennead.cc/upcoming"
+        }
+      ]
     },
     {
       "id": "nte-16-preview-1209",
@@ -868,7 +1385,13 @@
       "title": "异环 12 月 9 日前瞻公布 1.6 版本，新增火属性妮夏、咒属性绘莉与三款载具",
       "summary": "1.6 版本新增可借助长发摆荡移动的火属性角色妮夏、咒属性角色绘莉及复刻角色，并上线三款载具、15 队栏位扩容与硬件支持调整。",
       "url": "https://games.gg/zh-Hant/news/neverness-to-everness16-%E7%89%88%E6%9C%AC%E9%A0%90%E5%AE%9A-12-%E6%9C%88-23-%E6%97%A5%E6%8E%A8%E5%87%BA/",
-      "source_name": "Games.gg"
+      "source_name": "Games.gg",
+      "sources": [
+        {
+          "name": "Games.gg",
+          "url": "https://games.gg/zh-Hant/news/neverness-to-everness16-%E7%89%88%E6%9C%AC%E9%A0%90%E5%AE%9A-12-%E6%9C%88-23-%E6%97%A5%E6%8E%A8%E5%87%BA/"
+        }
+      ]
     },
     {
       "id": "zzz-34-battle-1208",
@@ -879,7 +1402,13 @@
       "title": "绝区零 3.4 版本推进迷宫谜题赛季与拍卖大亨玩法，12 月 8 日更新决战内容",
       "summary": "官网 12 月上旬持续释出 3.4 版本迷宫谜题赛季、拍卖大亨模式及 12 月 8 日战斗/活动更新资讯。",
       "url": "https://zenless.hoyoverse.com/m/en-us/news",
-      "source_name": "Zenless Zone Zero 官网"
+      "source_name": "Zenless Zone Zero 官网",
+      "sources": [
+        {
+          "name": "Zenless Zone Zero 官网",
+          "url": "https://zenless.hoyoverse.com/m/en-us/news"
+        }
+      ]
     },
     {
       "id": "coloros17-oneplus-genshin-1208",
@@ -890,7 +1419,8 @@
       "title": "OnePlus 12R 原神定制版列入 12 月 ColorOS 17 系统升级批次",
       "summary": "12 月 8 日公开的 12 月 ColorOS 17 更新计划显示，OnePlus 12R Genshin Impact Edition 排在 12 月 15 日批次升级名单中。",
       "url": "http://tekno.kompas.com/read/2026/12/08/13310077/40-hp-dan-tablet-oppo-realme-dan-oneplus-kebagian-android-17-desember-ini-cek",
-      "source_name": "Kompas Tekno"
+      "source_name": "Kompas Tekno",
+      "sources": []
     },
     {
       "id": "genshin-danica-1207",
@@ -901,7 +1431,13 @@
       "title": "原神 12 月 7 日发布角色 Danica 展示内容",
       "summary": "官方释出角色 Danica（Winter Palace's Attendant Shadow）相关展示与技能机制信息。",
       "url": "https://genshin.hoyoverse.com/m/en/news",
-      "source_name": "Genshin Impact 官网"
+      "source_name": "Genshin Impact 官网",
+      "sources": [
+        {
+          "name": "Genshin Impact 官网",
+          "url": "https://genshin.hoyoverse.com/m/en/news"
+        }
+      ]
     },
     {
       "id": "manga-productions-mena-1120",
@@ -912,7 +1448,13 @@
       "title": "沙特背景发行商 Manga Productions 拿下 SEGA 新作 Stranger Than Heaven 的 MENA 发行",
       "summary": "依托 Misk 基金会的 Manga Productions 推进与日本游戏厂商的合作，拓展中东及北非（MENA）区域发行版图。",
       "url": "https://www.arabgamenews.com/post/manga-productions-to-publish-stranger-than-heaven-in-mena",
-      "source_name": "Arab Game News"
+      "source_name": "Arab Game News",
+      "sources": [
+        {
+          "name": "Arab Game News",
+          "url": "https://www.arabgamenews.com/post/manga-productions-to-publish-stranger-than-heaven-in-mena"
+        }
+      ]
     },
     {
       "id": "uae-anime-manga-shift-1115",
@@ -923,7 +1465,13 @@
       "title": "阿联酋二次元与漫画生态从内容引进向本土创作者与原创 IP 孵化延伸",
       "summary": "区域媒体报道阿联酋及阿语市场在二次元与漫画领域的创作者团队、展会与本土化内容演进。",
       "url": "https://gulfnews.com/entertainment/how-anime-and-manga-culture-in-the-uae-is-shifting-from-import-to-origin-1.500676845",
-      "source_name": "Gulf News"
+      "source_name": "Gulf News",
+      "sources": [
+        {
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/entertainment/how-anime-and-manga-culture-in-the-uae-is-shifting-from-import-to-origin-1.500676845"
+        }
+      ]
     },
     {
       "id": "wuthering-waves-38-1112",
@@ -934,7 +1482,13 @@
       "title": "鸣潮上线 3.8 版本“Lilies in a Dying Dream”，新增角色 Lily 与 Train of Souls 区域",
       "summary": "11 月 12 日开启 3.8 版本，新增 Lily、Train of Souls 区域与主线第四章第五幕，社区排期显示 4.0 版本预计 12 月下旬接档。",
       "url": "https://wutheringwavesguides.com/patches.html",
-      "source_name": "Wuthering Waves Patches"
+      "source_name": "Wuthering Waves Patches",
+      "sources": [
+        {
+          "name": "Wuthering Waves Patches",
+          "url": "https://wutheringwavesguides.com/patches.html"
+        }
+      ]
     },
     {
       "id": "hsr-46-update",
@@ -945,7 +1499,13 @@
       "title": "崩坏：星穹铁道推进 4.6 版本“Dance With the Beast Before Moonrise”",
       "summary": "官方更新 4.6 版本内容公告，第三方档期追踪显示后续 4.8 节点位于 12 月下旬窗口。",
       "url": "https://hsr.hoyoverse.com/en-us/news/166468",
-      "source_name": "Honkai: Star Rail 官网"
+      "source_name": "Honkai: Star Rail 官网",
+      "sources": [
+        {
+          "name": "Honkai: Star Rail 官网",
+          "url": "https://hsr.hoyoverse.com/en-us/news/166468"
+        }
+      ]
     },
     {
       "id": "hoyofest-worldtour-2026-1105",
@@ -956,17 +1516,23 @@
       "title": "HoYo FEST 2026 与星穹铁道 World Tour 2026 落地多地线下活动",
       "summary": "东南亚多城举办 HoYo FEST 2026 线下展区，星穹铁道同步推进跨区线下巡展。",
       "url": "https://pokde.net/gaming/mobile/ios/hoyo-fest-2026-sea",
-      "source_name": "Pokde.net"
+      "source_name": "Pokde.net",
+      "sources": [
+        {
+          "name": "Pokde.net",
+          "url": "https://pokde.net/gaming/mobile/ios/hoyo-fest-2026-sea"
+        }
+      ]
     }
   ],
   "watchlist": [
+    "出埃及记 (Exodus)",
+    "王国之心4 (Kingdom Hearts 4)",
     "回溯旋律 (Rewinding Cadence)",
     "装甲核心：囚徒的守夜 (Armored Core: Prisoner's Vigil)",
     "女神异闻录6 (Persona 6)",
     "白银之城 (Silver Palace)",
     "黄昏血族 (The Duskbloods)",
-    "巫师4 (The Witcher 4)",
-    "代号：幻影 (Code Phantom)",
-    "二重螺旋 (Duet Night Abyss)"
+    "巫师4 (The Witcher 4)"
   ]
 }
