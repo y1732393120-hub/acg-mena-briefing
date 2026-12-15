@@ -1,5 +1,15 @@
 [
   {
+    "topic": "Dawnfire",
+    "cn": "黎明之火",
+    "added_at": "2026-12-15"
+  },
+  {
+    "topic": "Project Sanguis",
+    "cn": "Project Sanguis",
+    "added_at": "2026-12-15"
+  },
+  {
     "topic": "Exodus",
     "cn": "出埃及记",
     "added_at": "2026-12-14"
@@ -27,16 +37,6 @@
   {
     "topic": "Silver Palace",
     "cn": "白银之城",
-    "added_at": "2026-12-14"
-  },
-  {
-    "topic": "The Duskbloods",
-    "cn": "黄昏血族",
-    "added_at": "2026-12-14"
-  },
-  {
-    "topic": "The Witcher 4",
-    "cn": "巫师4",
     "added_at": "2026-12-14"
   }
 ]

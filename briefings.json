@@ -1,6 +1,225 @@
 {
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "items": [
+    {
+      "id": "c2135-announced-2026-12-15",
+      "date": "2026-12-15",
+      "category": "upcoming_acg",
+      "region": "欧美",
+      "game": "C2135",
+      "title": "法国ArkRep公布暗黑忧郁风动作冒险《C2135》，垂直开放世界攀爬探索登陆主机与PC",
+      "summary": "法国开发商ArkRep公布叙事驱动第三人称动作冒险《C2135》，设定于“梦境塑造的纪念碑”中的垂直开放世界，玩家失忆醒来后需向上攀爬、摆荡、速降与弹射，追踪失落探险队并找回记忆，将登陆未指定主机与PC（Steam），发售日未定。💡 洞察：垂直开放世界与物理攀爬构成差异化卖点，法国独立团队试图以强美术风格切入中重度叙事动作赛道。",
+      "url": "https://www.gematsu.com/2026/12/dark-and-melancholic-action-adventure-game-c2135-announced-for-consoles-pc",
+      "source_name": "Gematsu",
+      "sources": [
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/dark-and-melancholic-action-adventure-game-c2135-announced-for-consoles-pc"
+        }
+      ]
+    },
+    {
+      "id": "sword-hero-prealpha-2026-12-15",
+      "date": "2026-12-15",
+      "category": "upcoming_acg",
+      "region": "全球",
+      "game": "剑之英雄（Sword Hero）",
+      "title": "开放世界RPG《剑之英雄》12月15日Steam开启公开预Alpha测试，主打NPC记忆与肢体方向战斗",
+      "summary": "《剑之英雄》发布官方预告，展示NPC日常作息与记忆系统、犯罪与声望机制、基于肢体的方向性战斗系统，玩家可成为英雄或恶徒；游戏仅登陆PC，公开预Alpha测试于2026年12月15日在Steam开启。💡 洞察：以高自由度NPC模拟与硬核战斗切入开放世界赛道，预Alpha测试意在早期积累社区口碑与愿望单。",
+      "url": "https://www.ign.com/videos/sword-hero-official-teaser-trailer",
+      "source_name": "IGN",
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/videos/sword-hero-official-teaser-trailer"
+        }
+      ]
+    },
+    {
+      "id": "sensor-tower-appmagic-ma-2026-12-15",
+      "date": "2026-12-15",
+      "category": "global_market",
+      "region": "全球",
+      "game": "移动数据平台（Mobile Data Platforms）",
+      "title": "Sensor Tower完成对AppMagic的收购整合，数据平台竞争进入并购集中期",
+      "summary": "Sensor Tower于2026年5月1日完成对AppMagic的收购（金额未披露），此前已相继收购data.ai、VG Insights、Playliner等；AppMagic月访问量约47.3万，土耳其、印度、中国为前三大流量来源。💡 洞察：第三方数据平台加速整合将抬高买量与发行决策的数据成本，中小发行商对多源交叉验证的依赖度上升。",
+      "url": "https://tavily.com/knowledge/company/0t1DEmqdnsw5",
+      "source_name": "Tavily",
+      "sources": [
+        {
+          "name": "Tavily",
+          "url": "https://tavily.com/knowledge/company/0t1DEmqdnsw5"
+        },
+        {
+          "name": "Tavily",
+          "url": "https://tavily.com/knowledge/company/ExXoSMPXGY2E"
+        }
+      ]
+    },
+    {
+      "id": "sensor-tower-nov-2026-mobile-2026-12-15",
+      "date": "2026-12-15",
+      "category": "global_market",
+      "region": "全球",
+      "game": "全球手游市场（Global Mobile Games Market）",
+      "title": "Sensor Tower：11月全球手游收入60亿美元环比降3.8%，天美怪猎新游登收入增长Top 3",
+      "summary": "Sensor Tower发布2026年11月全球手游数据：App Store与Google Play合计支出60亿美元，环比下降3.8%，美国占28.8%、中国iOS占14.3%、日本占12.6%；下载量34.7亿次环比降4.5%，印度以6亿次（17.3%）领跑；天美旗下《怪物猎人》新游进入收入增长Top 3。💡 洞察：大盘环比回落但头部新品仍能逆势冲榜，说明存量市场下IP改编与跨端品质成为少数增长引擎。",
+      "url": "https://zhuanlan.zhihu.com/p/2113769923113661146",
+      "source_name": "游戏葡萄",
+      "sources": [
+        {
+          "name": "游戏葡萄",
+          "url": "https://zhuanlan.zhihu.com/p/2113769923113661146"
+        }
+      ]
+    },
+    {
+      "id": "endfield-2-0-tga-2026-12-15",
+      "date": "2026-12-15",
+      "category": "game_update",
+      "region": "中国",
+      "game": "明日方舟：终末地",
+      "title": "《明日方舟：终末地》TGA 2026预告2.0版本，罗德岛回归可登舰探索，12月12日起送3000合成玉",
+      "summary": "GRYPHLINE在TGA 2026发布《明日方舟：终末地》2.0版本预告，展示新章节Gypsosia与初代《明日方舟》核心阵营罗德岛移动陆舰的回归，玩家可登舰探索，2.0版本定档2027年初；游戏临近一周年，已获TGA最佳手游提名及PlayStation合作伙伴奖、App Store年度iPad游戏、Google Play最佳游戏等奖项；12月12日起向创建角色并解锁邮件的玩家发放3000合成玉。💡 洞察：以初代IP核心符号“罗德岛”做周年内容钩子，配合免费抽卡资源与跨平台奖项背书，意在稳住老玩家并撬动主机/PC新用户。",
+      "url": "https://www.gamespress.com/en-US/GRYPHLINEs-Arknights-Endfield-Wins-Best-Mobile-Game-at-The-Game-Awards",
+      "source_name": "Games Press",
+      "sources": [
+        {
+          "name": "Games Press",
+          "url": "https://www.gamespress.com/en-US/GRYPHLINEs-Arknights-Endfield-Wins-Best-Mobile-Game-at-The-Game-Awards"
+        },
+        {
+          "name": "RPG Site",
+          "url": "https://www.rpgsite.net/news/21923-arknights-endfield-version-2-0-the-game-awards-2026-trailer"
+        },
+        {
+          "name": "Inven Global",
+          "url": "https://www.invenglobal.com/articles/29874/arknights-endfield-teases-rhodes-island-return-for-version-20-in-game-awards-trailer"
+        }
+      ]
+    },
+    {
+      "id": "hsr-4-8-zzz-collab-2026-12-15",
+      "date": "2026-12-15",
+      "category": "game_update",
+      "region": "中国",
+      "game": "崩坏：星穹铁道",
+      "title": "《崩坏：星穹铁道》4.8版本12月23日联动《绝区零》，登录免费送限定五星耀嘉音",
+      "summary": "《崩坏：星穹铁道》4.8版本“来自胶卷的旅客”定档12月23日，与《绝区零》联动，开拓者登录即可免费领取限定五星角色耀嘉音及养成材料；卡池同步开启艾莲与耀嘉音跃迁，复刻知更鸟·夏日与砂金·浪花；版本活动含联动玩法“阿卡迪亚交响曲”与骰子活动，签到送宠物伊欧斯；前瞻同时透露5.0版本“无名之地”及2027年第三季度与《最终幻想7重制版》系列联动。💡 洞察：米哈游以跨产品联动与免费五星降低回流门槛，同时用FF7联动预告锁定长线期待，巩固二游头部用户池。",
+      "url": "https://news.18183.com/yxxw/202612/9247098.html",
+      "source_name": "18183",
+      "sources": [
+        {
+          "name": "18183",
+          "url": "https://news.18183.com/yxxw/202612/9247098.html"
+        },
+        {
+          "name": "TapTap",
+          "url": "https://www.taptap.cn/app/711581/topic"
+        }
+      ]
+    },
+    {
+      "id": "wuwa-4-0-preview-2026-12-15",
+      "date": "2026-12-15",
+      "category": "game_update",
+      "region": "中国",
+      "game": "鸣潮",
+      "title": "《鸣潮》4.0版本定档12月22日，新联邦区域开启，赛博朋克联动返场并加码免费抽卡福利",
+      "summary": "《鸣潮》4.0版本“余烬长明”定档12月22日，开启新章节与新联邦区域，新角色安娜与露希尔进入卡池；官方确认《赛博朋克：边缘行者》联动唤取、幻梦珊瑚商店与圆梦调音活动全部返场，露西与丽贝卡复刻；版本前后赠送星声与免费抽卡资源，社区汇总称福利量级高于常规版本。💡 洞察：联动返场叠加高额免费福利是典型的回流拉新组合拳，意在年末档期抢占二游用户时长与付费预算。",
+      "url": "https://post.smzdm.com/p/a26qx9kd",
+      "source_name": "什么值得买",
+      "sources": [
+        {
+          "name": "什么值得买",
+          "url": "https://post.smzdm.com/p/a26qx9kd"
+        },
+        {
+          "name": "METAMMO",
+          "url": "https://metammo.com/upcoming-games/gacha"
+        }
+      ]
+    },
+    {
+      "id": "tga2026-project-sanguis-2026-12-15",
+      "date": "2026-12-15",
+      "category": "breaking_radar",
+      "region": "日韩",
+      "game": "Project Sanguis",
+      "title": "三上真司TGA 2026公布新作《Project Sanguis》首支预告",
+      "summary": "三上真司在TGA 2026首次公开其新作《Project Sanguis》预告，官方称其一直致力于打造新型游戏体验，此次为玩家带来其下一个世界的第一瞥。💡 洞察：三上真司个人品牌仍是恐怖动作赛道的稀缺资产，新作立项即获全球曝光，有望成为发行商争夺的头部独占筹码。",
+      "url": "https://www.facebook.com/thegameawards/posts/shinji-mikami-has-always-pushed-to-build-new-types-of-games-now-its-time-to-get-/1209920654887427",
+      "source_name": "The Game Awards",
+      "sources": [
+        {
+          "name": "The Game Awards",
+          "url": "https://www.facebook.com/thegameawards/posts/shinji-mikami-has-always-pushed-to-build-new-types-of-games-now-its-time-to-get-/1209920654887427"
+        }
+      ]
+    },
+    {
+      "id": "tga2026-tales-abyss-reprise-2026-12-15",
+      "date": "2026-12-15",
+      "category": "breaking_radar",
+      "region": "日韩",
+      "game": "深渊传说：重奏（Tales of the Abyss: Reprise）",
+      "title": "《深渊传说：重奏》TGA 2026世界首曝，经典传说系列现代重制版定档2027年",
+      "summary": "TGA 2026世界首映《深渊传说：重奏》预告，为《深渊传说》的现代重制版，玩家将跟随卢克·冯·法布雷踏上对抗命运的旅程，游戏定档2027年。💡 洞察：万代南梦宫以重制策略低成本激活传说系列经典IP，瞄准怀旧JRPG受众并试探新平台用户。",
+      "url": "https://www.youtube.com/watch?v=zliiYM2fbp0",
+      "source_name": "IGN",
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://www.youtube.com/watch?v=zliiYM2fbp0"
+        },
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=XN7JStVHojI"
+        }
+      ]
+    },
+    {
+      "id": "tga2026-ff7-revelation-2026-12-15",
+      "date": "2026-12-15",
+      "category": "breaking_radar",
+      "region": "日韩",
+      "game": "最终幻想7：启示（Final Fantasy VII Revelation）",
+      "title": "《最终幻想7：启示》TGA 2026新预告展示火箭村、米德加与圆桌骑士，2027年4月8日登陆Switch 2",
+      "summary": "Square Enix在TGA 2026发布《最终幻想7：启示》新预告，首次展示火箭村、米德加与遗忘之都场景，以及圆桌骑士召唤和角色四级极限技，片尾出现《圣子降临》卡达裘彩蛋；游戏确认2027年4月8日登陆Switch 2，并宣布与《堡垒之夜》联动。💡 洞察：三部曲终章借Switch 2首发扩大用户基数，跨IP联动与电影彩蛋强化IP长线运营，但Switch 2版未纳入三部曲合集促销显示平台策略仍待理顺。",
+      "url": "https://www.nintendojo.com/news/the-game-awards-heres-a-new-final-fantasy-vii-revelation-trailer-to-gawk-at",
+      "source_name": "Nintendojo",
+      "sources": [
+        {
+          "name": "Nintendojo",
+          "url": "https://www.nintendojo.com/news/the-game-awards-heres-a-new-final-fantasy-vii-revelation-trailer-to-gawk-at"
+        },
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/game-awards-2026-announcements-recap-trailers-world-premieres-2001007191"
+        }
+      ]
+    },
+    {
+      "id": "tga2026-spyro-realm-beyond-2026-12-15",
+      "date": "2026-12-15",
+      "category": "breaking_radar",
+      "region": "欧美",
+      "game": "小龙斯派罗：彼岸之境（Spyro: A Realm Beyond）",
+      "title": "《小龙斯派罗：彼岸之境》TGA 2026官宣，系列18年来首款原创开放世界冒险定档2027年4月2日",
+      "summary": "TGA 2026正式公布《小龙斯派罗：彼岸之境》，为系列18年来首款原创冒险，采用全开放世界设计，玩家可操控紫色小龙穿越不同生态区飞行探索，2027年4月2日登陆Switch 2、PS5、PC与Xbox Series X，特别版捆绑《小龙斯派罗：重燃三部曲》重制版。💡 洞察：经典平台IP以开放世界形态重启，捆绑重制版降低老玩家转化门槛，瞄准跨平台家庭用户与怀旧市场。",
+      "url": "https://www.polygon.com/the-game-awards-2026-biggest-reveals-trailers-announcements",
+      "source_name": "Polygon",
+      "sources": [
+        {
+          "name": "Polygon",
+          "url": "https://www.polygon.com/the-game-awards-2026-biggest-reveals-trailers-announcements"
+        },
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=d9j4twTiRuk"
+        }
+      ]
+    },
     {
       "id": "infinity-nikki-code-2026-12-14",
       "date": "2026-12-14",
@@ -1526,13 +1745,13 @@
     }
   ],
   "watchlist": [
+    "黎明之火 (Dawnfire)",
+    "Project Sanguis",
     "出埃及记 (Exodus)",
     "王国之心4 (Kingdom Hearts 4)",
     "回溯旋律 (Rewinding Cadence)",
     "装甲核心：囚徒的守夜 (Armored Core: Prisoner's Vigil)",
     "女神异闻录6 (Persona 6)",
-    "白银之城 (Silver Palace)",
-    "黄昏血族 (The Duskbloods)",
-    "巫师4 (The Witcher 4)"
+    "白银之城 (Silver Palace)"
   ]
 }
