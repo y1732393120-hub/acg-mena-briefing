@@ -1,5 +1,10 @@
 [
   {
+    "topic": "The Duskbloods",
+    "cn": "黄昏血族",
+    "added_at": "2026-12-16"
+  },
+  {
     "topic": "Dawnfire",
     "cn": "黎明之火",
     "added_at": "2026-12-15"
@@ -32,11 +37,6 @@
   {
     "topic": "Persona 6",
     "cn": "女神异闻录6",
-    "added_at": "2026-12-14"
-  },
-  {
-    "topic": "Silver Palace",
-    "cn": "白银之城",
     "added_at": "2026-12-14"
   }
 ]

@@ -1,6 +1,233 @@
 {
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "items": [
+    {
+      "id": "mena-gulf-gaming-market-2026-12-16",
+      "date": "2026-12-16",
+      "category": "mena_market",
+      "region": "沙特与阿联酋",
+      "game": "中东游戏市场（MENA Gaming Market）",
+      "title": "海湾三国游戏市场 2024 年达 20 亿美元，预计 2029 年增至 28 亿美元，玩家支出超日本",
+      "summary": "据 Niko Partners 数据，沙特、阿联酋与埃及三国 2024 年游戏市场规模合计 20 亿美元，预计 2029 年增至 28 亿美元，复合年增长率近 7%。三国拥有约 8400 万玩家，中东玩家支出已超过日本。沙特王储穆罕默德·本·萨勒曼是电竞世界杯的推动者，政府持续加码电竞基础设施与赛事投入。💡 洞察：海湾市场以“高 ARPU + 政府资本驱动”成为全球游戏增长新极，腾讯、索尼、微软正通过本地化内容与免费模式抢占份额，但赛事落地受地缘政治扰动，投资回报周期仍存不确定性。",
+      "url": "https://www.agbi.com/analysis/gaming/2026/01/gulfs-big-spending-players-push-video-games-industry-to-level-up",
+      "source_name": "AGBI",
+      "sources": [
+        {
+          "name": "AGBI",
+          "url": "https://www.agbi.com/analysis/gaming/2026/01/gulfs-big-spending-players-push-video-games-industry-to-level-up"
+        }
+      ]
+    },
+    {
+      "id": "ananta-launch-2027-2026-12-16",
+      "date": "2026-12-16",
+      "category": "upcoming_acg",
+      "region": "中国",
+      "game": "无限大（ANANTA）",
+      "title": "网易《无限大》定档 2027 年 1 月 15 日全球上线，承诺不设角色抽卡，预约破 2750 万",
+      "summary": "网易与 Naked Rain 工作室宣布开放世界都市 RPG《无限大（ANANTA）》将于 2027 年 1 月 15 日全球上线，登陆 PS5、PC（Steam 及自有启动器）、iOS 与 Android，免费游玩。官方发布 8 分钟玩法概览预告，展示第二座城市“重霄”、功夫战斗与新角色赵昭。商业化方面承诺不设角色抽卡，所有可玩角色可通过游玩获得，付费集中于服装、载具与住宅等个性化定制。游戏预约量已突破 2750 万，30 万与 35 万档预约奖励分别为 100 张 Jillion 券与额外角色服装。PS5 预购礼包售价 10 美元，含额外货币与材料；上海线下试玩会将于 2027 年 1 月 8 日至 9 日举行。💡 洞察：网易以“无角色抽卡”作为差异化核弹级卖点冲击二游付费范式，若商业化落地成立将重塑玩家对二游付费结构的预期，但“不抽角色后如何变现”仍是其最大不确定性。",
+      "url": "https://www.ldshop.gg/blog/ananta/ananta-release-date.html",
+      "source_name": "LDShop",
+      "sources": [
+        {
+          "name": "LDShop",
+          "url": "https://www.ldshop.gg/blog/ananta/ananta-release-date.html"
+        },
+        {
+          "name": "MMOHuts",
+          "url": "https://mmohuts.com/news/ananta-gets-an-eight-minute-gameplay-overview-ahead-of-2027-launch"
+        },
+        {
+          "name": "endgametools",
+          "url": "https://endgametools.com/en/ananta"
+        }
+      ]
+    },
+    {
+      "id": "endfield-2-0-tga-2026-12-16",
+      "date": "2026-12-16",
+      "category": "game_update",
+      "region": "中国",
+      "game": "明日方舟：终末地",
+      "title": "《明日方舟：终末地》TGA 2026 获最佳移动游戏，2.0 版本 2027 年 1 月 6 日回归罗德岛",
+      "summary": "在 The Game Awards 2026 上，GRYPHLINE 公布《明日方舟：终末地》2.0 版本预告片，游戏荣获最佳移动游戏奖。2.0 版本定于 2027 年 1 月 6 日上线，玩家将前往 Gypsosia 的 Cretaceous Frontiers，并可登舰探索原版《明日方舟》核心阵营的移动陆行舰“罗德岛”。游戏支持跨平台进度互通，原生 120 FPS，支持 DLSS 4.5、改进版 PSSR 与 FSR 3，免费游玩并持续推出免费内容更新。💡 洞察：终末地借 TGA 获奖与“回归罗德岛”情怀牌强化 IP 联动，跨端 120 帧与画质技术堆料显示其冲击主机级二游标杆的野心，2.0 版本将是其上线一周年后的关键留存考验。",
+      "url": "https://www.gamespress.com/en-US/GRYPHLINEs-Arknights-Endfield-Wins-Best-Mobile-Game-at-The-Game-Awards",
+      "source_name": "Games Press",
+      "sources": [
+        {
+          "name": "Games Press",
+          "url": "https://www.gamespress.com/en-US/GRYPHLINEs-Arknights-Endfield-Wins-Best-Mobile-Game-at-The-Game-Awards"
+        },
+        {
+          "name": "RPGamer",
+          "url": "https://rpgamer.com/2026/12/arknights-endfield-teases-version-2-0-update"
+        },
+        {
+          "name": "Wisevoter",
+          "url": "https://wisevoter.com/world/2026/12/11/arknights-endfield-trailer-rhodes-island"
+        }
+      ]
+    },
+    {
+      "id": "hsr-4-7-update-2026-12-16",
+      "date": "2026-12-16",
+      "category": "game_update",
+      "region": "中国",
+      "game": "崩坏：星穹铁道",
+      "title": "《崩坏：星穹铁道》4.7 版本上线，限定五星“星神阿哈”带动 11 月全球移动端收入环比增约 230%",
+      "summary": "《崩坏：星穹铁道》于 11 月 11 日推出 4.7 版本“此刻，将群星付之一笑”，限定五星角色“星神阿哈”及配套活动同步上线，带动游戏当日全球移动端收入升至 2026 年以来第二高位。Sensor Tower 数据显示，该游戏 11 月全球移动端收入环比增长约 230%，超越《原神》成为米哈游当月收入最高产品，贡献发行商过半收入。4.0 版本起还推出“入园礼遇”登录即领限定五星角色及直升 60 级养成材料补给。💡 洞察：星穹铁道以“高人气星神角色 + 登录送五星”双引擎驱动收入脉冲，验证了米哈游在二游赛道“版本更新即收入周期”的成熟运营模型，也加剧了与《原神》内部资源分配的博弈。",
+      "url": "https://wap.stockstar.com/detail/IG2026121000014455",
+      "source_name": "证券之星",
+      "sources": [
+        {
+          "name": "证券之星",
+          "url": "https://wap.stockstar.com/detail/IG2026121000014455"
+        },
+        {
+          "name": "好游快爆",
+          "url": "https://www.3839.com/a/138206.htm"
+        }
+      ]
+    },
+    {
+      "id": "zzz-3-4-update-2026-12-16",
+      "date": "2026-12-16",
+      "category": "game_update",
+      "region": "中国",
+      "game": "绝区零",
+      "title": "《绝区零》3.4 版本上线：新 S 级代理人挽昼登场，累计登录送 10 加密母带与 300 菲林补偿",
+      "summary": "《绝区零》3.4 版本已上线，持续 42 天至 2027 年 1 月 13 日。版本新增 S 级代理人“挽昼（燎源·锋御）”，并推出“点映返礼”累计充值活动，可得 S 级代理人及可自选卡芙卡专属音擎、动态壁纸与名片等奖励；“全新放送”累计登录 7 天送加密母带 10。官方同时发放 300 菲林问题修复补偿，领取截止 2027 年 1 月 1 日。版本还新增 PS5 奖杯组“长日终尽”、关卡“破碎的布亚斯特”“巢主空洞”及隐藏空间探索委托。💡 洞察：米哈游以“新 S 级 + 累计充值自选音擎 + 登录送抽”组合拳拉高版本付费深度与留存，42 天固定周期显示其版本工业化节奏已高度标准化，意在稳住核心用户大盘。",
+      "url": "https://zenless.hoyoverse.com/zh-cn/news/167559",
+      "source_name": "绝区零官方网站",
+      "sources": [
+        {
+          "name": "绝区零官方网站",
+          "url": "https://zenless.hoyoverse.com/zh-cn/news/167559"
+        }
+      ]
+    },
+    {
+      "id": "wuwa-4-0-preview-2026-12-16",
+      "date": "2026-12-16",
+      "category": "game_update",
+      "region": "中国",
+      "game": "鸣潮",
+      "title": "《鸣潮》4.0 年度篇章“永明的烬焰”12 月 22 日上线，新角色安娜/露希尔与机甲载具“隧铠”登场",
+      "summary": "《鸣潮》4.0 版本“永明的烬焰”将于 2026 年 12 月 22 日上线，作为年度篇章开启新联邦区域。新角色安娜与露希尔登场，赛博朋克联动角色露西与丽贝卡在独立联动卡池返场。版本核心新增可穿戴式机甲载具“隧铠”，兼具翱翔自由度与科考摩托速度，支持空中悬停、远程与近战攻击及角色切换协击，并首次开放真正的水下自由探索区域。前瞻直播确认登陆即送十连抽、涂装与武器，另有 300 星声兑换码等福利。💡 洞察：《鸣潮》以“机甲载具 + 水下探索”作为 4.0 技术迭代卖点，延续其“内容推动技术、技术反哺内容”的正向循环，在二游开放世界赛道中以移动方式差异化对抗《原神》与《异环》的竞争。",
+      "url": "https://www.sohu.com/a/1113045010_116000",
+      "source_name": "搜狐（触乐）",
+      "sources": [
+        {
+          "name": "搜狐（触乐）",
+          "url": "https://www.sohu.com/a/1113045010_116000"
+        },
+        {
+          "name": "Kaption",
+          "url": "https://kaption.one/news"
+        },
+        {
+          "name": "TapTap",
+          "url": "https://www.taptap.cn/game-event/10245"
+        }
+      ]
+    },
+    {
+      "id": "sensor-tower-nov-2026-china-2026-12-16",
+      "date": "2026-12-16",
+      "category": "global_market",
+      "region": "中国",
+      "game": "三角洲行动（Delta Force）",
+      "title": "Sensor Tower：11 月 35 家中国厂商入围全球手游发行商 TOP 100，合计吸金 19 亿美元",
+      "summary": "Sensor Tower 数据显示，2026 年 11 月共 35 家中国厂商入围全球手游发行商收入榜 TOP 100，合计吸金 19 亿美元，占 TOP 100 总收入的 39.5%。腾讯蝉联榜首，11 月全球手游收入环比增长 5%，其中《三角洲行动》推出“微光”赛季并与《影之刃零》跨 IP 联动，移动端全球收入于 11 月 4 日、5 日分别环比飙升 245% 和 124%，连续一周登顶中国 iOS 畅销榜，11 月 5 日更跻身全球手游畅销总榜冠军，上线以来全球移动端累计收入达 12 亿美元。点点互动稳居亚军，《Whiteout Survival》与《Kingshot》感恩节活动期间收入环比分别增长 68% 和 38%。米哈游 11 月全球手游收入环比增长 78%，《崩坏：星穹铁道》4.7 版本带动当日收入升至年内第二高位，11 月收入环比增长约 230%，超越《原神》成为米哈游当月收入最高产品。鹰角网络 11 月收入环比增长 81%，《明日方舟》限定干员塔露拉活动当天登顶中国 iOS 畅销榜，中国大陆 iOS 版本收入环比增长 250%。💡 洞察：中国厂商以“赛季更新 + 跨 IP 联动 + 节日运营”三线驱动收入脉冲，头部厂商正从单一产品依赖转向多产品矩阵接力，二游赛道内部竞争已进入版本节奏与福利密度的精细化比拼阶段。",
+      "url": "https://hk.investing.com/news/stock-market-news/article-1798788",
+      "source_name": "智通财经",
+      "sources": [
+        {
+          "name": "智通财经",
+          "url": "https://hk.investing.com/news/stock-market-news/article-1798788"
+        },
+        {
+          "name": "网易",
+          "url": "https://m.163.com/dy/article/LDPI9BD005198UNI.html?clickfrom=subscribe"
+        },
+        {
+          "name": "东方财富网",
+          "url": "https://caifuhao.eastmoney.com/news/20261210113624362621440"
+        }
+      ]
+    },
+    {
+      "id": "tga2026-nakwon-2026-12-16",
+      "date": "2026-12-16",
+      "category": "breaking_radar",
+      "region": "日韩",
+      "game": "乐园：最后的乐园（Nakwon: Last Paradise）",
+      "title": "Nexon 新作《乐园：最后的乐园》TGA 2026 首曝预告，暗黑契约叙事引关注",
+      "summary": "Nexon 在 The Game Awards 2026 上首次公开新作《乐园：最后的乐园（Nakwon: Last Paradise）》的预告片，预告以韩语配音呈现“契约与服从”的暗黑叙事基调，玩家需在乐园之外执行任务。该作是 Nexon 在中重度叙事驱动型产品线上的新尝试。💡 洞察：Nexon 借 TGA 全球舞台推韩语叙事新 IP，意在突破其传统 MMO 与休闲品类标签，向主机级叙事体验靠拢，但全球本地化与发行节奏仍待观察。",
+      "url": "https://www.youtube.com/watch?v=Duhn1IfevWU",
+      "source_name": "GamersPrey",
+      "sources": [
+        {
+          "name": "GamersPrey",
+          "url": "https://www.youtube.com/watch?v=Duhn1IfevWU"
+        }
+      ]
+    },
+    {
+      "id": "tga2026-silver-palace-2026-12-16",
+      "date": "2026-12-16",
+      "category": "breaking_radar",
+      "region": "全球",
+      "game": "银色宫殿（Silver Palace）",
+      "title": "二次元悬疑 RPG《银色宫殿》TGA 2026 发布 1.0 剧情预告，12 月 14 日全球上线",
+      "summary": "二次元悬疑 RPG《银色宫殿（Silver Palace）》在 The Game Awards 2026 上发布 1.0 版本剧情预告片，游戏围绕“真相与信任”的悬疑叙事展开，已于 12 月 14 日全球上线，登陆 PC、PS5、iOS 与 Android。💡 洞察：该作以“悬疑叙事 + 二次元”差异化定位切入拥挤的二游赛道，跨端同步首发显示其对全球多平台用户的野心，但上线窗口紧邻 TGA 流量高峰，买量成本与留存表现将是关键考验。",
+      "url": "https://www.youtube.com/watch?v=J08BGx7PfFU",
+      "source_name": "Game In Faith",
+      "sources": [
+        {
+          "name": "Game In Faith",
+          "url": "https://www.youtube.com/watch?v=J08BGx7PfFU"
+        }
+      ]
+    },
+    {
+      "id": "tga2026-duskbloods-2026-12-16",
+      "date": "2026-12-16",
+      "category": "breaking_radar",
+      "region": "全球",
+      "game": "黄昏血族（The Duskbloods）",
+      "title": "FromSoftware 多人战斗 RPG《黄昏血族》定档 2027 年 3 月 18 日",
+      "summary": "在 The Game Awards 2026 上，FromSoftware 开发的独占多人战斗 RPG《黄昏血族（The Duskbloods）》正式公布发售日期为 2027 年 3 月 18 日。该作是 FromSoftware 在《艾尔登法环》之后面向多人联机赛道的重要布局，主打 PvPvE 式战斗体验。💡 洞察：FromSoftware 首次将“魂系”战斗基因注入多人竞技框架，若成功将开辟高粘性长线运营新品类，对现有服务型动作游戏格局构成直接冲击。",
+      "url": "https://www.facebook.com/mxdwn/posts/the-game-awards-2026-the-duskbloods-launching-march-18-2027-thegameawards/1800539315405327",
+      "source_name": "mxdwn",
+      "sources": [
+        {
+          "name": "mxdwn",
+          "url": "https://www.facebook.com/mxdwn/posts/the-game-awards-2026-the-duskbloods-launching-march-18-2027-thegameawards/1800539315405327"
+        }
+      ]
+    },
+    {
+      "id": "tga2026-kingdom-hearts-4-2026-12-16",
+      "date": "2026-12-16",
+      "category": "breaking_radar",
+      "region": "全球",
+      "game": "王国之心4（Kingdom Hearts 4）",
+      "title": "TGA 2026 公布《王国之心4》全新世界：动物城与幽灵公馆，2027年末发售",
+      "summary": "在 The Game Awards 2026 上，Square Enix 公布了《王国之心4》的全新预告片，首次展示了迪士尼《疯狂动物城》主题世界以及《幽灵公馆》关卡，并确认游戏将于 2027 年末发售。这是该系列首次引入《疯狂动物城》IP，进一步扩展了迪士尼授权宇宙的广度。💡 洞察：Square Enix 借 TGA 高流量窗口持续释放迪士尼 IP 联动红利，以“新世界”作为长线预热锚点，意在维持系列核心粉丝热度并拉高 2027 年末商战档期的首发预期。",
+      "url": "https://www.polygon.com/the-game-awards-2026-biggest-reveals-trailers-announcements",
+      "source_name": "Polygon",
+      "sources": [
+        {
+          "name": "Polygon",
+          "url": "https://www.polygon.com/the-game-awards-2026-biggest-reveals-trailers-announcements"
+        },
+        {
+          "name": "ComicBook.com",
+          "url": "https://comicbook.com/gaming/news/every-trailer-and-announcement-from-the-game-awards-2026"
+        }
+      ]
+    },
     {
       "id": "c2135-announced-2026-12-15",
       "date": "2026-12-15",
@@ -1745,13 +1972,13 @@
     }
   ],
   "watchlist": [
+    "黄昏血族 (The Duskbloods)",
     "黎明之火 (Dawnfire)",
     "Project Sanguis",
     "出埃及记 (Exodus)",
     "王国之心4 (Kingdom Hearts 4)",
     "回溯旋律 (Rewinding Cadence)",
     "装甲核心：囚徒的守夜 (Armored Core: Prisoner's Vigil)",
-    "女神异闻录6 (Persona 6)",
-    "白银之城 (Silver Palace)"
+    "女神异闻录6 (Persona 6)"
   ]
 }
