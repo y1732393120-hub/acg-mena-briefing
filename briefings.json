@@ -2,6 +2,177 @@
   "updated_at": "2026-12-16",
   "items": [
     {
+      "id": "esl-saudi-relocation-2026-12-16",
+      "date": "2026-12-16",
+      "category": "mena_market",
+      "region": "沙特与阿联酋",
+      "game": "ESL Pro League Season 25（CS2）",
+      "title": "ESL Pro League S25 因中东局势从沙特改址瑞典斯德哥尔摩",
+      "summary": "ESL 宣布 CS2 赛事 ESL Pro League Season 25（原定 2027 年 3 月 3—15 日于沙特举行）改至斯德哥尔摩 ESL 演播室举办，原因是中东持续冲突；此前 2026 年电竞世界杯已从利雅得移至巴黎，首届电竞国家杯也推迟至 2027 年以便在利雅得举办。💡 洞察：地缘风险正迫使沙特电竞资产从“赛事落地”转向“投资与主办权保留”，短期削弱其线下赛事枢纽地位，但 2027 年 EWC 与 ENC 仍锚定利雅得，长期战略未变。",
+      "url": "https://insider-gaming.com/esl-pro-league-season-25-moved-from-saudi-arabia",
+      "source_name": "Insider Gaming",
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/esl-pro-league-season-25-moved-from-saudi-arabia"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/esports-events-calendar-2027"
+        },
+        {
+          "name": "Swil-News",
+          "url": "https://news.supwil.com/en/news/gaming/2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "hsr-4-8-preview-2026-12-16",
+      "date": "2026-12-16",
+      "category": "game_update",
+      "region": "中国",
+      "game": "崩坏：星穹铁道",
+      "title": "《崩坏：星穹铁道》4.8 前瞻汇总：免费送限定五星、SP 流萤与 SP 卡芙卡官宣",
+      "summary": "《崩坏：星穹铁道》4.8 前瞻直播汇总显示，版本将免费赠送限定五星角色（含耀嘉音/艾莲等联动与复刻卡池），并官宣 5.0 版本 SP 流萤、SP 卡芙卡及多位卫星角色，同时公布 2027 年夏季与《最终幻想》联动蒂法等情报；4.7 版本曾提供景元/卡芙卡/丹恒·饮月/镜流/花火/黄泉/砂金自选五星福利。💡 洞察：星铁以“免费五星+SP 老角色+顶级 IP 联动”三线并行拉高版本期待值，5.0 新命途体系将决定其能否在二游存量战中重启增长曲线。",
+      "url": "https://www.3839.com/a/138206.htm",
+      "source_name": "好游快爆",
+      "sources": [
+        {
+          "name": "好游快爆",
+          "url": "https://www.3839.com/a/138206.htm"
+        },
+        {
+          "name": "证券之星",
+          "url": "https://wap.stockstar.com/detail/IG2026121000014455"
+        },
+        {
+          "name": "哔哩哔哩",
+          "url": "https://www.bilibili.com/video/BV1hNCtzREdR?spm_id_from=333.788.recommend_more_video.1"
+        }
+      ]
+    },
+    {
+      "id": "wuthering-4-0-2026-12-16",
+      "date": "2026-12-16",
+      "category": "game_update",
+      "region": "中国",
+      "game": "鸣潮",
+      "title": "《鸣潮》4.0 年度篇章“永明的烬焰”前瞻：新联邦、隧铠机甲与水下探索",
+      "summary": "《鸣潮》4.0 版本“永明的烬焰”前瞻直播定档，官方释出新角色安娜、露希尔与可穿戴机甲“隧铠”实机；隧铠兼具翱翔自由度与科考摩托速度，支持空中悬停、远程与近战攻击及角色协击，并作为 4.0 首次开放水下区域“空泡”探索的关键载具，同时新增共鸣模态“恒谐”与复刻角色清宵等。💡 洞察：库洛以“载具+水下+机甲”连续技术迭代构建开放世界探索壁垒，4.0 年度篇章是拉新与回流的关键节点，福利与卡池规划将直接决定春节档流水弹性。",
+      "url": "https://www.sohu.com/a/1113045010_116000",
+      "source_name": "触乐",
+      "sources": [
+        {
+          "name": "触乐",
+          "url": "https://www.sohu.com/a/1113045010_116000"
+        },
+        {
+          "name": "游民星空",
+          "url": "https://www.gamersky.com/news/202612/2264788.shtml"
+        },
+        {
+          "name": "TapTap",
+          "url": "https://www.taptap.cn/game-event/10245"
+        }
+      ]
+    },
+    {
+      "id": "sensor-tower-nov-cn-2026-12-16",
+      "date": "2026-12-16",
+      "category": "global_market",
+      "region": "中国",
+      "game": "中国手游发行商全球收入榜（2026年11月）",
+      "title": "Sensor Tower：11 月 35 家中国厂商入围全球 TOP100，合计吸金 19 亿美元",
+      "summary": "Sensor Tower 数据显示，2026 年 11 月共 35 家中国厂商入围全球手游发行商收入 TOP100，合计收入 19 亿美元，占 TOP100 总收入 39.5%；腾讯、点点互动、柠檬微趣、网易稳居前四，米哈游、灵犀互娱、鹰角、叠纸因版本更新与活动运营收入大增。腾讯环比增 5%，《胜利女神：妮姬》四周年庆收入环比增约 180% 并登顶全球 RPG 手游收入榜；《三角洲行动》“微光”赛季联动《影之刃零》，11 月 4—5 日收入环比飙升 245% 与 124%，累计移动端收入达 12 亿美元；点点互动《Whiteout Survival》《Kingshot》感恩节活动周收入环比增 68% 与 38%。💡 洞察：中国厂商已占全球头部手游收入近四成，增长引擎从买量转向“版本更新+IP 联动+节日运营”的复合节奏，头部集中度进一步提升。",
+      "url": "https://www.sensortower.cn/zh-CN/blog/2026-11-cn-publisher-ranking",
+      "source_name": "Sensor Tower",
+      "sources": [
+        {
+          "name": "Sensor Tower",
+          "url": "https://www.sensortower.cn/zh-CN/blog/2026-11-cn-publisher-ranking"
+        },
+        {
+          "name": "智通财经",
+          "url": "https://hk.investing.com/news/stock-market-news/article-1798788"
+        },
+        {
+          "name": "东方财富网",
+          "url": "https://caifuhao.eastmoney.com/news/20261210113624362621440"
+        }
+      ]
+    },
+    {
+      "id": "tales-abyss-reprise-2026-12-16",
+      "date": "2026-12-16",
+      "category": "breaking_radar",
+      "region": "日韩",
+      "game": "深渊传说：重制版（Tales of the Abyss: Reprise）",
+      "title": "《深渊传说：重制版》TGA 2026 全球首曝，2027 年登陆 PS5/Switch 2/Xbox/Steam",
+      "summary": "万代南梦宫在 TGA 2026 压轴环节公布《深渊传说：重制版》世界首映预告，以现代重制形式再现卢克·冯·法布雷反抗宿命的故事，确认 2027 年登陆 PS5、Nintendo Switch 2、Xbox Series X/S 与 Steam。💡 洞察：经典传说系列以重制版回归并同步登陆 Switch 2，显示日系 RPG 厂商正借新主机窗口重启老 IP，争夺怀旧与新生代双重用户。",
+      "url": "https://www.youtube.com/watch?v=XN7JStVHojI",
+      "source_name": "The Game Awards 官方频道",
+      "sources": [
+        {
+          "name": "The Game Awards 官方频道",
+          "url": "https://www.youtube.com/watch?v=XN7JStVHojI"
+        },
+        {
+          "name": "GameTrailers",
+          "url": "https://www.youtube.com/watch?v=PgDmVSz0EUg"
+        }
+      ]
+    },
+    {
+      "id": "ananta-trailer-2026-12-16",
+      "date": "2026-12-16",
+      "category": "breaking_radar",
+      "region": "全球",
+      "game": "无限大（ANANTA）",
+      "title": "《无限大》TGA 前发布玩法总览预告，确认 1 月 15 日上线且不设角色抽卡",
+      "summary": "网易 Naked Rain 开发的都市开放世界 RPG《无限大》在 TGA 2026 前于 X 与 YouTube 发布玩法总览预告，确认 2027 年 1 月 15 日全球上线 PS5、PC、iOS、Android；预告展示新星城与凌霄城双城探索、可定制载具、武术连招、ACD 探员 Taffy/Richie/Seymour 独立剧情，并确认不设角色抽卡，付费集中于服装、载具与住宅外观。💡 洞察：以“去角色抽卡”切入二游红海，直接对标《GTA6》式都市开放世界，若商业化承诺落地将重塑二次元开放世界的付费预期。",
+      "url": "https://opencritic.com/news/41212/long-anticipated-ananta-reveals-official-trailer-ahead-of-the-game-awards",
+      "source_name": "OpenCritic",
+      "sources": [
+        {
+          "name": "OpenCritic",
+          "url": "https://opencritic.com/news/41212/long-anticipated-ananta-reveals-official-trailer-ahead-of-the-game-awards"
+        },
+        {
+          "name": "TheGamer",
+          "url": "https://www.thegamer.com/long-anticipated-ananta-reveals-official-trailer-game-awards"
+        },
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/videos/ananta-gameplay-trailer-breakdown-burning-questions"
+        }
+      ]
+    },
+    {
+      "id": "tga2026-recap-2026-12-16",
+      "date": "2026-12-16",
+      "category": "breaking_radar",
+      "region": "全球",
+      "game": "TGA 2026 年度游戏盛典（The Game Awards 2026）",
+      "title": "TGA 2026 落幕：《GTA6》夺年度游戏，超65款新作与重磅续作集中官宣",
+      "summary": "2026 年 TGA 于 12 月 10 日在洛杉矶 Peacock Theater 举行，官方确认《GTA6》获年度游戏；整场公布超 65 款作品，包括《生化危机：维罗妮卡》《生化危机：安魂曲 斯宾塞回响》《星球大战：旧共和国武士 重制版》《女神异闻录6》《王国之心4》（新增鬼屋与疯狂动物城世界）、《最终幻想7：启示录》（2027 年 4 月 9 日）、《战神：劳菲》（2027 年 5 月 20 日）、《巫师4》（2028）、《古墓丽影：亚特兰蒂斯遗产》（2027 年 2 月 12 日）、《辛普森一家：打砸抢 重制版》及《逆转裁判》新章等。💡 洞察：TGA 已从颁奖礼升级为全球发行商年度定档与 IP 续作集中释放的超级窗口，2027—2028 年主机与跨端大作排期高度拥挤，二线与独立团队需避开头部档期。",
+      "url": "https://mobalytics.gg/gamebase/previews/the-game-awards-2026-recap",
+      "source_name": "Mobalytics",
+      "sources": [
+        {
+          "name": "Mobalytics",
+          "url": "https://mobalytics.gg/gamebase/previews/the-game-awards-2026-recap"
+        },
+        {
+          "name": "ComicBook.com",
+          "url": "https://comicbook.com/gaming/news/every-trailer-and-announcement-from-the-game-awards-2026"
+        },
+        {
+          "name": "ScreenRant",
+          "url": "https://screenrant.com/game-awards-2026-announcements-trailers-reveals-world-premieres"
+        }
+      ]
+    },
+    {
       "id": "phantom-blade-zero-global-2026-12-16",
       "date": "2026-12-16",
       "category": "global_market",
@@ -36,31 +207,6 @@
         {
           "name": "Steam社区",
           "url": "https://steamcommunity.com/app/4508340?l=schinese&curator_clanid=7048508"
-        }
-      ]
-    },
-    {
-      "id": "hsr-4-8-preview-2026-12-16",
-      "date": "2026-12-16",
-      "category": "game_update",
-      "region": "中国",
-      "game": "崩坏：星穹铁道",
-      "title": "《崩坏：星穹铁道》4.8前瞻送限定五星，5.0曝光SP流萤与SP卡芙卡",
-      "summary": "《崩坏：星穹铁道》4.8前瞻直播公布免费赠送限定五星辅助耀嘉音、与《绝区零》联动（艾莲等）、300星琼兑换码及多卡池安排；5.0版本曝光SP流萤、SP卡芙卡、终末新命途与老体系角色加强，并官宣2027年夏季联动《最终幻想》蒂法。此前11月11日4.7版本“此刻，将群星付之一笑”上线限定五星“星神阿哈”，带动当日全球移动端收入升至2026年第二高位，11月全球移动端收入环比增长约230%，超越《原神》成为米哈游当月收入最高产品。💡 洞察：以“免费限定五星+跨IP联动+老角色加强”组合拳维持版本热度，是米哈游在二游存量竞争中把福利转化为付费与留存的核心运营范式。",
-      "url": "https://wap.stockstar.com/detail/IG2026121000014455",
-      "source_name": "证券之星",
-      "sources": [
-        {
-          "name": "证券之星",
-          "url": "https://wap.stockstar.com/detail/IG2026121000014455"
-        },
-        {
-          "name": "哔哩哔哩",
-          "url": "https://www.bilibili.com/video/BV1hNCtzREdR?spm_id_from=333.788.recommend_more_video.1"
-        },
-        {
-          "name": "GachaFans",
-          "url": "https://gachafans.com/changes"
         }
       ]
     },
@@ -178,31 +324,6 @@
         {
           "name": "Nintendo Life",
           "url": "https://www.nintendolife.com/features/round-up-everything-announced-at-the-game-awards-2026-all-switch-2-reveals"
-        }
-      ]
-    },
-    {
-      "id": "wuthering-waves-4-0-2026-12-16",
-      "date": "2026-12-16",
-      "category": "game_update",
-      "region": "中国",
-      "game": "鸣潮",
-      "title": "《鸣潮》4.0年度篇章「永明的烬焰」12月22日开启：新载具隧铠、水下探索与新联邦",
-      "summary": "《鸣潮》4.0版本年度篇章「永明的烬焰」定档12月22日，新增可穿戴机甲载具“隧铠”（兼具翱翔自由度与科考摩托速度，可空中悬停、远程/近战攻击、切换角色触发协击，并有独立养成系统），首次开放真正可自由潜入的水下区域，新角色安娜、露希尔、莫宁等登场，新联邦区域开放，并推出全新共鸣模态“恒谐”；4.0上半卡池含安娜、爱弥斯、莫宁，下半含露希尔、清宵、达妮娅，赛博朋克联动返场；兑换码 NEWFEDERATION、CHAPTEROFTHEYEAR、MECHREADY。💡 洞察：库洛以“载具+水下探索+新体系”推动开放世界技术迭代，4.0年度篇章是《鸣潮》冲击二次元开放世界第一梯队的关键版本，水下与机甲玩法或成差异化护城河。",
-      "url": "https://www.sohu.com/a/1113045010_116000",
-      "source_name": "搜狐",
-      "sources": [
-        {
-          "name": "搜狐",
-          "url": "https://www.sohu.com/a/1113045010_116000"
-        },
-        {
-          "name": "游民星空",
-          "url": "https://www.gamersky.com/news/202612/2264788.shtml"
-        },
-        {
-          "name": "TapTap",
-          "url": "https://www.taptap.cn/moment/880554428174698073"
         }
       ]
     },
@@ -350,27 +471,6 @@
       ]
     },
     {
-      "id": "esl-pro-league-s25-relocate-2026-12-16",
-      "date": "2026-12-16",
-      "category": "mena_market",
-      "region": "沙特与阿联酋",
-      "game": "ESL Pro League Season 25（CS2）",
-      "title": "ESL Pro League S25 从沙特迁至斯德哥尔摩，中东电竞落地风险上升",
-      "summary": "ESL 宣布 CS2 的 ESL Pro League Season 25（2027 年 3 月 3-15 日，16 队）因中东局势与后勤评估从沙特迁至斯德哥尔摩工作室，签证区域与 Valve 协调调整；2026 年电竞世界杯已从利雅得移至巴黎，首届电竞国家杯推迟至 2027 年。💡 洞察：地缘风险正在改写中东电竞时间表，即便沙特资本控股的 ESL 也选择撤离，区域赛事落地确定性需重新评估。",
-      "url": "https://insider-gaming.com/esl-pro-league-season-25-moved-from-saudi-arabia",
-      "source_name": "Insider Gaming",
-      "sources": [
-        {
-          "name": "Insider Gaming",
-          "url": "https://insider-gaming.com/esl-pro-league-season-25-moved-from-saudi-arabia"
-        },
-        {
-          "name": "Swil-News",
-          "url": "https://news.supwil.com/en/news/gaming/2026-12-09"
-        }
-      ]
-    },
-    {
       "id": "mena-gaming-market-2026-12-16",
       "date": "2026-12-16",
       "category": "mena_market",
@@ -439,56 +539,6 @@
         {
           "name": "Steam News Hub",
           "url": "https://store.steampowered.com/news/group/1450625"
-        }
-      ]
-    },
-    {
-      "id": "ananta-gameplay-trailer-2026-12-16",
-      "date": "2026-12-16",
-      "category": "breaking_radar",
-      "region": "全球",
-      "game": "无限大（ANANTA）",
-      "title": "《无限大（ANANTA）》8 分钟实机预告公布，确认 2027 年 1 月 15 日全球上线且角色不抽卡",
-      "summary": "网易与 Naked Rain Studio 发布《无限大（ANANTA）》8 分钟实机玩法预告，展示都市开放世界、武术连招、载具与角色切换；官方确认游戏 2027 年 1 月 15 日登陆 PS5、PC、iOS、Android，免费游玩，角色获取不采用抽卡，仅外观、载具与家园装饰付费；PS5 预购 Supply Pack 售价 9.99 美元，预注册已破 2750 万，3000 万与 3500 万档位将解锁额外奖励。💡 洞察：以“非角色抽卡”切入二次元开放世界，直接对标原神/鸣潮的付费模型，若兑现将重塑二次元跨端产品的商业化预期。",
-      "url": "https://mmohuts.com/news/ananta-gets-an-eight-minute-gameplay-overview-ahead-of-2027-launch",
-      "source_name": "MMOHuts",
-      "sources": [
-        {
-          "name": "MMOHuts",
-          "url": "https://mmohuts.com/news/ananta-gets-an-eight-minute-gameplay-overview-ahead-of-2027-launch"
-        },
-        {
-          "name": "IGN",
-          "url": "https://www.ign.com/videos/ananta-gameplay-trailer-breakdown-burning-questions"
-        },
-        {
-          "name": "DayOne",
-          "url": "https://playday.one/2026/12/10/ananta-gets-new-gameplay-trailer-ps5-supply-pack-pre-orders-open"
-        }
-      ]
-    },
-    {
-      "id": "tga2026-reveals-2026-12-16",
-      "date": "2026-12-16",
-      "category": "breaking_radar",
-      "region": "全球",
-      "game": "TGA 2026 年度游戏大赏（The Game Awards 2026）",
-      "title": "TGA 2026 落幕：巫师4、王国之心4、黎明之火等重磅新作集中亮相",
-      "summary": "2026 年 TGA 颁奖礼集中公布多款 3A 与二次元新作：CD Projekt Red 放出《巫师4（The Witcher 4）》新预告，Lady Gaga 参演；Square Enix 公布《王国之心4（Kingdom Hearts IV）》新世界（疯狂动物城、幽灵公馆）并定档 2027 年末；FromSoftware 的 Switch 2 独占《黄昏血族（The Duskbloods）》定档 2027 年 3 月 18 日；三上真司工作室 Unbound 公布《Project Sanguis》等三款新作；《黎明之火（Dawnfire）》公布 2027 年多平台发售；《流放之路2（Path of Exile 2）》结束抢先体验转免费。💡 洞察：TGA 已从颁奖礼升级为全球发行商年度定档与 IP 续作集中释放的营销主战场，2027 年主机与跨端 3A 竞争窗口被提前锁定。",
-      "url": "https://www.polygon.com/the-game-awards-2026-biggest-reveals-trailers-announcements",
-      "source_name": "Polygon",
-      "sources": [
-        {
-          "name": "Polygon",
-          "url": "https://www.polygon.com/the-game-awards-2026-biggest-reveals-trailers-announcements"
-        },
-        {
-          "name": "GamingTrend",
-          "url": "https://gamingtrend.com/news/everything-announced-at-the-game-awards-2026"
-        },
-        {
-          "name": "Push Square",
-          "url": "https://www.pushsquare.com/features/round-up-what-was-announced-at-the-game-awards-2026"
         }
       ]
     },
@@ -2308,13 +2358,13 @@
     }
   ],
   "watchlist": [
+    "深渊传说：重制版 (Tales of the Abyss: Reprise)",
     "女神异闻录6 (Persona 6)",
     "逆转裁判：新章 (Ace Attorney: Next Chapter)",
     "银色宫殿 (Silver Palace)",
     "王国之心4 (Kingdom Hearts IV)",
     "巫师4 (The Witcher 4)",
     "黄昏血族 (The Duskbloods)",
-    "黎明之火 (Dawnfire)",
-    "Project Sanguis"
+    "黎明之火 (Dawnfire)"
   ]
 }

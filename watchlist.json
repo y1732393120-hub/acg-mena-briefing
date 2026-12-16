@@ -1,5 +1,10 @@
 [
   {
+    "topic": "Tales of the Abyss: Reprise",
+    "cn": "深渊传说：重制版",
+    "added_at": "2026-12-16"
+  },
+  {
     "topic": "Persona 6",
     "cn": "女神异闻录6",
     "added_at": "2026-12-16"
@@ -32,11 +37,6 @@
   {
     "topic": "Dawnfire",
     "cn": "黎明之火",
-    "added_at": "2026-12-15"
-  },
-  {
-    "topic": "Project Sanguis",
-    "cn": "Project Sanguis",
     "added_at": "2026-12-15"
   }
 ]
