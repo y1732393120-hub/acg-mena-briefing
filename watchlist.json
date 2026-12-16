@@ -1,5 +1,15 @@
 [
   {
+    "topic": "Ace Attorney: Next Chapter",
+    "cn": "逆转裁判：新章",
+    "added_at": "2026-12-16"
+  },
+  {
+    "topic": "Silver Palace",
+    "cn": "银色宫殿",
+    "added_at": "2026-12-16"
+  },
+  {
     "topic": "Kingdom Hearts IV",
     "cn": "王国之心4",
     "added_at": "2026-12-16"
@@ -27,16 +37,6 @@
   {
     "topic": "Exodus",
     "cn": "出埃及记",
-    "added_at": "2026-12-14"
-  },
-  {
-    "topic": "Kingdom Hearts 4",
-    "cn": "王国之心4",
-    "added_at": "2026-12-14"
-  },
-  {
-    "topic": "Rewinding Cadence",
-    "cn": "回溯旋律",
     "added_at": "2026-12-14"
   }
 ]
