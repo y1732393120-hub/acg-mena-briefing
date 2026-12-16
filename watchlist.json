@@ -1,5 +1,15 @@
 [
   {
+    "topic": "Kingdom Hearts IV",
+    "cn": "王国之心4",
+    "added_at": "2026-12-16"
+  },
+  {
+    "topic": "The Witcher 4",
+    "cn": "巫师4",
+    "added_at": "2026-12-16"
+  },
+  {
     "topic": "The Duskbloods",
     "cn": "黄昏血族",
     "added_at": "2026-12-16"
@@ -27,16 +37,6 @@
   {
     "topic": "Rewinding Cadence",
     "cn": "回溯旋律",
-    "added_at": "2026-12-14"
-  },
-  {
-    "topic": "Armored Core: Prisoner's Vigil",
-    "cn": "装甲核心：囚徒的守夜",
-    "added_at": "2026-12-14"
-  },
-  {
-    "topic": "Persona 6",
-    "cn": "女神异闻录6",
     "added_at": "2026-12-14"
   }
 ]

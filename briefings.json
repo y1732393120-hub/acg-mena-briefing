@@ -2,19 +2,212 @@
   "updated_at": "2026-12-16",
   "items": [
     {
-      "id": "mena-gulf-gaming-market-2026-12-16",
+      "id": "esl-pro-league-s25-relocate-2026-12-16",
       "date": "2026-12-16",
       "category": "mena_market",
       "region": "沙特与阿联酋",
-      "game": "中东游戏市场（MENA Gaming Market）",
-      "title": "海湾三国游戏市场 2024 年达 20 亿美元，预计 2029 年增至 28 亿美元，玩家支出超日本",
-      "summary": "据 Niko Partners 数据，沙特、阿联酋与埃及三国 2024 年游戏市场规模合计 20 亿美元，预计 2029 年增至 28 亿美元，复合年增长率近 7%。三国拥有约 8400 万玩家，中东玩家支出已超过日本。沙特王储穆罕默德·本·萨勒曼是电竞世界杯的推动者，政府持续加码电竞基础设施与赛事投入。💡 洞察：海湾市场以“高 ARPU + 政府资本驱动”成为全球游戏增长新极，腾讯、索尼、微软正通过本地化内容与免费模式抢占份额，但赛事落地受地缘政治扰动，投资回报周期仍存不确定性。",
+      "game": "ESL Pro League Season 25（CS2）",
+      "title": "ESL Pro League S25 从沙特迁至斯德哥尔摩，中东电竞落地风险上升",
+      "summary": "ESL 宣布 CS2 的 ESL Pro League Season 25（2027 年 3 月 3-15 日，16 队）因中东局势与后勤评估从沙特迁至斯德哥尔摩工作室，签证区域与 Valve 协调调整；2026 年电竞世界杯已从利雅得移至巴黎，首届电竞国家杯推迟至 2027 年。💡 洞察：地缘风险正在改写中东电竞时间表，即便沙特资本控股的 ESL 也选择撤离，区域赛事落地确定性需重新评估。",
+      "url": "https://insider-gaming.com/esl-pro-league-season-25-moved-from-saudi-arabia",
+      "source_name": "Insider Gaming",
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/esl-pro-league-season-25-moved-from-saudi-arabia"
+        },
+        {
+          "name": "Swil-News",
+          "url": "https://news.supwil.com/en/news/gaming/2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "mena-gaming-market-2026-12-16",
+      "date": "2026-12-16",
+      "category": "mena_market",
+      "region": "沙特与阿联酋",
+      "game": "中东 GCC 游戏市场（沙特 / 阿联酋 / 埃及）",
+      "title": "中东 GCC 游戏市场 2024 年 20 亿美元，预计 2029 年达 28 亿美元，沙特约 2300 万玩家",
+      "summary": "Niko Partners 数据显示沙特、阿联酋与埃及 2024 年游戏市场合计 20 亿美元，预计 2029 年增至 28 亿美元，CAGR 近 7%；波士顿咨询称沙特约 67% 居民（约 2300 万人）玩游戏，电竞世界杯落户利雅得，中东玩家支出高于日本。💡 洞察：GCC 以高 ARPU 与政府主导的电竞基建成为出海必争增量市场，本地化与线下赛事是切入关键。",
       "url": "https://www.agbi.com/analysis/gaming/2026/01/gulfs-big-spending-players-push-video-games-industry-to-level-up",
       "source_name": "AGBI",
       "sources": [
         {
           "name": "AGBI",
           "url": "https://www.agbi.com/analysis/gaming/2026/01/gulfs-big-spending-players-push-video-games-industry-to-level-up"
+        },
+        {
+          "name": "TalkEsport",
+          "url": "https://www.talkesport.com/wiki/gamers-in-saudi-arabia"
+        }
+      ]
+    },
+    {
+      "id": "infinity-nikki-birthday-2026-12-16",
+      "date": "2026-12-16",
+      "category": "game_update",
+      "region": "中国",
+      "game": "无限暖暖",
+      "title": "《无限暖暖》暖暖生日福利累计 3000+ 钻石与 10 共鸣水晶，3.0 版本创作激励开启",
+      "summary": "《无限暖暖》公布暖暖生日福利，累计可得 3000+ 钻石、10 共鸣水晶及生日免费四星套装，生日直播另有兑换码；3.0 版本「昨日之城，明日之声」创作激励活动于 11 月 26 日至 2027 年 1 月 4 日进行。💡 洞察：以生日节点做高密度福利与 UGC 激励，是叠纸维持女性向开放世界社区活跃与二创供给的常规运营节奏。",
+      "url": "https://www.taptap.cn/app/247283/topic",
+      "source_name": "TapTap",
+      "sources": [
+        {
+          "name": "TapTap",
+          "url": "https://www.taptap.cn/app/247283/topic"
+        }
+      ]
+    },
+    {
+      "id": "wuthering-waves-4-0-preview-2026-12-16",
+      "date": "2026-12-16",
+      "category": "game_update",
+      "region": "中国",
+      "game": "鸣潮",
+      "title": "《鸣潮》4.0 版本「永明的烬焰」前瞻 12 月 11 日播出，年度篇章启幕",
+      "summary": "《鸣潮》4.0 版本「永明的烬焰」前瞻通讯于 12 月 11 日 19:00 播出，为年度篇章启幕进行内容爆料；3.8 版本「垂死梦中的百合」已于 11 月 12 日上线，4.0 具体上线日期尚未公布。💡 洞察：库洛以年度篇章节点做版本跃迁，意在用大版本叙事拉回流失用户，与星铁 4.8 同日前瞻形成正面宣发对撞。",
+      "url": "https://bot.taobao.com/tool-today_discovery/detail/e27a5cfe7553dfbd9c8587b6903beded.html",
+      "source_name": "淘AI·通义千问助手",
+      "sources": [
+        {
+          "name": "淘AI·通义千问助手",
+          "url": "https://bot.taobao.com/tool-today_discovery/detail/e27a5cfe7553dfbd9c8587b6903beded.html"
+        },
+        {
+          "name": "Kaption",
+          "url": "https://kaption.one/banners"
+        },
+        {
+          "name": "搜狐（触乐）",
+          "url": "https://www.sohu.com/a/1113045010_116000"
+        }
+      ]
+    },
+    {
+      "id": "nov-global-mobile-top20-2026-12-16",
+      "date": "2026-12-16",
+      "category": "global_market",
+      "region": "全球",
+      "game": "11 月全球手游收入榜（Roblox / 崩坏：星穹铁道 / 胜利女神：妮姬）",
+      "title": "11 月全球手游榜：Roblox 5.1 亿元登顶，《崩坏：星穹铁道》暴涨 51 位至第 15，《胜利女神：妮姬》周年卡池回升",
+      "summary": "11 月全球手游收入榜中 Roblox 以 5.1 亿元接棒榜首，柠檬微趣《Gossip Harbor》4.6 亿元列第三；《崩坏：星穹铁道》凭新角色卡池与版本更新从 10 月约 800 万美元飙升至超 2600 万美元，排名暴涨 51 位至第 15；《胜利女神：妮姬》四周年「MARIA-n」与「红莲：弑神」卡池接力，收入约 1900 万美元排第 19；《怪物猎人：旅人》上市首月近 1450 万美元，日本贡献约 64%。💡 洞察：二游收入高度依赖卡池节奏，周年档前后咬合可把付费峰值延展至整月，而日本市场仍是新游首月流水的决定性变量。",
+      "url": "https://www.sohu.com/a/1112563279_204728",
+      "source_name": "搜狐",
+      "sources": [
+        {
+          "name": "搜狐",
+          "url": "https://www.sohu.com/a/1112563279_204728"
+        }
+      ]
+    },
+    {
+      "id": "hsr-4-8-preview-2026-12-16",
+      "date": "2026-12-16",
+      "category": "game_update",
+      "region": "中国",
+      "game": "崩坏：星穹铁道",
+      "title": "《崩坏：星穹铁道》4.8 版本 12 月 23 日上线，联动《绝区零》登录送限定五星耀嘉音",
+      "summary": "《崩坏：星穹铁道》4.8 版本「从胶片中来的旅人」定档 12 月 23 日，联动《绝区零》推出艾莲（冰·毁灭）与耀嘉音（量子·同谐），登录即送限定五星耀嘉音及养成材料，签到送十连与宠物伊欧斯，版本末期开放 5.0 材料预刷；5.0 将前往「无名之地」，与《最终幻想7 重制版》联动定档 2027 年第三季度。💡 洞察：以“免费限定五星+跨 IP 联动+提前刷材料”三连福利拉长版本付费窗口，是米哈游在二游存量竞争中稳住 DAU 与流水的标准组合拳。",
+      "url": "https://news.18183.com/yxxw/202612/9247098.html",
+      "source_name": "18183",
+      "sources": [
+        {
+          "name": "18183",
+          "url": "https://news.18183.com/yxxw/202612/9247098.html"
+        },
+        {
+          "name": "新浪新闻",
+          "url": "https://www.sina.cn/news/detail/5375250679211394.html"
+        },
+        {
+          "name": "哔哩哔哩",
+          "url": "https://www.bilibili.com/video/BV1hNCtzREdR?spm_id_from=333.788.recommend_more_video.1"
+        }
+      ]
+    },
+    {
+      "id": "exodus-gameplay-tga-2026-12-16",
+      "date": "2026-12-16",
+      "category": "breaking_radar",
+      "region": "欧美",
+      "game": "EXODUS",
+      "title": "科幻动作 RPG《EXODUS》TGA 公布实机预告，时间侵蚀宇宙与人类存续主题",
+      "summary": "《EXODUS》在 TGA 2026 放出实机预告，玩家从打捞者成长为旅者，探索被时间侵蚀的星球并寻找人类存续钥匙；此前已多次展示潜行、熔岩深处等玩法片段。💡 洞察：以“时间衰变”世界观做长线叙事，是欧美科幻 RPG 在星空/质量效应之外寻找差异化的新尝试。",
+      "url": "https://www.ign.com/videos/exodus-official-gameplay-trailer-the-game-awards-2026",
+      "source_name": "IGN",
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/videos/exodus-official-gameplay-trailer-the-game-awards-2026"
+        }
+      ]
+    },
+    {
+      "id": "persona6-trailer-talk-2026-12-16",
+      "date": "2026-12-16",
+      "category": "breaking_radar",
+      "region": "日韩",
+      "game": "女神异闻录6（Persona 6）",
+      "title": "《女神异闻录6（Persona 6）》预告讨论升温，TGA 现场管弦乐演出前热度走高",
+      "summary": "Steam 新闻聚合与 Game Rant 显示，《女神异闻录6（Persona 6）》预告片讨论在 TGA 现场管弦乐演出前持续升温，同时一款开放世界 MMO-Lite RPG 确认 10 月 28 日发售。💡 洞察：Atlus 以音乐会与 TGA 节点做悬念营销，说明日系头部 IP 正把“预告节奏”当作跨年流量杠杆，需持续追踪其正式定档。",
+      "url": "https://store.steampowered.com/news/group/1450625",
+      "source_name": "Steam News Hub",
+      "sources": [
+        {
+          "name": "Steam News Hub",
+          "url": "https://store.steampowered.com/news/group/1450625"
+        }
+      ]
+    },
+    {
+      "id": "ananta-gameplay-trailer-2026-12-16",
+      "date": "2026-12-16",
+      "category": "breaking_radar",
+      "region": "全球",
+      "game": "无限大（ANANTA）",
+      "title": "《无限大（ANANTA）》8 分钟实机预告公布，确认 2027 年 1 月 15 日全球上线且角色不抽卡",
+      "summary": "网易与 Naked Rain Studio 发布《无限大（ANANTA）》8 分钟实机玩法预告，展示都市开放世界、武术连招、载具与角色切换；官方确认游戏 2027 年 1 月 15 日登陆 PS5、PC、iOS、Android，免费游玩，角色获取不采用抽卡，仅外观、载具与家园装饰付费；PS5 预购 Supply Pack 售价 9.99 美元，预注册已破 2750 万，3000 万与 3500 万档位将解锁额外奖励。💡 洞察：以“非角色抽卡”切入二次元开放世界，直接对标原神/鸣潮的付费模型，若兑现将重塑二次元跨端产品的商业化预期。",
+      "url": "https://mmohuts.com/news/ananta-gets-an-eight-minute-gameplay-overview-ahead-of-2027-launch",
+      "source_name": "MMOHuts",
+      "sources": [
+        {
+          "name": "MMOHuts",
+          "url": "https://mmohuts.com/news/ananta-gets-an-eight-minute-gameplay-overview-ahead-of-2027-launch"
+        },
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/videos/ananta-gameplay-trailer-breakdown-burning-questions"
+        },
+        {
+          "name": "DayOne",
+          "url": "https://playday.one/2026/12/10/ananta-gets-new-gameplay-trailer-ps5-supply-pack-pre-orders-open"
+        }
+      ]
+    },
+    {
+      "id": "tga2026-reveals-2026-12-16",
+      "date": "2026-12-16",
+      "category": "breaking_radar",
+      "region": "全球",
+      "game": "TGA 2026 年度游戏大赏（The Game Awards 2026）",
+      "title": "TGA 2026 落幕：巫师4、王国之心4、黎明之火等重磅新作集中亮相",
+      "summary": "2026 年 TGA 颁奖礼集中公布多款 3A 与二次元新作：CD Projekt Red 放出《巫师4（The Witcher 4）》新预告，Lady Gaga 参演；Square Enix 公布《王国之心4（Kingdom Hearts IV）》新世界（疯狂动物城、幽灵公馆）并定档 2027 年末；FromSoftware 的 Switch 2 独占《黄昏血族（The Duskbloods）》定档 2027 年 3 月 18 日；三上真司工作室 Unbound 公布《Project Sanguis》等三款新作；《黎明之火（Dawnfire）》公布 2027 年多平台发售；《流放之路2（Path of Exile 2）》结束抢先体验转免费。💡 洞察：TGA 已从颁奖礼升级为全球发行商年度定档与 IP 续作集中释放的营销主战场，2027 年主机与跨端 3A 竞争窗口被提前锁定。",
+      "url": "https://www.polygon.com/the-game-awards-2026-biggest-reveals-trailers-announcements",
+      "source_name": "Polygon",
+      "sources": [
+        {
+          "name": "Polygon",
+          "url": "https://www.polygon.com/the-game-awards-2026-biggest-reveals-trailers-announcements"
+        },
+        {
+          "name": "GamingTrend",
+          "url": "https://gamingtrend.com/news/everything-announced-at-the-game-awards-2026"
+        },
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/features/round-up-what-was-announced-at-the-game-awards-2026"
         }
       ]
     },
@@ -69,27 +262,6 @@
       ]
     },
     {
-      "id": "hsr-4-7-update-2026-12-16",
-      "date": "2026-12-16",
-      "category": "game_update",
-      "region": "中国",
-      "game": "崩坏：星穹铁道",
-      "title": "《崩坏：星穹铁道》4.7 版本上线，限定五星“星神阿哈”带动 11 月全球移动端收入环比增约 230%",
-      "summary": "《崩坏：星穹铁道》于 11 月 11 日推出 4.7 版本“此刻，将群星付之一笑”，限定五星角色“星神阿哈”及配套活动同步上线，带动游戏当日全球移动端收入升至 2026 年以来第二高位。Sensor Tower 数据显示，该游戏 11 月全球移动端收入环比增长约 230%，超越《原神》成为米哈游当月收入最高产品，贡献发行商过半收入。4.0 版本起还推出“入园礼遇”登录即领限定五星角色及直升 60 级养成材料补给。💡 洞察：星穹铁道以“高人气星神角色 + 登录送五星”双引擎驱动收入脉冲，验证了米哈游在二游赛道“版本更新即收入周期”的成熟运营模型，也加剧了与《原神》内部资源分配的博弈。",
-      "url": "https://wap.stockstar.com/detail/IG2026121000014455",
-      "source_name": "证券之星",
-      "sources": [
-        {
-          "name": "证券之星",
-          "url": "https://wap.stockstar.com/detail/IG2026121000014455"
-        },
-        {
-          "name": "好游快爆",
-          "url": "https://www.3839.com/a/138206.htm"
-        }
-      ]
-    },
-    {
       "id": "zzz-3-4-update-2026-12-16",
       "date": "2026-12-16",
       "category": "game_update",
@@ -103,31 +275,6 @@
         {
           "name": "绝区零官方网站",
           "url": "https://zenless.hoyoverse.com/zh-cn/news/167559"
-        }
-      ]
-    },
-    {
-      "id": "wuwa-4-0-preview-2026-12-16",
-      "date": "2026-12-16",
-      "category": "game_update",
-      "region": "中国",
-      "game": "鸣潮",
-      "title": "《鸣潮》4.0 年度篇章“永明的烬焰”12 月 22 日上线，新角色安娜/露希尔与机甲载具“隧铠”登场",
-      "summary": "《鸣潮》4.0 版本“永明的烬焰”将于 2026 年 12 月 22 日上线，作为年度篇章开启新联邦区域。新角色安娜与露希尔登场，赛博朋克联动角色露西与丽贝卡在独立联动卡池返场。版本核心新增可穿戴式机甲载具“隧铠”，兼具翱翔自由度与科考摩托速度，支持空中悬停、远程与近战攻击及角色切换协击，并首次开放真正的水下自由探索区域。前瞻直播确认登陆即送十连抽、涂装与武器，另有 300 星声兑换码等福利。💡 洞察：《鸣潮》以“机甲载具 + 水下探索”作为 4.0 技术迭代卖点，延续其“内容推动技术、技术反哺内容”的正向循环，在二游开放世界赛道中以移动方式差异化对抗《原神》与《异环》的竞争。",
-      "url": "https://www.sohu.com/a/1113045010_116000",
-      "source_name": "搜狐（触乐）",
-      "sources": [
-        {
-          "name": "搜狐（触乐）",
-          "url": "https://www.sohu.com/a/1113045010_116000"
-        },
-        {
-          "name": "Kaption",
-          "url": "https://kaption.one/news"
-        },
-        {
-          "name": "TapTap",
-          "url": "https://www.taptap.cn/game-event/10245"
         }
       ]
     },
@@ -1972,13 +2119,13 @@
     }
   ],
   "watchlist": [
+    "王国之心4 (Kingdom Hearts IV)",
+    "巫师4 (The Witcher 4)",
     "黄昏血族 (The Duskbloods)",
     "黎明之火 (Dawnfire)",
     "Project Sanguis",
     "出埃及记 (Exodus)",
     "王国之心4 (Kingdom Hearts 4)",
-    "回溯旋律 (Rewinding Cadence)",
-    "装甲核心：囚徒的守夜 (Armored Core: Prisoner's Vigil)",
-    "女神异闻录6 (Persona 6)"
+    "回溯旋律 (Rewinding Cadence)"
   ]
 }
