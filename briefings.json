@@ -2,16 +2,58 @@
   "updated_at": "2026-12-16",
   "items": [
     {
+      "id": "phantom-blade-zero-global-2026-12-16",
+      "date": "2026-12-16",
+      "category": "global_market",
+      "region": "全球",
+      "game": "影之刃零（Phantom Blade Zero）",
+      "title": "《影之刃零》出海爆火：72小时销量破400万份，海外收入贡献约55%",
+      "summary": "灵游坊武侠动作游戏《影之刃零》10月29日登陆PC与PlayStation，发售72小时全平台销量突破400万份，第三方测算前五天约430万份、海外约200万份；Metacritic PC版均分88、玩家评分8.8，Steam英文区好评率约88%，Steam同时在线峰值83.3万，发售后一周YouTube相关视频播放量超5500万次，IGN给出9分。Alinea Analytics按收入计算海外市场贡献约55%，尽管Steam中国玩家占76.9%。腾讯将其视为出海新方向代表，TGA 2026获多项提名。💡 洞察：无《西游记》级IP依托的武侠题材实现海外收入过半，证明“中式武学手感+买断制3A”可成为国产出海的新叙事路径，也为腾讯跨平台精品战略提供了可复制的样本。",
+      "url": "https://feng.ifeng.com/c/8yirh1Tai4D",
+      "source_name": "凤凰网",
+      "sources": [
+        {
+          "name": "凤凰网",
+          "url": "https://feng.ifeng.com/c/8yirh1Tai4D"
+        },
+        {
+          "name": "知乎",
+          "url": "https://www.zhihu.com/pin/2114464414195790099"
+        }
+      ]
+    },
+    {
+      "id": "nte-1-6-preview-2026-12-16",
+      "date": "2026-12-16",
+      "category": "game_update",
+      "region": "中国",
+      "game": "异环",
+      "title": "《异环》1.6版本“绯愿的终幕曲”前瞻12月9日播出，Steam社区热度攀升",
+      "summary": "Hotta Studio跨端超自然都市开放世界RPG《异环》1.6版本“绯愿的终幕曲”前瞻特别节目于12月9日19:30（UTC+8）播出；Steam社区显示当前约2404人游戏中，玩家评价称其“更像追一部制作精良的季番”，对写作、世界观与角色一致性给予肯定，同时有声音质疑其与同类作品相似度过高。💡 洞察：以“季番式内容更新”建立长线叙事黏性，是《异环》在都市开放世界红海中区别于《无限大》《鸣潮》的差异化定位，但同质化质疑仍是其破圈的最大阻力。",
+      "url": "https://steamcommunity.com/app/4508340?l=schinese&curator_clanid=7048508",
+      "source_name": "Steam社区",
+      "sources": [
+        {
+          "name": "Steam社区",
+          "url": "https://steamcommunity.com/app/4508340?l=schinese&curator_clanid=7048508"
+        }
+      ]
+    },
+    {
       "id": "hsr-4-8-preview-2026-12-16",
       "date": "2026-12-16",
       "category": "game_update",
       "region": "中国",
       "game": "崩坏：星穹铁道",
-      "title": "《崩坏：星穹铁道》4.8前瞻：免费送限定五星耀嘉音，联动《绝区零》艾莲，5.0 SP流萤/卡芙卡官宣",
-      "summary": "《崩坏：星穹铁道》4.8前瞻直播汇总：免费赠送限定五星辅助“耀嘉音”，与《绝区零》联动角色“艾莲”上线，4.8卡池含耀嘉音、艾莲等；5.0版本官宣SP流萤、SP卡芙卡等大量卫星角色与新命途体系，并全面加强老体系角色；官方同时宣布2027年夏季与《最终幻想》系列联动（蒂法登场）；4.8版本提供300星琼兑换码等福利。💡 洞察：星铁以“免费限定五星+跨游戏联动+老角色加强”组合拳对冲版本末期流失，5.0新体系与FF联动则提前锁定2027年增长预期。",
-      "url": "https://www.bilibili.com/video/BV1hNCtzREdR?spm_id_from=333.788.recommend_more_video.1",
-      "source_name": "哔哩哔哩",
+      "title": "《崩坏：星穹铁道》4.8前瞻送限定五星，5.0曝光SP流萤与SP卡芙卡",
+      "summary": "《崩坏：星穹铁道》4.8前瞻直播公布免费赠送限定五星辅助耀嘉音、与《绝区零》联动（艾莲等）、300星琼兑换码及多卡池安排；5.0版本曝光SP流萤、SP卡芙卡、终末新命途与老体系角色加强，并官宣2027年夏季联动《最终幻想》蒂法。此前11月11日4.7版本“此刻，将群星付之一笑”上线限定五星“星神阿哈”，带动当日全球移动端收入升至2026年第二高位，11月全球移动端收入环比增长约230%，超越《原神》成为米哈游当月收入最高产品。💡 洞察：以“免费限定五星+跨IP联动+老角色加强”组合拳维持版本热度，是米哈游在二游存量竞争中把福利转化为付费与留存的核心运营范式。",
+      "url": "https://wap.stockstar.com/detail/IG2026121000014455",
+      "source_name": "证券之星",
       "sources": [
+        {
+          "name": "证券之星",
+          "url": "https://wap.stockstar.com/detail/IG2026121000014455"
+        },
         {
           "name": "哔哩哔哩",
           "url": "https://www.bilibili.com/video/BV1hNCtzREdR?spm_id_from=333.788.recommend_more_video.1"
@@ -19,10 +61,123 @@
         {
           "name": "GachaFans",
           "url": "https://gachafans.com/changes"
+        }
+      ]
+    },
+    {
+      "id": "endfield-v2-trailer-2026-12-16",
+      "date": "2026-12-16",
+      "category": "game_update",
+      "region": "中国",
+      "game": "明日方舟：终末地",
+      "title": "《明日方舟：终末地》2.0版本预告回归罗德岛，12月16日免费送五星Mimino",
+      "summary": "TGA 2026上GRYPHLINE公布《明日方舟：终末地》2.0版本预告，2027年初上线，新章节设于Gypsosia，原版《明日方舟》核心势力与移动陆舰罗德岛将可登舰探索，并首曝Warfarin与M3等新干员战斗画面；游戏2026年1月22日全球上线，获TGA最佳移动游戏提名及PlayStation Partner Award、App Store iPad年度游戏、Google Play最佳游戏等。12月16日起“Workers' Guards: Roll Call”登录活动免费赠送五星物理辅助Mimino（满潜能）及专属手炮Star of Tomorrow。💡 洞察：一周年节点用“回归罗德岛”做IP情感召回，配合免费五星拉新，是鹰角在跨端化后巩固老用户与扩大DAU的双重杠杆。",
+      "url": "https://www.gamespress.com/en-US/GRYPHLINEs-Arknights-Endfield-Wins-Best-Mobile-Game-at-The-Game-Awards",
+      "source_name": "Games Press",
+      "sources": [
+        {
+          "name": "Games Press",
+          "url": "https://www.gamespress.com/en-US/GRYPHLINEs-Arknights-Endfield-Wins-Best-Mobile-Game-at-The-Game-Awards"
         },
         {
-          "name": "18183",
-          "url": "https://news.18183.com/yxxw/202612/9247098.html"
+          "name": "RPG Site",
+          "url": "https://www.rpgsite.net/news/21923-arknights-endfield-version-2-0-the-game-awards-2026-trailer"
+        },
+        {
+          "name": "GameMarket.gg",
+          "url": "https://gamemarket.gg/news/arknights-endfield/how-to-get-free-mimino-in-endfield-s-workers-guards-roll-call"
+        }
+      ]
+    },
+    {
+      "id": "ananta-release-date-2026-12-16",
+      "date": "2026-12-16",
+      "category": "upcoming_acg",
+      "region": "中国",
+      "game": "无限大（ANANTA）",
+      "title": "《无限大》定档2027年1月15日全球上线，确认无角色抽卡",
+      "summary": "网易Naked Rain开发的都市开放世界RPG《无限大（ANANTA）》确认2027年1月15日全球登陆PS5、PC（自有启动器+Steam）、iOS与Android，免费游玩；官方确认不设角色抽卡，商业化聚焦服装、载具与家园外观，并支持性别切换。TGA 2026期间放出实机预告，展示摆荡、载具、武术连招与ACD探员Taffy、Richie、Seymour的差异化玩法。💡 洞察：以“去角色抽卡”重构二游付费模型，是网易在开放世界赛道对米哈游体系的一次正面差异化进攻，若跑通将冲击行业对抽卡依赖的默认假设。",
+      "url": "https://www.ldshop.gg/blog/ananta/ananta-release-date.html",
+      "source_name": "LDShop",
+      "sources": [
+        {
+          "name": "LDShop",
+          "url": "https://www.ldshop.gg/blog/ananta/ananta-release-date.html"
+        },
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/videos/ananta-gameplay-trailer-breakdown-burning-questions"
+        },
+        {
+          "name": "TheGamer",
+          "url": "https://www.thegamer.com/long-anticipated-ananta-reveals-official-trailer-game-awards"
+        }
+      ]
+    },
+    {
+      "id": "exodus-salt-trailer-2026-12-16",
+      "date": "2026-12-16",
+      "category": "breaking_radar",
+      "region": "欧美",
+      "game": "流亡（Exodus）",
+      "title": "科幻动作RPG《流亡》发布同伴Salt剧情预告，确认2027年发售",
+      "summary": "TGA 2026期间《流亡（Exodus）》放出“Salt: Until the Tide Returns”电影式预告与实机预告，聚焦同伴Salt的背景故事，游戏为单人科幻动作RPG，玩家从打捞者成长为旅行者，穿越被时间侵蚀的星球寻找人类存续关键，确认2027年发售。💡 洞察：以同伴叙事预告强化角色情感绑定，是科幻RPG在发售前一年建立玩家预期的标准打法，也反映该赛道对“叙事+探索”双驱动的依赖。",
+      "url": "https://www.ign.com/videos/exodus-official-salt-until-the-tide-returns-cinematic-trailer",
+      "source_name": "IGN",
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/videos/exodus-official-salt-until-the-tide-returns-cinematic-trailer"
+        },
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/videos/exodus-official-gameplay-trailer-the-game-awards-2026"
+        }
+      ]
+    },
+    {
+      "id": "c2135-announce-2026-12-16",
+      "date": "2026-12-16",
+      "category": "breaking_radar",
+      "region": "欧美",
+      "game": "C2135",
+      "title": "法国ArkRep公布暗黑叙事动作冒险《C2135》，垂直开放世界攀塔解谜",
+      "summary": "法国开发商ArkRep在TGA 2026公布《C2135》，为叙事驱动第三人称动作冒险，设定在“由梦境塑造的纪念碑”中的垂直开放世界，玩家失忆醒来后需攀爬、摆荡、速降与弹射向上探索，追踪失落探险队并找回记忆，将登陆未指定主机与PC（Steam），发售日未定。💡 洞察：垂直开放世界+物理攀爬的差异化设计，是中小团队在3A同质化市场中以“空间结构创新”博取辨识度的典型路径。",
+      "url": "https://www.gematsu.com/2026/12/dark-and-melancholic-action-adventure-game-c2135-announced-for-consoles-pc",
+      "source_name": "Gematsu",
+      "sources": [
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/dark-and-melancholic-action-adventure-game-c2135-announced-for-consoles-pc"
+        },
+        {
+          "name": "The Game Awards",
+          "url": "https://www.youtube.com/watch?v=SFhnKr1djWI"
+        }
+      ]
+    },
+    {
+      "id": "tga2026-major-reveals-2026-12-16",
+      "date": "2026-12-16",
+      "category": "breaking_radar",
+      "region": "全球",
+      "game": "女神异闻录6（Persona 6）等TGA 2026重磅新作",
+      "title": "TGA 2026落幕：女神异闻录6、王国之心4、巫师4等重磅新作集中亮相",
+      "summary": "The Game Awards 2026于12月10日在洛杉矶Peacock Theater举行，GTA 6拿下年度游戏与最佳配乐，The Blood of Dawnwalker获最佳RPG。展会集中公布《女神异闻录6（Persona 6）》、《王国之心4（Kingdom Hearts 4）》（新增疯狂动物城与幽灵公馆世界，2027年底发售）、《巫师4（The Witcher 4）》（Lady Gaga登场）、《不义联盟3（Injustice 3）》、《死亡复苏：清算（Dead Rising Wreckoning）》、《古墓丽影：亚特兰蒂斯遗产（Tomb Raider: Legacy of Atlantis）》、《生化危机：安魂曲-斯宾塞回响（Resident Evil Requiem: Echoes of Spencer）》、《生化奇兵：死亡警示（BioShock Memento Mori）》与《生化奇兵重制版（BioShock Remake）》、《辛普森一家：打带跑重制版（The Simpsons: Hit and Run Remaster）》、《指环王：莱戈拉斯（The Lord of the Rings: Legolas）》、《逆转裁判：下一章（Ace Attorney: Next Chapter）》及《C2135》等。💡 洞察：TGA已从颁奖礼彻底演变为全球发行商的年度宣发主战场，日系IP续作与欧美3A重制并行，2027年主机与跨端内容供给将进入高密度竞争期。",
+      "url": "https://www.polygon.com/the-game-awards-2026-biggest-reveals-trailers-announcements",
+      "source_name": "Polygon",
+      "sources": [
+        {
+          "name": "Polygon",
+          "url": "https://www.polygon.com/the-game-awards-2026-biggest-reveals-trailers-announcements"
+        },
+        {
+          "name": "Shacknews",
+          "url": "https://www.shacknews.com/article/151615/the-game-awards-2026-winners-trailers"
+        },
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/features/round-up-everything-announced-at-the-game-awards-2026-all-switch-2-reveals"
         }
       ]
     },
@@ -48,31 +203,6 @@
         {
           "name": "TapTap",
           "url": "https://www.taptap.cn/moment/880554428174698073"
-        }
-      ]
-    },
-    {
-      "id": "ananta-release-date-2026-12-16",
-      "date": "2026-12-16",
-      "category": "upcoming_acg",
-      "region": "中国",
-      "game": "无限大（ANANTA）",
-      "title": "《无限大》定档2027年1月15日全球上线，PS5/PC/移动端，主打不抽角色与双城开放世界",
-      "summary": "网易Naked Rain开发的都市开放世界RPG《无限大（ANANTA）》确认2027年1月15日全球上线，登陆PS5、PC（Steam与官方客户端）、iOS、Android；游戏包含两座沙盒都市（含“重霄”），8分钟PS5实机展示女主角“昭昭”与少林功夫流派；商业化承诺不设角色抽卡、所有可玩角色可通过游玩获得，付费集中于服装、载具与住宅等个性化定制，男女主角可切换（每24小时限一次）；PS5独占半年，预购礼包68元但本体免费，1月8-9日线下试玩。💡 洞察：网易以“不抽角色”差异化切入二次元开放世界，若商业化承诺落地，将直接冲击现有抽卡二游的付费模型与用户预期。",
-      "url": "https://www.ldshop.gg/blog/ananta/ananta-release-date.html",
-      "source_name": "LDShop",
-      "sources": [
-        {
-          "name": "LDShop",
-          "url": "https://www.ldshop.gg/blog/ananta/ananta-release-date.html"
-        },
-        {
-          "name": "AllKeyShop",
-          "url": "https://www.allkeyshop.com/blog/ananta-ps5-gameplay-zhaozhao-kung-fu-styles-news-r"
-        },
-        {
-          "name": "什么值得买",
-          "url": "https://post.smzdm.com/p/a26q00np"
         }
       ]
     },
@@ -296,23 +426,6 @@
       ]
     },
     {
-      "id": "exodus-gameplay-tga-2026-12-16",
-      "date": "2026-12-16",
-      "category": "breaking_radar",
-      "region": "欧美",
-      "game": "EXODUS",
-      "title": "科幻动作 RPG《EXODUS》TGA 公布实机预告，时间侵蚀宇宙与人类存续主题",
-      "summary": "《EXODUS》在 TGA 2026 放出实机预告，玩家从打捞者成长为旅者，探索被时间侵蚀的星球并寻找人类存续钥匙；此前已多次展示潜行、熔岩深处等玩法片段。💡 洞察：以“时间衰变”世界观做长线叙事，是欧美科幻 RPG 在星空/质量效应之外寻找差异化的新尝试。",
-      "url": "https://www.ign.com/videos/exodus-official-gameplay-trailer-the-game-awards-2026",
-      "source_name": "IGN",
-      "sources": [
-        {
-          "name": "IGN",
-          "url": "https://www.ign.com/videos/exodus-official-gameplay-trailer-the-game-awards-2026"
-        }
-      ]
-    },
-    {
       "id": "persona6-trailer-talk-2026-12-16",
       "date": "2026-12-16",
       "category": "breaking_radar",
@@ -376,31 +489,6 @@
         {
           "name": "Push Square",
           "url": "https://www.pushsquare.com/features/round-up-what-was-announced-at-the-game-awards-2026"
-        }
-      ]
-    },
-    {
-      "id": "endfield-2-0-tga-2026-12-16",
-      "date": "2026-12-16",
-      "category": "game_update",
-      "region": "中国",
-      "game": "明日方舟：终末地",
-      "title": "《明日方舟：终末地》TGA 2026 获最佳移动游戏，2.0 版本 2027 年 1 月 6 日回归罗德岛",
-      "summary": "在 The Game Awards 2026 上，GRYPHLINE 公布《明日方舟：终末地》2.0 版本预告片，游戏荣获最佳移动游戏奖。2.0 版本定于 2027 年 1 月 6 日上线，玩家将前往 Gypsosia 的 Cretaceous Frontiers，并可登舰探索原版《明日方舟》核心阵营的移动陆行舰“罗德岛”。游戏支持跨平台进度互通，原生 120 FPS，支持 DLSS 4.5、改进版 PSSR 与 FSR 3，免费游玩并持续推出免费内容更新。💡 洞察：终末地借 TGA 获奖与“回归罗德岛”情怀牌强化 IP 联动，跨端 120 帧与画质技术堆料显示其冲击主机级二游标杆的野心，2.0 版本将是其上线一周年后的关键留存考验。",
-      "url": "https://www.gamespress.com/en-US/GRYPHLINEs-Arknights-Endfield-Wins-Best-Mobile-Game-at-The-Game-Awards",
-      "source_name": "Games Press",
-      "sources": [
-        {
-          "name": "Games Press",
-          "url": "https://www.gamespress.com/en-US/GRYPHLINEs-Arknights-Endfield-Wins-Best-Mobile-Game-at-The-Game-Awards"
-        },
-        {
-          "name": "RPGamer",
-          "url": "https://rpgamer.com/2026/12/arknights-endfield-teases-version-2-0-update"
-        },
-        {
-          "name": "Wisevoter",
-          "url": "https://wisevoter.com/world/2026/12/11/arknights-endfield-trailer-rhodes-island"
         }
       ]
     },
@@ -2220,13 +2308,13 @@
     }
   ],
   "watchlist": [
+    "女神异闻录6 (Persona 6)",
     "逆转裁判：新章 (Ace Attorney: Next Chapter)",
     "银色宫殿 (Silver Palace)",
     "王国之心4 (Kingdom Hearts IV)",
     "巫师4 (The Witcher 4)",
     "黄昏血族 (The Duskbloods)",
     "黎明之火 (Dawnfire)",
-    "Project Sanguis",
-    "出埃及记 (Exodus)"
+    "Project Sanguis"
   ]
 }

@@ -1,5 +1,10 @@
 [
   {
+    "topic": "Persona 6",
+    "cn": "女神异闻录6",
+    "added_at": "2026-12-16"
+  },
+  {
     "topic": "Ace Attorney: Next Chapter",
     "cn": "逆转裁判：新章",
     "added_at": "2026-12-16"
@@ -33,10 +38,5 @@
     "topic": "Project Sanguis",
     "cn": "Project Sanguis",
     "added_at": "2026-12-15"
-  },
-  {
-    "topic": "Exodus",
-    "cn": "出埃及记",
-    "added_at": "2026-12-14"
   }
 ]
