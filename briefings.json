@@ -1,6 +1,149 @@
 {
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "items": [
+    {
+      "id": "mena-gaming-growth-2026-12-17",
+      "date": "2026-12-17",
+      "category": "mena_market",
+      "region": "沙特与阿联酋",
+      "game": "中东游戏市场（MENA Gaming Market）",
+      "title": "中东游戏娱乐市场预计 2026-2030 年 CAGR 11.8%，沙特阿联酋重投基建与赛事",
+      "summary": "行业报告预计全球游戏娱乐市场 2026 至 2030 年复合年增长率 11.8%，其中阿联酋与沙特正大举投资游戏基础设施与赛事，构成高端增长机会；腾讯、索尼、微软等头部厂商通过本地化内容与免费增值模式适配，中国与东南亚区域厂商则以社交与超休闲品类切入大众市场。💡 洞察：GCC 正从「消费市场」升级为「基建与赛事供给方」，本地化深度与支付基础设施将决定海外厂商能否吃到这轮 11.8% 的增长红利。",
+      "url": "https://www.linkedin.com/pulse/current-evaluation-future-growth-potential-game-entertainment-c3wqe",
+      "source_name": "LinkedIn",
+      "sources": [
+        {
+          "name": "LinkedIn",
+          "url": "https://www.linkedin.com/pulse/current-evaluation-future-growth-potential-game-entertainment-c3wqe"
+        },
+        {
+          "name": "GoodGame Club",
+          "url": "https://www.goodgame.club/post/from-consumer-to-creator-the-middle-east-s-growing-influence-on-global-gaming"
+        }
+      ]
+    },
+    {
+      "id": "ananta-30m-prereg-2026-12-17",
+      "date": "2026-12-17",
+      "category": "upcoming_acg",
+      "region": "中国",
+      "game": "异环（Ananta）",
+      "title": "《异环》全球预约破 3000 万，定档 2027 年 1 月 15 日，PS5 限时独占半年",
+      "summary": "网易 Naked Rain 工作室开发的免费开放世界都市 RPG《异环（Ananta，原 Project Mugen）》全球预约量突破 3000 万，定档 2027 年 1 月 15 日登陆 PS5、PC（官方启动器与 Steam）、iOS、Android；游戏含 Nova City 与 Chongxiao 两座城市、驾驶/摆荡/跑酷与功夫战斗、四人队伍切换，角色通过玩法进度解锁而非随机抽卡，PS5 预购 Supply Pack 售价 9.99 美元，并确认 PS5 主机端六个月限时独占窗口，2027 年 1 月将在上海举办线下试玩。💡 洞察：以「无角色抽卡」重构二游付费模型，是网易在二次元开放世界增长见顶后争夺增量用户的差异化赌注。",
+      "url": "https://twistedvoxel.com/ananta-pre-registrations-30-million",
+      "source_name": "TwistedVoxel",
+      "sources": [
+        {
+          "name": "TwistedVoxel",
+          "url": "https://twistedvoxel.com/ananta-pre-registrations-30-million"
+        },
+        {
+          "name": "DayOne",
+          "url": "https://playday.one/2026/12/10/ananta-gets-new-gameplay-trailer-ps5-supply-pack-pre-orders-open"
+        },
+        {
+          "name": "LDShop",
+          "url": "https://www.ldshop.gg/blog/ananta/ananta-release-date.html"
+        }
+      ]
+    },
+    {
+      "id": "arknights-endfield-2-0-tease-2026-12-17",
+      "date": "2026-12-17",
+      "category": "game_update",
+      "region": "中国",
+      "game": "明日方舟：终末地",
+      "title": "《明日方舟：终末地》TGA 2026 预告 2.0 版本，罗德岛可登舰探索，2027 年初上线",
+      "summary": "GRYPHLINE 在 TGA 2026 放出《明日方舟：终末地》2.0 版本预告，玩家将前往 Gypsosia（白垩纪边境），并可登上原版《明日方舟》核心阵营的移动陆舰罗德岛（Rhodes Island）进行探索，更新计划于 2027 年初推出；游戏为免费 3D 策略 RPG，支持 PC、PS5、iOS、Android 跨平台进度，原生 120 FPS 与 DLSS 4.5 等图形技术。💡 洞察：以「罗德岛回归」做一周年内容钩子，是鹰角把原版 IP 情感资产迁移到跨端新作的关键留存设计。",
+      "url": "https://www.gamespress.com/en-US/GRYPHLINEs-Arknights-Endfield-Wins-Best-Mobile-Game-at-The-Game-Awards",
+      "source_name": "Games Press",
+      "sources": [
+        {
+          "name": "Games Press",
+          "url": "https://www.gamespress.com/en-US/GRYPHLINEs-Arknights-Endfield-Wins-Best-Mobile-Game-at-The-Game-Awards"
+        },
+        {
+          "name": "RPGamer",
+          "url": "https://rpgamer.com/2026/12/arknights-endfield-teases-version-2-0-update"
+        }
+      ]
+    },
+    {
+      "id": "wuthering-waves-4-0-preview-2026-12-17",
+      "date": "2026-12-17",
+      "category": "game_update",
+      "region": "中国",
+      "game": "鸣潮",
+      "title": "《鸣潮》4.0「永明的烬焰」12 月 22 日上线：隧铠机甲载具、水下地图与 25 抽福利",
+      "summary": "《鸣潮》4.0 版本「永明的烬焰」定档 2026 年 12 月 22 日，新增布法罗山脉与水下亚特兰蒂斯（海底旧伊甸）大世界、可飞行潜水并参与协同战斗的穿戴式机甲载具「隧铠」（可改装五处部件、专属大招动画与机载电台），上半卡池为安娜（恒谐/震谐）并复刻爱弥斯、莫宁，下半为露希尔并复刻清宵、达妮娅，《赛博朋克：边缘行者》联动卡池限时返场露西与丽贝卡；福利含签到 5 抽 + 800 星声、特殊签到 800 星声、新联邦见面礼 10 抽，合计约 25 抽，并优化移动端着色器编译加载与帧率。💡 洞察：库洛以「机甲载具 + 水下地图」的堆料式版本更新对冲二游同质化，联动返场则用 IP 热度锁定回流用户。",
+      "url": "https://cg.163.com/static/content/6b1d2320f36658f7b490e75c",
+      "source_name": "网易云游戏",
+      "sources": [
+        {
+          "name": "网易云游戏",
+          "url": "https://cg.163.com/static/content/6b1d2320f36658f7b490e75c"
+        },
+        {
+          "name": "鸣潮 Wiki",
+          "url": "https://wutheringwaves.fandom.com/zh/wiki/%E7%89%88%E6%9C%AC/4.0"
+        },
+        {
+          "name": "游民星空",
+          "url": "https://www.gamersky.com/news/202612/2264788.shtml"
+        }
+      ]
+    },
+    {
+      "id": "tga2026-ovates-of-the-wheel-2026-12-17",
+      "date": "2026-12-17",
+      "category": "breaking_radar",
+      "region": "全球",
+      "game": "轮之颂歌（Ovates of the Wheel）",
+      "title": "TGA 2026 新作《轮之颂歌》首曝预告，IGN 播放量破 2.5 万",
+      "summary": "TGA 2026 期间 IGN 发布《轮之颂歌（Ovates of the Wheel）》官方首曝预告，播放量约 2.59 万，具体玩法与发售信息尚未披露。💡 洞察：TGA 新作首曝的流量分化明显，缺乏玩法信息的纯概念预告难以形成有效预约转化，后续需靠实机内容补位。",
+      "url": "https://www.youtube.com/watch?v=pA_lpKJlVVg",
+      "source_name": "IGN",
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://www.youtube.com/watch?v=pA_lpKJlVVg"
+        }
+      ]
+    },
+    {
+      "id": "tga2026-kingdom-hearts-4-2026-12-17",
+      "date": "2026-12-17",
+      "category": "breaking_radar",
+      "region": "日韩",
+      "game": "王国之心4（Kingdom Hearts IV）",
+      "title": "《王国之心4》TGA 2026 新实机：鬼屋世界、文森特·瓦伦丁与疯狂动物城登场",
+      "summary": "Square Enix 在 TGA 2026 放出《王国之心4（Kingdom Hearts IV）》新画面，索拉穿越迪士尼鬼屋世界，文森特·瓦伦丁（Vincent Valentine）加入，并首次展示疯狂动物城（Zootopia）世界与索拉的兽装造型，预计 2027 年末发售。💡 洞察：迪士尼 IP 联动仍是 Square Enix 最稳固的护城河，跨作品角色客串则进一步放大粉丝向付费与话题度。",
+      "url": "https://www.cgmagonline.com/news/the-game-awards-2026-all-trailers",
+      "source_name": "CGMagazine",
+      "sources": [
+        {
+          "name": "CGMagazine",
+          "url": "https://www.cgmagonline.com/news/the-game-awards-2026-all-trailers"
+        }
+      ]
+    },
+    {
+      "id": "tga2026-gta6-sweep-2026-12-17",
+      "date": "2026-12-17",
+      "category": "breaking_radar",
+      "region": "全球",
+      "game": "侠盗猎车手6（GTA 6）",
+      "title": "《GTA 6》TGA 2026 九提八中横扫年度最佳，Metacritic 99 分创历史",
+      "summary": "TGA 2026 落幕，R星《GTA 6》斩获年度最佳游戏、最佳表演、最佳配乐与音乐、最佳音效设计、最佳叙事、最佳游戏指导、玩家之声、最佳动作冒险游戏共 8 项大奖，九项提名仅最佳艺术指导旁落《塞尔达传说：时之笛（重制版）》。其 Metacritic 媒体评分 99 分站上电子游戏评论史顶端，赛前已拿下 76 个年度奖项。💡 洞察：R星以单作完成对开放世界品类的代际压制，2027 年主机与 PC 跨端竞品的排期窗口将被进一步挤压。",
+      "url": "https://www.zhihu.com/people/remy-123",
+      "source_name": "竞核",
+      "sources": [
+        {
+          "name": "竞核",
+          "url": "https://www.zhihu.com/people/remy-123"
+        }
+      ]
+    },
     {
       "id": "esl-saudi-relocation-2026-12-16",
       "date": "2026-12-16",
