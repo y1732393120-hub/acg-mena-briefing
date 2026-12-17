@@ -2,6 +2,156 @@
   "updated_at": "2026-12-17",
   "items": [
     {
+      "id": "mena-gaming-2030-2026-12-17",
+      "date": "2026-12-17",
+      "category": "mena_market",
+      "region": "沙特与阿联酋",
+      "game": "中东游戏市场（MENA Gaming Market）",
+      "title": "沙特 550 亿美元数字所有权投资推进，Niko Partners 预测沙特/阿联酋/埃及 2026 年游戏收入 23.1 亿美元、2030 年达 29.4 亿美元",
+      "summary": "沙特国家游戏与电竞战略（NGES）目标到 2030 年为 GDP 贡献约 500 亿沙特里亚尔（约 133 亿美元）并创造 3.9 万个岗位，Qiddiya 规划 50 万平方米游戏电竞区、容纳最多 25 支电竞战队与 30 余家游戏公司；Niko Partners 预测沙特、阿联酋与埃及三国游戏收入 2026 年增长 7.8% 至 23.1 亿美元，2030 年达 29.4 亿美元；沙特主权基金 PIF 持续通过 Savvy Games Group 进行全球投资，并已由 RTS 收购 EVO 格斗赛事。💡 洞察：中东以主权资本+线下电竞基建双轮驱动，但三国消费者支出规模仍远小于其对外投资体量，本地化与可持续回报将成为下一阶段核心考验。",
+      "url": "https://meobserver.news/gaming/2026/12/11/beyond-gta-vi-the-global-race-to-own-digital-wealth",
+      "source_name": "The Middle East Observer",
+      "sources": [
+        {
+          "name": "The Middle East Observer",
+          "url": "https://meobserver.news/gaming/2026/12/11/beyond-gta-vi-the-global-race-to-own-digital-wealth"
+        },
+        {
+          "name": "Game Industry Library",
+          "url": "https://gameindustrylibrary.com/research/shared/48-saudi-arabia-and-games-savvy-games-group-the-pif-stakes-and-what-the-money-bough"
+        },
+        {
+          "name": "Anime News Network",
+          "url": "https://www.animenewsnetwork.com/news/2026-02-22/saudi-arabia-rts-acquires-evo-fighting-game-tournaments/.234417"
+        }
+      ]
+    },
+    {
+      "id": "ananta-30m-prereg-2026-12-17",
+      "date": "2026-12-17",
+      "category": "upcoming_acg",
+      "region": "中国",
+      "game": "异环（ANANTA）",
+      "title": "网易《异环（ANANTA）》全球预约破 3000 万，定档 2027 年 1 月 15 日且无角色抽卡",
+      "summary": "网易旗下 Naked Rain Studio 开发的免费开放世界动作 RPG《异环（ANANTA）》（原 Project Mugen）全球预约突破 3000 万，定档 2027 年 1 月 15 日登陆 PS5、PC、iOS、Android；游戏设 Nova City 与 Chongxiao 两座大城，支持多角色切换、驾驶、摆荡与功夫战斗，角色通过玩法进度解锁而非随机抽卡，PS5 预购包已开放，2027 年 1 月将在上海举办线下试玩。💡 洞察：以“无角色抽卡”切入二次元开放世界，网易试图用差异化付费模型撬动对抽卡疲劳的玩家，若成立将直接冲击现有二游的卡池商业范式。",
+      "url": "https://twistedvoxel.com/ananta-pre-registrations-30-million",
+      "source_name": "TwistedVoxel",
+      "sources": [
+        {
+          "name": "TwistedVoxel",
+          "url": "https://twistedvoxel.com/ananta-pre-registrations-30-million"
+        },
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=mBjKV-jODPo"
+        },
+        {
+          "name": "Gametonix",
+          "url": "https://www.gametonix.com/ananta-game-overview-trailer-ps5-preorder-2027"
+        }
+      ]
+    },
+    {
+      "id": "endfield-2-0-tease-2026-12-17",
+      "date": "2026-12-17",
+      "category": "game_update",
+      "region": "中国",
+      "game": "明日方舟：终末地",
+      "title": "《明日方舟：终末地》TGA 2026 首曝 2.0 版本预告，2027 年初重返罗德岛并开放新区域 Gypsosia",
+      "summary": "鹰角网络（Hypergryph）在 TGA 2026 放出《明日方舟：终末地》2.0 版本新预告，玩家将前往白垩纪边疆 Gypsosia 并登舰探索原《明日方舟》核心势力陆行舰罗德岛，版本计划 2027 年初上线；游戏全球于 2026 年 1 月 22 日上线、10 月 14 日登陆 Steam，支持 PC、PS5、iOS、Android。💡 洞察：以“罗德岛回归”作为一周年节点内容，鹰角意在把原作 IP 情感资产转化为终末地的长线留存，同时以工厂自动化+四人实时小队战术的差异化定位对抗《原神》系开放世界。",
+      "url": "https://rpgamer.com/2026/12/arknights-endfield-teases-version-2-0-update",
+      "source_name": "RPGamer",
+      "sources": [
+        {
+          "name": "RPGamer",
+          "url": "https://rpgamer.com/2026/12/arknights-endfield-teases-version-2-0-update"
+        },
+        {
+          "name": "Instagram·Hanabi Impact",
+          "url": "https://www.instagram.com/reel/Dg3J08aPPBl"
+        },
+        {
+          "name": "Games Press",
+          "url": "https://www.gamespress.com/en-US/GRYPHLINEs-Arknights-Endfield-Wins-Best-Mobile-Game-at-The-Game-Awards"
+        }
+      ]
+    },
+    {
+      "id": "hsr-4-8-zzz-collab-2026-12-17",
+      "date": "2026-12-17",
+      "category": "game_update",
+      "region": "中国",
+      "game": "崩坏：星穹铁道",
+      "title": "《崩坏：星穹铁道》4.8 版本 12 月 23 日联动《绝区零》，登录 100% 送限定五星阿斯特拉·姚",
+      "summary": "米哈游宣布《崩坏：星穹铁道》4.8 版本“来自胶卷的旅人”于 12 月 23 日更新，开启与《绝区零》的特别联动：新艾利都代理人艾莲（冰属性毁灭）与阿斯特拉·姚（量子属性同谐）登场，双角色同队可触发特殊连携攻击；版本期间全体登录玩家 100% 获得限定五星阿斯特拉·姚及养成材料，并开放限定光锥跃迁与“熊纳乐园交响曲”联动活动。💡 洞察：米哈游以“登录直送限定五星”的强福利叠加内部 IP 联动，既为《绝区零》导流，也在 11 月《崩铁》收入大涨 230% 反超《原神》后继续巩固其米哈游收入第一的位置。",
+      "url": "https://www.gamemeca.com/zh/view.php?gid=1785521",
+      "source_name": "Gamemeca",
+      "sources": [
+        {
+          "name": "Gamemeca",
+          "url": "https://www.gamemeca.com/zh/view.php?gid=1785521"
+        },
+        {
+          "name": "AK加速器",
+          "url": "https://www.akspeedy.com/news/6448"
+        },
+        {
+          "name": "AvenShop",
+          "url": "https://avenshop.ru/blog/kalendar-gacha-igr-dekabr-2026"
+        }
+      ]
+    },
+    {
+      "id": "wuthering-waves-4-0-2026-12-17",
+      "date": "2026-12-17",
+      "category": "game_update",
+      "region": "中国",
+      "game": "鸣潮",
+      "title": "《鸣潮》4.0 版本 12 月 22 日上线：新角色安娜/露希尔、水下亚特兰蒂斯与穿戴式机甲“隧铠”，签到福利合计 25 抽",
+      "summary": "库洛游戏宣布《鸣潮》4.0 版本“归于暮乡的旧痂”于 2026 年 12 月 22 日更新，推出五星角色安娜（热熔音感仪）与露希尔（衍射佩枪）、新大世界地图布法罗山脉及水下亚特兰蒂斯（海底旧伊甸），并上线可改装、可协同战斗的穿戴式机甲载具“隧铠”；福利含签到 5 抽、800 星声直送、特殊签到 800 星声与新联邦见面礼 10 抽，合计 25 抽，同时优化移动端着色器编译加载与帧率。💡 洞察：库洛以“机甲+水下大世界”的堆料式版本更新配合 25 抽福利，意在 4.0 节点拉回流失用户并对冲《白银之城》公测与《ANANTA》定档带来的二游分流压力。",
+      "url": "https://wutheringwaves.fandom.com/zh/wiki/%E7%89%88%E6%9C%AC/4.0",
+      "source_name": "鸣潮 Wiki",
+      "sources": [
+        {
+          "name": "鸣潮 Wiki",
+          "url": "https://wutheringwaves.fandom.com/zh/wiki/%E7%89%88%E6%9C%AC/4.0"
+        },
+        {
+          "name": "Instagram·星炬不熄",
+          "url": "https://www.instagram.com/p/Dg2h1AjIxxD"
+        },
+        {
+          "name": "TapTap 鸣潮论坛",
+          "url": "https://www.taptap.cn/moment/880571084275976843"
+        }
+      ]
+    },
+    {
+      "id": "tga2026-gta6-sweep-2026-12-17",
+      "date": "2026-12-17",
+      "category": "breaking_radar",
+      "region": "全球",
+      "game": "侠盗猎车手6（GTA 6）",
+      "title": "《GTA 6》TGA 2026 九提八中斩获年度游戏等 8 项大奖，Metacritic 99 分创评论史新高",
+      "summary": "TGA 2026 于 12 月 11 日在洛杉矶孔雀剧院举行，《GTA 6》九项提名命中八项，拿下年度游戏、最佳游戏指导、最佳动作冒险、最佳叙事、最佳表演（Manni L. Perez 饰露西亚）、最佳配乐、最佳音效与玩家之声，仅最佳艺术指导旁落《塞尔达传说：时之笛（重制版）》；其 Metacritic 媒体评分 99 分，已提前锁定 76 个年度奖项。💡 洞察：R 星以八年研发与 5000 人团队规模把 3A 开放世界工业标准再抬一档，短期内无竞品可对标，行业头部资源进一步向超级 IP 集中。",
+      "url": "https://www.chuapp.com/article/291841.html",
+      "source_name": "触乐",
+      "sources": [
+        {
+          "name": "触乐",
+          "url": "https://www.chuapp.com/article/291841.html"
+        },
+        {
+          "name": "游研社",
+          "url": "https://www.yystv.cn/p/14744"
+        },
+        {
+          "name": "竞核",
+          "url": "https://www.zhihu.com/people/remy-123"
+        }
+      ]
+    },
+    {
       "id": "mena-savvy-evo-esports-2026-12-17",
       "date": "2026-12-17",
       "category": "mena_market",
@@ -86,77 +236,6 @@
         {
           "name": "YouTube",
           "url": "https://www.youtube.com/watch?v=6ZLx0W0MWBM"
-        }
-      ]
-    },
-    {
-      "id": "ananta-30m-prereg-ps-exclusive-2026-12-17",
-      "date": "2026-12-17",
-      "category": "upcoming_acg",
-      "region": "中国",
-      "game": "无限大（ANANTA）",
-      "title": "《无限大》全球预约破3000万，定档2027年1月15日并签PS5至少半年主机独占",
-      "summary": "网易Naked Rain工作室开放世界都市RPG《无限大（ANANTA）》全球预约突破3000万，定档2027年1月15日登陆PS5/PC/iOS/Android；索尼互动娱乐签下至少六个月PS5主机独占协议，2027年7月15日前不会登陆Xbox或任天堂平台；游戏确认无角色抽卡，角色通过玩法进度解锁，变现聚焦服装、载具与家园外观；2027年1月将在上海举办线下试玩。💡 洞察：3000万预约+无角色抽卡是网易对二次元抽卡疲劳的正面回应，而索尼半年独占则把《无限大》当作对抗Xbox/任天堂都市开放世界空白的筹码。",
-      "url": "https://twistedvoxel.com/ananta-pre-registrations-30-million",
-      "source_name": "TwistedVoxel",
-      "sources": [
-        {
-          "name": "TwistedVoxel",
-          "url": "https://twistedvoxel.com/ananta-pre-registrations-30-million"
-        },
-        {
-          "name": "LDShop",
-          "url": "https://www.ldshop.gg/blog/ananta/ananta-release-date.html"
-        },
-        {
-          "name": "Facebook-Lets go Gamers",
-          "url": "https://www.facebook.com/letsgogamers/posts/-playstation-exclusivity-dealsony-interactive-entertainment-has-secured-a-consol/1500406378929631"
-        }
-      ]
-    },
-    {
-      "id": "hsr-4-8-zzz-collab-2026-12-17",
-      "date": "2026-12-17",
-      "category": "game_update",
-      "region": "中国",
-      "game": "崩坏：星穹铁道",
-      "title": "《崩坏：星穹铁道》4.8定档12月23日，联动《绝区零》艾莲与耀嘉音实装",
-      "summary": "米哈游宣布《崩坏：星穹铁道》4.8版本「Traveler from the Film Reel」于2026年12月23日全球同步更新，围绕Astropolis异常收容中心展开新主线并预告5.0「Terra Innominata」；联动《绝区零》艾莲（冰·毁灭）与耀嘉音（量子·同谐），双角色同队触发新艾利都风格特殊连携技；耀嘉音据俄语日历信息为登录免费获取，艾莲进卡池。💡 洞察：米哈游首次在自家两款旗舰间做跨作联动，既为《绝区零》导流又用免费同谐角色拉高4.8留存，是“内部IP复用”替代外部联动的成本最优解。",
-      "url": "https://www.akspeedy.com/news/6448",
-      "source_name": "AK加速器",
-      "sources": [
-        {
-          "name": "AK加速器",
-          "url": "https://www.akspeedy.com/news/6448"
-        },
-        {
-          "name": "AvenShop",
-          "url": "https://avenshop.ru/blog/kalendar-gacha-igr-dekabr-2026"
-        }
-      ]
-    },
-    {
-      "id": "wuthering-waves-4-0-preview-2026-12-17",
-      "date": "2026-12-17",
-      "category": "game_update",
-      "region": "中国",
-      "game": "鸣潮",
-      "title": "《鸣潮》4.0定档12月22日：新联邦地图+隧铠机甲载具+25抽福利，赛博朋克联动复刻",
-      "summary": "库洛游戏《鸣潮》Ver4.0「夕映えの郷、消えぬ傷跡」定档2026年12月22日，开放新章「永远に灯る残り火」与新区域新联邦/布法罗山脉及水下亚特兰蒂斯；推出新限定五星安娜（焦热·增幅器）与露希尔（回折·拳铳），复刻《赛博朋克：边缘行者》露西与瑞贝卡集音；新增穿戴式机甲载具“隧铠”支持五部位改装与协同战斗；福利含签到5抽+800星声+特殊签到800星声+新联邦见面礼10抽共25抽，并优化移动端着色器加载。💡 洞察：库洛用“机甲载具+水下大世界+25抽”三重堆料对冲二游年末档竞争，隧铠的协同战斗设计实质是把载具做成第五人，探索与战斗系统边界进一步模糊。",
-      "url": "https://yololab.net/archives/wuthering-waves-version-4-0-update-guide",
-      "source_name": "YOLO LAB",
-      "sources": [
-        {
-          "name": "YOLO LAB",
-          "url": "https://yololab.net/archives/wuthering-waves-version-4-0-update-guide"
-        },
-        {
-          "name": "Bilibili",
-          "url": "https://www.bilibili.com/video/BV1usCozvEwr"
-        },
-        {
-          "name": "Instagram-星炬不熄",
-          "url": "https://www.instagram.com/p/Dg2h1AjIxxD"
         }
       ]
     },
@@ -257,69 +336,6 @@
         {
           "name": "知乎-罗斯基",
           "url": "https://www.zhihu.com/pin/2114464414195790099"
-        }
-      ]
-    },
-    {
-      "id": "tga2026-gta6-sweep-2026-12-17",
-      "date": "2026-12-17",
-      "category": "breaking_radar",
-      "region": "全球",
-      "game": "侠盗猎车手6（Grand Theft Auto VI）",
-      "title": "《GTA6》TGA 2026九提八中横扫年度游戏，仅最佳艺术指导旁落《塞尔达传说：时之笛》",
-      "summary": "TGA 2026于12月11日在洛杉矶孔雀剧院举行，《GTA6》拿下年度游戏、最佳游戏指导、最佳动作冒险、最佳叙事、最佳表演（Manni L. Perez）、最佳配乐、最佳音效、玩家之声共8项大奖，九项提名仅最佳艺术指导输给《塞尔达传说：时之笛（重制版）》。💡 洞察：Metacritic 99分的工业级开放世界标杆已把TGA变成“无悬念加冕”，但提名几乎全为续作与重制，暴露行业创新供给的集体焦虑。",
-      "url": "https://www.chuapp.com/article/291841.html",
-      "source_name": "触乐",
-      "sources": [
-        {
-          "name": "触乐",
-          "url": "https://www.chuapp.com/article/291841.html"
-        },
-        {
-          "name": "竞核",
-          "url": "https://www.zhihu.com/people/remy-123"
-        }
-      ]
-    },
-    {
-      "id": "mena-gaming-growth-2026-12-17",
-      "date": "2026-12-17",
-      "category": "mena_market",
-      "region": "沙特与阿联酋",
-      "game": "中东游戏市场（MENA Gaming Market）",
-      "title": "中东游戏娱乐市场预计 2026-2030 年 CAGR 11.8%，沙特阿联酋重投基建与赛事",
-      "summary": "行业报告预计全球游戏娱乐市场 2026 至 2030 年复合年增长率 11.8%，其中阿联酋与沙特正大举投资游戏基础设施与赛事，构成高端增长机会；腾讯、索尼、微软等头部厂商通过本地化内容与免费增值模式适配，中国与东南亚区域厂商则以社交与超休闲品类切入大众市场。💡 洞察：GCC 正从「消费市场」升级为「基建与赛事供给方」，本地化深度与支付基础设施将决定海外厂商能否吃到这轮 11.8% 的增长红利。",
-      "url": "https://www.linkedin.com/pulse/current-evaluation-future-growth-potential-game-entertainment-c3wqe",
-      "source_name": "LinkedIn",
-      "sources": [
-        {
-          "name": "LinkedIn",
-          "url": "https://www.linkedin.com/pulse/current-evaluation-future-growth-potential-game-entertainment-c3wqe"
-        },
-        {
-          "name": "GoodGame Club",
-          "url": "https://www.goodgame.club/post/from-consumer-to-creator-the-middle-east-s-growing-influence-on-global-gaming"
-        }
-      ]
-    },
-    {
-      "id": "arknights-endfield-2-0-tease-2026-12-17",
-      "date": "2026-12-17",
-      "category": "game_update",
-      "region": "中国",
-      "game": "明日方舟：终末地",
-      "title": "《明日方舟：终末地》TGA 2026 预告 2.0 版本，罗德岛可登舰探索，2027 年初上线",
-      "summary": "GRYPHLINE 在 TGA 2026 放出《明日方舟：终末地》2.0 版本预告，玩家将前往 Gypsosia（白垩纪边境），并可登上原版《明日方舟》核心阵营的移动陆舰罗德岛（Rhodes Island）进行探索，更新计划于 2027 年初推出；游戏为免费 3D 策略 RPG，支持 PC、PS5、iOS、Android 跨平台进度，原生 120 FPS 与 DLSS 4.5 等图形技术。💡 洞察：以「罗德岛回归」做一周年内容钩子，是鹰角把原版 IP 情感资产迁移到跨端新作的关键留存设计。",
-      "url": "https://www.gamespress.com/en-US/GRYPHLINEs-Arknights-Endfield-Wins-Best-Mobile-Game-at-The-Game-Awards",
-      "source_name": "Games Press",
-      "sources": [
-        {
-          "name": "Games Press",
-          "url": "https://www.gamespress.com/en-US/GRYPHLINEs-Arknights-Endfield-Wins-Best-Mobile-Game-at-The-Game-Awards"
-        },
-        {
-          "name": "RPGamer",
-          "url": "https://rpgamer.com/2026/12/arknights-endfield-teases-version-2-0-update"
         }
       ]
     },
@@ -2714,13 +2730,13 @@
     }
   ],
   "watchlist": [
+    "巫师4 (The Witcher 4)",
     "C2135：弑神17 (C2135: Kill God 17)",
     "代号：雨 (Codename Rain)",
     "血之计划 (Project Sanguis)",
     "深渊传说：重制版 (Tales of the Abyss: Reprise)",
     "女神异闻录6 (Persona 6)",
     "逆转裁判：新章 (Ace Attorney: Next Chapter)",
-    "银色宫殿 (Silver Palace)",
-    "王国之心4 (Kingdom Hearts IV)"
+    "银色宫殿 (Silver Palace)"
   ]
 }
