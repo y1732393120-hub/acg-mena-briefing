@@ -1,5 +1,20 @@
 [
   {
+    "topic": "C2135: Kill God 17",
+    "cn": "C2135：弑神17",
+    "added_at": "2026-12-17"
+  },
+  {
+    "topic": "Codename Rain",
+    "cn": "代号：雨",
+    "added_at": "2026-12-17"
+  },
+  {
+    "topic": "Project Sanguis",
+    "cn": "血之计划",
+    "added_at": "2026-12-17"
+  },
+  {
     "topic": "Tales of the Abyss: Reprise",
     "cn": "深渊传说：重制版",
     "added_at": "2026-12-16"
@@ -23,20 +38,5 @@
     "topic": "Kingdom Hearts IV",
     "cn": "王国之心4",
     "added_at": "2026-12-16"
-  },
-  {
-    "topic": "The Witcher 4",
-    "cn": "巫师4",
-    "added_at": "2026-12-16"
-  },
-  {
-    "topic": "The Duskbloods",
-    "cn": "黄昏血族",
-    "added_at": "2026-12-16"
-  },
-  {
-    "topic": "Dawnfire",
-    "cn": "黎明之火",
-    "added_at": "2026-12-15"
   }
 ]
