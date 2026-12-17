@@ -1,6 +1,266 @@
 {
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "items": [
+    {
+      "id": "mena-savvy-esports-2026-12-18",
+      "date": "2026-12-18",
+      "category": "mena_market",
+      "region": "沙特与阿联酋",
+      "game": "Savvy Games Group（Savvy游戏集团）",
+      "title": "沙特Savvy Games Group宣布系列战略收购与赛事合作，PIF加码全球电竞枢纽",
+      "summary": "PIF全资子公司Savvy Games Group宣布多项战略收购与国际赛事合作，目标将沙特打造为全球电竞与游戏产业中心；沙特国家游戏与电竞战略（NGES）提出到2030年为GDP贡献约133亿美元、创造近3.9万个岗位，并在Qiddiya规划50万平方米电竞区、容纳最多25支电竞战队与30余家游戏公司、年访客目标1000万；沙特RTS已从Nodwin Gaming手中收购EVO格斗赛事，EVO 2026将于6月26-28日在拉斯维加斯举行。💡 洞察：沙特以主权基金+赛事IP+线下园区的组合拳构建电竞基础设施，正从“赞助方”升级为全球电竞资产的所有者。",
+      "url": "https://saudipress.com/public-investment-fund-backed-savvy-games-group-expands-global-esports-and-gaming-industry-investments",
+      "source_name": "Saudi Press",
+      "sources": [
+        {
+          "name": "Saudi Press",
+          "url": "https://saudipress.com/public-investment-fund-backed-savvy-games-group-expands-global-esports-and-gaming-industry-investments"
+        },
+        {
+          "name": "Game Industry Library",
+          "url": "https://gameindustrylibrary.com/research/shared/48-saudi-arabia-and-games-savvy-games-group-the-pif-stakes-and-what-the-money-bough"
+        },
+        {
+          "name": "Anime News Network",
+          "url": "https://www.animenewsnetwork.com/news/2026-02-22/saudi-arabia-rts-acquires-evo-fighting-game-tournaments/.234417"
+        }
+      ]
+    },
+    {
+      "id": "silver-palace-launch-2026-12-18",
+      "date": "2026-12-18",
+      "category": "upcoming_acg",
+      "region": "中国",
+      "game": "白银之城（Silver Palace）",
+      "title": "乐元素《白银之城》12月14日全球公测，预约破1500万登陆PC/PS5/移动端",
+      "summary": "乐元素旗下虚幻引擎5大世界动作RPG《白银之城》于2026年12月14日开启全球公测，登陆PC、PS5、Android与iOS，全球预约突破1500万；游戏以维多利亚时代美学构建由“液态白银”驱动的都市，玩家扮演侦探与伙伴调查案件，支持实时角色切换、技能配合与连携战斗。💡 洞察：乐元素以UE5二次元都市侦探题材切入开放世界赛道，首日即位列日韩畅销榜头部，验证“非传统二次元题材+跨端发行”的出海增量空间。",
+      "url": "https://www.gcores.com/articles/221736",
+      "source_name": "机核 GCORES",
+      "sources": [
+        {
+          "name": "机核 GCORES",
+          "url": "https://www.gcores.com/articles/221736"
+        },
+        {
+          "name": "网易号",
+          "url": "https://tech.163.com/keywords/4/8/4e8c6b215143/1.html"
+        }
+      ]
+    },
+    {
+      "id": "ananta-30m-prereg-2026-12-18",
+      "date": "2026-12-18",
+      "category": "upcoming_acg",
+      "region": "中国",
+      "game": "无限大（ANANTA）",
+      "title": "网易《无限大》全球预约破3000万，定档2027年1月15日且取消角色抽卡",
+      "summary": "网易雷火旗下Naked Rain Studio开发的开放世界动作RPG《无限大》（原Project Mugen）全球预约突破3000万，确认2027年1月15日全球上线，登陆PS5、PC、iOS与Android；游戏包含Nova City与Chongxiao两座巨型城市，支持角色切换、载具驾驶、楼宇摆荡与功夫战斗，并明确不采用传统角色抽卡，角色通过剧情推进免费解锁，商业化转向外观付费；2027年1月将在上海举办线下试玩。💡 洞察：以“零角色抽卡+都市开放世界”正面挑战二游付费范式，若跑通将重塑二次元赛道的商业化预期与用户获取成本结构。",
+      "url": "https://twistedvoxel.com/ananta-pre-registrations-30-million",
+      "source_name": "TwistedVoxel",
+      "sources": [
+        {
+          "name": "TwistedVoxel",
+          "url": "https://twistedvoxel.com/ananta-pre-registrations-30-million"
+        },
+        {
+          "name": "LDShop",
+          "url": "https://www.ldshop.gg/blog/ananta/ananta-gameplay-preview.html"
+        }
+      ]
+    },
+    {
+      "id": "arknights-endfield-2-0-2026-12-18",
+      "date": "2026-12-18",
+      "category": "game_update",
+      "region": "中国",
+      "game": "明日方舟：终末地",
+      "title": "《明日方舟：终末地》TGA 2026公布2.0版本预告，罗德岛回归、2027年初上线",
+      "summary": "GRYPHLINE在TGA 2026放出《明日方舟：终末地》2.0版本新预告，确认罗德岛回归并预告一周年大型更新，版本定于2027年初上线但具体日期未公布；游戏已免费登陆PS5、PC、iOS与Android，Steam版于2026年10月14日上线。💡 洞察：终末地以“塔防IP+四人实时小队+工厂自动化”差异化切入开放世界二游，2.0回归罗德岛是激活原作粉丝情感资产的关键运营节点。",
+      "url": "https://www.instagram.com/reel/Dg3J08aPPBl",
+      "source_name": "Hanabi Impact",
+      "sources": [
+        {
+          "name": "Hanabi Impact",
+          "url": "https://www.instagram.com/reel/Dg3J08aPPBl"
+        },
+        {
+          "name": "Steam Community",
+          "url": "https://steamcommunity.com/app/4732690"
+        }
+      ]
+    },
+    {
+      "id": "infinity-nikki-3-0-2026-12-18",
+      "date": "2026-12-18",
+      "category": "game_update",
+      "region": "中国",
+      "game": "无限暖暖",
+      "title": "《无限暖暖》3.0二周年版本上线，累计免费送约160抽与19套新服装",
+      "summary": "《无限暖暖》3.0版本「昨日之城，明日之声」全球同步更新，开放艺术之都西西亚城与迷雾之城西尔梅斯双城地图，新增NPC人群与车流、出租车乘客故事、街头演奏及光追反射升级；二周年与暖暖生日叠加，活动累计最高可免费领取折合160抽及19套全新服装，含五星奇迹套装「致久候的你」与二周年纪念服饰「白鸟衔花誓」，新玩家与回归玩家可自选故事起点直达西西亚。💡 洞察：叠纸以“双城大世界+超高福利”强化换装开放世界的长线留存，二周年节点是拉新与召回的关键窗口。",
+      "url": "https://m.eprice.com.tw/mobile/talk/5179/5827597/1",
+      "source_name": "ePrice",
+      "sources": [
+        {
+          "name": "ePrice",
+          "url": "https://m.eprice.com.tw/mobile/talk/5179/5827597/1"
+        }
+      ]
+    },
+    {
+      "id": "wuwa-4-0-preview-2026-12-18",
+      "date": "2026-12-18",
+      "category": "game_update",
+      "region": "中国",
+      "game": "鸣潮",
+      "title": "《鸣潮》4.0年度篇章12月22日开启，送十连+800星声并复刻8个卡池",
+      "summary": "《鸣潮》4.0版本《永明的烬焰》将于12月22日上线，前瞻公布邮箱赠送800星声、新版本登录送10抽，上半卡池为安娜、爱弥斯、莫宁，下半为露希尔、清宵、达妮娅，并返场赛博朋克联动，同时上线新大地图与水下地图、新Boss沧龙及老角色加强方案；兑换码包括NEWFEDERATION、CHAPTEROFTHEYEAR、MECHREADY。💡 洞察：库洛以“大版本+高密度福利+多卡池复刻”对冲TGA未获奖项的舆论压力，意在稳住核心付费盘并争夺年末二次元用户时长。",
+      "url": "https://www.taptap.cn/moment/880564413256435992?group_id=330015",
+      "source_name": "TapTap 鸣潮论坛",
+      "sources": [
+        {
+          "name": "TapTap 鸣潮论坛",
+          "url": "https://www.taptap.cn/moment/880564413256435992?group_id=330015"
+        },
+        {
+          "name": "哔哩哔哩",
+          "url": "https://www.bilibili.com/video/BV1YcCtztEbT"
+        }
+      ]
+    },
+    {
+      "id": "hsr-4-8-preview-2026-12-18",
+      "date": "2026-12-18",
+      "category": "game_update",
+      "region": "中国",
+      "game": "崩坏：星穹铁道",
+      "title": "《崩坏：星穹铁道》4.8版本12月23日上线，联动《绝区零》登录免费送限定五星耀嘉音",
+      "summary": "《崩坏：星穹铁道》4.8版本「来自胶卷的旅客」将于12月23日上线，联动《绝区零》推出冰属性毁灭命途艾莲与量子属性同谐命途耀嘉音，版本期间登录即可免费领取限定五星耀嘉音及养成材料；卡池第一期复刻知更鸟·夏日，第二期复刻砂金·浪花，同步开启联动活动「阿卡迪亚交响曲」与签到送宠物「伊欧斯」；前瞻还透露5.0将前往「无名之地」，并与《最终幻想7 重制版》联动定档2027年第三季度。结合Sensor Tower数据，11月《崩坏：星穹铁道》收入环比大涨约230%，反超《原神》成为米哈游收入最高游戏。💡 洞察：免费送限定五星+跨IP联动是米哈游在二游存量竞争中拉高DAU与付费转化的标准组合拳，也印证“福利前置”对流水弹性的直接拉动。",
+      "url": "https://gamedailys.com/news/beng-huai-xing-qiong-tie-dao-4-8-qian-zhan-luo-di-12-yue-23-ri-shang-xian-deng-l-56964",
+      "source_name": "每日游戏",
+      "sources": [
+        {
+          "name": "每日游戏",
+          "url": "https://gamedailys.com/news/beng-huai-xing-qiong-tie-dao-4-8-qian-zhan-luo-di-12-yue-23-ri-shang-xian-deng-l-56964"
+        },
+        {
+          "name": "18183",
+          "url": "https://news.18183.com/yxxw/202612/9247098.html"
+        },
+        {
+          "name": "36氪",
+          "url": "https://www.36kr.com/p/4110757681858309"
+        }
+      ]
+    },
+    {
+      "id": "tga2026-dawnfire-c2135-2026-12-18",
+      "date": "2026-12-18",
+      "category": "breaking_radar",
+      "region": "欧美",
+      "game": "黎明之火（Dawnfire）",
+      "title": "TGA 2026新IP集中亮相：ProbablyMonsters《黎明之火》与法国ArkRep《C2135》公布",
+      "summary": "ProbablyMonsters公布奇幻动作RPG《黎明之火》，支持单人及最多三人联机，2027年登陆PC（Steam/Epic）、PS5、Xbox Series X|S与Switch 2；法国工作室ArkRep公布《C2135》，为设定在2135年地中海孤岛的暗黑叙事第三人称冒险，含垂直开放世界、攀爬巨型泰坦与“杀死第17号神”的谜题指令。💡 洞察：TGA正成为中小团队新IP的全球首曝跳板，高概念差异化设定可在单场展会内完成从零到愿望单爆款的跃迁。",
+      "url": "https://www.g2a.com/news/latest/the-game-awards-2026-all-new-game-announcements",
+      "source_name": "G2A News",
+      "sources": [
+        {
+          "name": "G2A News",
+          "url": "https://www.g2a.com/news/latest/the-game-awards-2026-all-new-game-announcements"
+        },
+        {
+          "name": "GamingTrend",
+          "url": "https://gamingtrend.com/news/everything-announced-at-the-game-awards-2026"
+        }
+      ]
+    },
+    {
+      "id": "tga2026-tales-abyss-reprise-2026-12-18",
+      "date": "2026-12-18",
+      "category": "breaking_radar",
+      "region": "日韩",
+      "game": "深渊传说 重制版（Tales of the Abyss Reprise）",
+      "title": "万代南梦宫公布《深渊传说 重制版》，2027年登陆PS5/Xbox Series/Steam",
+      "summary": "万代南梦宫在TGA 2026正式公布《深渊传说 重制版》，由万代南梦宫工作室与TOSE联合开发，采用实时战斗、可切换战斗风格与Fonons属性Artes，新增技能、剑术、队友援护、墙面奔跑与连段，计划2027年发售，官网已上线愿望单页面。💡 洞察：经典传说系列以“现代重制”回归，反映日厂在3A成本高企下用高口碑旧IP低成本撬动核心JRPG用户的稳健策略。",
+      "url": "https://www.invenglobal.com/articles/29885/bandai-namco-reveals-tales-of-the-abyss-reprise-at-the-game-awards",
+      "source_name": "Inven Global",
+      "sources": [
+        {
+          "name": "Inven Global",
+          "url": "https://www.invenglobal.com/articles/29885/bandai-namco-reveals-tales-of-the-abyss-reprise-at-the-game-awards"
+        },
+        {
+          "name": "GamingTrend",
+          "url": "https://gamingtrend.com/news/everything-announced-at-the-game-awards-2026"
+        }
+      ]
+    },
+    {
+      "id": "tga2026-duskbloods-2026-12-18",
+      "date": "2026-12-18",
+      "category": "breaking_radar",
+      "region": "日韩",
+      "game": "暮血（The Duskbloods）",
+      "title": "FromSoftware《暮血》延期后定档2027年3月18日，Switch 2独占PvPvE新预告释出",
+      "summary": "FromSoftware的Switch 2独占PvPvE作品《暮血》在经历延期后，于TGA 2026公布全新预告并确认2027年3月18日发售，任天堂同步放出实机画面。💡 洞察：FromSoftware首次为Switch 2打造独占多人向作品，是任天堂以顶级第三方独占补强次世代平台内容壁垒的关键落子。",
+      "url": "https://www.eurogamer.net/heres-everything-announced-at-the-game-awards-2026",
+      "source_name": "Eurogamer",
+      "sources": [
+        {
+          "name": "Eurogamer",
+          "url": "https://www.eurogamer.net/heres-everything-announced-at-the-game-awards-2026"
+        },
+        {
+          "name": "mxdwn",
+          "url": "https://www.facebook.com/mxdwn/posts/the-game-awards-2026-the-duskbloods-launching-march-18-2027-thegameawards/1800539315405327"
+        }
+      ]
+    },
+    {
+      "id": "tga2026-kingdom-hearts4-2026-12-18",
+      "date": "2026-12-18",
+      "category": "breaking_radar",
+      "region": "日韩",
+      "game": "王国之心4（Kingdom Hearts 4）",
+      "title": "《王国之心4》TGA 2026公布《疯狂动物城》与《幽灵公馆》全新世界，定档2027年末",
+      "summary": "Square Enix在TGA 2026发布《王国之心4》新预告，首次公开《疯狂动物城》世界（含朱迪与尼克）以及《幽灵公馆》关卡，并确认游戏将于2027年末发售；预告同时出现文森特·瓦伦丁。💡 洞察：迪士尼IP库持续扩容成为SE长线IP的核心护城河，2027年末档期将与多款3A正面碰撞，考验其跨平台发行节奏。",
+      "url": "https://www.polygon.com/the-game-awards-2026-biggest-reveals-trailers-announcements",
+      "source_name": "Polygon",
+      "sources": [
+        {
+          "name": "Polygon",
+          "url": "https://www.polygon.com/the-game-awards-2026-biggest-reveals-trailers-announcements"
+        },
+        {
+          "name": "GosuGamers",
+          "url": "https://www.gosugamers.net/entertainment/news/79603-all-the-game-awards-2026-trailers-and-announcements-including-the-witcher-iv-and-resident-evil"
+        }
+      ]
+    },
+    {
+      "id": "tga2026-gta6-sweep-2026-12-18",
+      "date": "2026-12-18",
+      "category": "breaking_radar",
+      "region": "全球",
+      "game": "侠盗猎车手6（GTA 6）",
+      "title": "《GTA6》TGA 2026九提八中横扫年度游戏，仅最佳艺术指导旁落《塞尔达传说：时之笛》重制版",
+      "summary": "TGA 2026于12月10日在洛杉矶孔雀剧院举行，《GTA6》拿下年度游戏、最佳游戏指导、最佳动作冒险、最佳叙事、最佳表演（Manni L. Perez）、最佳配乐、最佳音效、玩家之声共8项大奖，9项提名仅最佳艺术指导输给《塞尔达传说：时之笛》重制版；其Metacritic媒体评分达99分，已提前锁定76个年度奖项。💡 洞察：R星以工业化开放世界标杆完成对TGA的绝对统治，也暴露本届提名几乎全为续作与重制的品类同质化隐忧。",
+      "url": "https://www.chuapp.com/article/291841.html",
+      "source_name": "触乐",
+      "sources": [
+        {
+          "name": "触乐",
+          "url": "https://www.chuapp.com/article/291841.html"
+        },
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/the-game-awards-2026-winners-nominees"
+        },
+        {
+          "name": "竞核",
+          "url": "https://www.zhihu.com/people/remy-123"
+        }
+      ]
+    },
     {
       "id": "mena-gaming-2030-2026-12-17",
       "date": "2026-12-17",
@@ -2730,13 +2990,13 @@
     }
   ],
   "watchlist": [
+    "深渊传说 重制版 (Tales of the Abyss Reprise)",
+    "暮血 (The Duskbloods)",
+    "王国之心4 (Kingdom Hearts 4)",
     "巫师4 (The Witcher 4)",
     "C2135：弑神17 (C2135: Kill God 17)",
     "代号：雨 (Codename Rain)",
     "血之计划 (Project Sanguis)",
-    "深渊传说：重制版 (Tales of the Abyss: Reprise)",
-    "女神异闻录6 (Persona 6)",
-    "逆转裁判：新章 (Ace Attorney: Next Chapter)",
-    "银色宫殿 (Silver Palace)"
+    "深渊传说：重制版 (Tales of the Abyss: Reprise)"
   ]
 }

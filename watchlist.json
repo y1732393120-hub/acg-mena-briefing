@@ -1,5 +1,20 @@
 [
   {
+    "topic": "Tales of the Abyss Reprise",
+    "cn": "深渊传说 重制版",
+    "added_at": "2026-12-18"
+  },
+  {
+    "topic": "The Duskbloods",
+    "cn": "暮血",
+    "added_at": "2026-12-18"
+  },
+  {
+    "topic": "Kingdom Hearts 4",
+    "cn": "王国之心4",
+    "added_at": "2026-12-18"
+  },
+  {
     "topic": "The Witcher 4",
     "cn": "巫师4",
     "added_at": "2026-12-17"
@@ -22,21 +37,6 @@
   {
     "topic": "Tales of the Abyss: Reprise",
     "cn": "深渊传说：重制版",
-    "added_at": "2026-12-16"
-  },
-  {
-    "topic": "Persona 6",
-    "cn": "女神异闻录6",
-    "added_at": "2026-12-16"
-  },
-  {
-    "topic": "Ace Attorney: Next Chapter",
-    "cn": "逆转裁判：新章",
-    "added_at": "2026-12-16"
-  },
-  {
-    "topic": "Silver Palace",
-    "cn": "银色宫殿",
     "added_at": "2026-12-16"
   }
 ]
