@@ -2,6 +2,215 @@
   "updated_at": "2026-12-18",
   "items": [
     {
+      "id": "ewc-relocation-evo-2026-12-18",
+      "date": "2026-12-18",
+      "category": "mena_market",
+      "region": "沙特与阿联酋",
+      "game": "电竞世界杯（Esports World Cup）与 EVO",
+      "title": "电竞世界杯 2026 移师巴黎影响 MENA 赛事观看量，沙特 RTS 收购 EVO 格斗赛事",
+      "summary": "2026 年电竞世界杯（EWC）及 PUBG Mobile 世界杯因安全原因从利雅得整体移师巴黎，导致 MENA 地区赛事观看量受明显影响，MENA 年度最高峰值赛事为 PUBG Mobile Global Open 2026 Season 1 MENA 决赛（峰值 140,338）；同时沙特旗下 RTS 于 2 月从 Nodwin Gaming 收购 EVO 格斗赛事，EVO 2026 将于 6 月 26-28 日在拉斯维加斯举行，EVO Japan 5 月东京、EVO France 10 月尼斯。💡 洞察：沙特资本正从“办赛”转向“持有赛事 IP”，EWC 外迁虽短期削弱本土观赛热度，但收购 EVO 等资产使其在全球格斗电竞生态中掌握长期话语权。",
+      "url": "https://esports.gg/guides/esports/esports-viewership-2026",
+      "source_name": "esports.gg",
+      "sources": [
+        {
+          "name": "esports.gg",
+          "url": "https://esports.gg/guides/esports/esports-viewership-2026"
+        },
+        {
+          "name": "Anime News Network",
+          "url": "https://www.animenewsnetwork.com/news/2026-02-22/saudi-arabia-rts-acquires-evo-fighting-game-tournaments/.234417"
+        },
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/PUBG_Mobile_World_Cup_2026"
+        }
+      ]
+    },
+    {
+      "id": "mena-gaming-frontier-2026-12-18",
+      "date": "2026-12-18",
+      "category": "mena_market",
+      "region": "沙特与阿联酋",
+      "game": "中东游戏市场（MENA Gaming Market）",
+      "title": "中东游戏市场以 12.9% CAGR 领跑全球，沙特 NGES 目标 2030 年贡献 133 亿美元 GDP",
+      "summary": "中东地区预计以 12.9% 的复合年增长率成为全球游戏市场增长最快区域，各国政府将游戏视为经济多元化战略催化剂；沙特“国家游戏与电竞战略”（NGES）目标 2030 年贡献约 133 亿美元 GDP 与 3.9 万个就业岗位，迪拜“Gaming Program 2033”目标 10 亿美元 GDP 与 3 万个岗位；Qiddiya 规划 50 万平方米游戏电竞区，可容纳 25 支电竞战队与 30 家以上游戏公司。💡 洞察：GCC 正以主权资本+基建+赛事三位一体构建游戏产业闭环，对全球发行商而言，中东已从“买量市场”升级为“本地化与线下运营的战略支点”。",
+      "url": "https://www.invest.qa/en/media-centre/news-and-articles/why-the-mena-region-is-the-next-frontier-for-global-e-game-developers",
+      "source_name": "Invest Qatar",
+      "sources": [
+        {
+          "name": "Invest Qatar",
+          "url": "https://www.invest.qa/en/media-centre/news-and-articles/why-the-mena-region-is-the-next-frontier-for-global-e-game-developers"
+        },
+        {
+          "name": "Game Industry Library",
+          "url": "https://gameindustrylibrary.com/research/shared/48-saudi-arabia-and-games-savvy-games-group-the-pif-stakes-and-what-the-money-bough"
+        }
+      ]
+    },
+    {
+      "id": "china-game-industry-2026-12-18",
+      "date": "2026-12-18",
+      "category": "global_market",
+      "region": "中国",
+      "game": "中国游戏产业年会（2026）",
+      "title": "2026 中国游戏产业年会 12 月 16-20 日上海举行，18 日发布四份行业报告",
+      "summary": "中国音数协游戏工委发布 2026 年度中国游戏产业年会日程，本届年会于 12 月 16 日至 20 日在上海徐汇西岸国际会展中心举办；12 月 18 日上午产业发展趋势论坛将发布《2026 中国游戏产业未成年人保护进展报告》《2027 中国游戏产业趋势及潜力分析报告》《中国游戏产业游戏发行洞察报告》《游戏助力经济生态发展研究报告（2026）》四份报告，下午召开年度大会。同期中信证券研报指出，短剧分流下游戏行业将向“极致游戏体验”与“极致触达效率”两端分化。💡 洞察：年会报告与券商研判共同指向同一结论——精品化与平台化是 2027 年国内游戏业的两条主线，中间层同质化产品将承受最大挤压。",
+      "url": "https://www.chuapp.com/article/291842.html",
+      "source_name": "触乐",
+      "sources": [
+        {
+          "name": "触乐",
+          "url": "https://www.chuapp.com/article/291842.html"
+        },
+        {
+          "name": "新浪财经",
+          "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-12/doc-inkcweqp4404157.shtml"
+        }
+      ]
+    },
+    {
+      "id": "endfield-1-7-2026-12-18",
+      "date": "2026-12-18",
+      "category": "game_update",
+      "region": "中国",
+      "game": "明日方舟：终末地",
+      "title": "《明日方舟：终末地》1.7 版本二期上线：Rossi 卡池、免费五星 Mimino 与 RISE! MEGA ARENA 挑战赛",
+      "summary": "《明日方舟：终末地》1.7 版本进入第二阶段，推出 Rossi 限定卡池、免费满潜五星干员 Mimino 及其武器，并开放“RISE! MEGA ARENA!”挑战活动（12 月 16 日 12:00 开启，12 月 18 日 04:00 更新），奖励约 1200 抽卡货币；版本内容为后续 2.0 大版本蓄水。💡 洞察：以“免费满潜五星+高额抽卡货币”维持版本中段热度，是鹰角在 2.0 前锁定留存、为下一轮流水高峰做铺垫的节奏管理。",
+      "url": "https://x.com/AKEndfield/status/2132702192238813568",
+      "source_name": "Arknights: Endfield（X）",
+      "sources": [
+        {
+          "name": "Arknights: Endfield（X）",
+          "url": "https://x.com/AKEndfield/status/2132702192238813568"
+        },
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=ZnsKyvMJjQE"
+        },
+        {
+          "name": "Arknights: Endfield 官方 X",
+          "url": "https://x.com/AKEndfield/status/2132309621683503492"
+        }
+      ]
+    },
+    {
+      "id": "wuthering-waves-4-0-2026-12-18",
+      "date": "2026-12-18",
+      "category": "game_update",
+      "region": "中国",
+      "game": "鸣潮",
+      "title": "《鸣潮》4.0「归于暮乡的旧痂」12 月 22 日上线：新角色安娜/露希尔、水下地图与机甲载具",
+      "summary": "《鸣潮》4.0 版本「归于暮乡的旧痂」将于 12 月 22 日更新，推出五星角色安娜（热熔音感仪）与露希尔（衍射佩枪），新增布法罗山脉与水下亚特兰蒂斯（海底旧伊甸）大世界地图，以及可改装、可协同战斗的穿戴式机甲载具“隧铠”；福利含签到 5 抽+800 星声、特殊签到 800 星声、新联邦见面礼 10 抽，合计约 25 抽，并优化移动端着色器编译与帧率。💡 洞察：以“机甲+水下纵深”做版本堆料，配合 25 抽福利对冲二游年末档竞争，意在稳住 4.0 大版本的用户回流与流水弹性。",
+      "url": "https://wutheringwaves.fandom.com/zh/wiki/%E7%89%88%E6%9C%AC/4.0?variant=zh-hk",
+      "source_name": "鸣潮 Wiki",
+      "sources": [
+        {
+          "name": "鸣潮 Wiki",
+          "url": "https://wutheringwaves.fandom.com/zh/wiki/%E7%89%88%E6%9C%AC/4.0?variant=zh-hk"
+        },
+        {
+          "name": "星炬不熄（Instagram）",
+          "url": "https://www.instagram.com/p/Dg2h1AjIxxD"
+        },
+        {
+          "name": "TapTap 鸣潮论坛",
+          "url": "https://www.taptap.cn/moment/880564413256435992?group_id=330015"
+        }
+      ]
+    },
+    {
+      "id": "lost-order-tga-2026-12-18",
+      "date": "2026-12-18",
+      "category": "breaking_radar",
+      "region": "日韩",
+      "game": "失落的秩序（Lost Order）",
+      "title": "Cygames 联手白金工作室公布《失落的秩序》，松野泰己操刀剧本",
+      "summary": "Cygames 在 TGA 2026 公布免费游玩、实时战术 RPG《失落的秩序》，由 Cygames 与 PlatinumGames、CyDesignation、Noisycroak 共同开发；《最终幻想战略版》《最终幻想12》导演/编剧松野泰己负责故事，吉田明彦负责角色与美术设计，背景设定在 Goldhaven 城，主打高策略回合制战斗与电影化叙事。💡 洞察：松野+吉田+白金的“FFT 精神续作”组合直击核心 JRPG 用户，免费游玩+实时战术的定位试图在二游与主机战棋之间开辟新付费带。",
+      "url": "https://sea.ign.com/lost-order",
+      "source_name": "IGN Southeast Asia",
+      "sources": [
+        {
+          "name": "IGN Southeast Asia",
+          "url": "https://sea.ign.com/lost-order"
+        }
+      ]
+    },
+    {
+      "id": "ananta-30m-prereg-2026-12-18",
+      "date": "2026-12-18",
+      "category": "breaking_radar",
+      "region": "全球",
+      "game": "无限大（ANANTA）",
+      "title": "《无限大》预约破 3000 万，确认无角色抽卡、2027 年 1 月 15 日全球上线",
+      "summary": "网易 Naked Rain 工作室都市开放世界 RPG《无限大》全球预约突破 3000 万，确认 2027 年 1 月 15 日登陆 PS5、PC、iOS、Android；官方明确不设角色抽卡，角色通过剧情推进免费解锁，商业化转向服装、载具与家园外观；最新 8 分钟实机预告 YouTube 播放超 500 万，展示双城（新星城与重霄）、武术战斗、摆荡与载具玩法。💡 洞察：以“去抽卡”重构二游付费模型，直接对标 GTA 式都市开放世界，若跑通将倒逼同类产品重新评估角色卡池依赖。",
+      "url": "https://ixbt.games/en/news/2026/12/14/neteases-ananta-reaches-30-million-pre-registrations-ahead-of-global-release.html",
+      "source_name": "ixbt.games",
+      "sources": [
+        {
+          "name": "ixbt.games",
+          "url": "https://ixbt.games/en/news/2026/12/14/neteases-ananta-reaches-30-million-pre-registrations-ahead-of-global-release.html"
+        },
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/videos/ananta-gameplay-trailer-breakdown-burning-questions"
+        },
+        {
+          "name": "GameHero",
+          "url": "https://www.facebook.com/TopWarzoneMoments/posts/over-30-million-players-have-already-pre-registered-for-ananta-an-upcoming-free-/1868096948217330"
+        }
+      ]
+    },
+    {
+      "id": "silver-palace-launch-2026-12-18",
+      "date": "2026-12-18",
+      "category": "breaking_radar",
+      "region": "全球",
+      "game": "白银之城（Silver Palace）",
+      "title": "《白银之城》12 月 14 日全球公测，首日下载超 1100 万、预约破 3500 万",
+      "summary": "乐元素旗下虚幻引擎 5 大世界动作 RPG《白银之城》于 12 月 14 日全球同步公测，登陆 PC、PS5、Android、iOS；全球预约突破 3500 万，首日下载超 1100 万，55 个地区上榜，PC 端贡献约七成收入，官方追加送出角色福利。游戏以维多利亚时代美学与“液态白银”都市阴谋为题材，主打实时角色切换与连携战斗。💡 洞察：PC 端贡献七成收入说明二游用户正加速向跨端迁移，高规格美术+都市侦探题材成为二次元开放世界同质化后的差异化切口。",
+      "url": "https://www.gcores.com/articles/221736",
+      "source_name": "机核 GCORES",
+      "sources": [
+        {
+          "name": "机核 GCORES",
+          "url": "https://www.gcores.com/articles/221736"
+        },
+        {
+          "name": "手游矩阵",
+          "url": "https://www.zhihu.com/org/shou-you-ju-zhen-9"
+        },
+        {
+          "name": "Duniaku",
+          "url": "https://duniaku.idntimes.com/game/konsol-pc/silver-palace-resmi-dirilis-hari-ini-02-zqjms-hjhm54"
+        }
+      ]
+    },
+    {
+      "id": "phantom-blade-zero-tga-2026-12-18",
+      "date": "2026-12-18",
+      "category": "breaking_radar",
+      "region": "中国",
+      "game": "影之刃零（Phantom Blade Zero）",
+      "title": "《影之刃零》获 TGA 最佳动作游戏，中国驻美大使谢锋发文祝贺",
+      "summary": "国产 3A 武侠动作游戏《影之刃零》在 TGA 2026 斩获最佳动作游戏，成为继《黑神话：悟空》后第二款获此奖项的国产游戏；制作人梁其伟现场表示“中国功夫不在于杀戮，而在于止杀”，中国驻美大使谢锋在海外社交平台发文祝贺并发布央视报道视频。游戏此前 Steam 在线峰值突破 83 万，并获外媒 PCGamesN 2026 年度游戏。💡 洞察：国产 3A 已从“单点突破”进入“连续获奖”阶段，文化输出与商业口碑形成正循环，为后续国产武侠/动作品类出海建立可复用的品牌资产。",
+      "url": "https://www.gcores.com/articles/223498",
+      "source_name": "机核 GCORES",
+      "sources": [
+        {
+          "name": "机核 GCORES",
+          "url": "https://www.gcores.com/articles/223498"
+        },
+        {
+          "name": "机核 GCORES",
+          "url": "https://www.gcores.com"
+        },
+        {
+          "name": "机核 GCORES",
+          "url": "https://www.gcores.com/articles/223400"
+        }
+      ]
+    },
+    {
       "id": "saudi-ea-savvy-2026-12-18",
       "date": "2026-12-18",
       "category": "mena_market",
@@ -44,31 +253,6 @@
         {
           "name": "Investing.com / 智通财经",
           "url": "https://hk.investing.com/news/stock-market-news/article-1803309"
-        }
-      ]
-    },
-    {
-      "id": "endfield-17-update-2026-12-18",
-      "date": "2026-12-18",
-      "category": "game_update",
-      "region": "全球",
-      "game": "明日方舟：终末地",
-      "title": "《明日方舟：终末地》1.7 版本更新送满潜五星 Mimino，TGA 预告 2.0 回归罗德岛",
-      "summary": "《明日方舟：终末地》1.7 版本「Meeting You in the World o'Shrooms」于 12 月 16 日更新，推出 Rossi 限定卡池、免费满潜五星干员 Mimino 及满潜五星手炮「Star of Tomorrow」，并开启限时活动与奖励。TGA 2026 期间官方发布 2.0 版本预告，暗示新章节 Gypsosia 与初代《明日方舟》核心阵营罗德岛回归，玩家可登舰探索。💡 洞察：以免费满潜五星+武器拉新留存，同时用 IP 情怀（罗德岛）为 2.0 造势，显示鹰角在跨端二游长线运营中强化“IP 资产复用”策略。",
-      "url": "https://x.com/AKEndfield/status/2132309621683503492",
-      "source_name": "Arknights: Endfield 官方 X",
-      "sources": [
-        {
-          "name": "Arknights: Endfield 官方 X",
-          "url": "https://x.com/AKEndfield/status/2132309621683503492"
-        },
-        {
-          "name": "Games Press",
-          "url": "https://www.gamespress.com/en-US/GRYPHLINEs-Arknights-Endfield-Wins-Best-Mobile-Game-at-The-Game-Awards"
-        },
-        {
-          "name": "Hanabi Impact",
-          "url": "https://www.instagram.com/reel/Dg3J08aPPBl"
         }
       ]
     },
@@ -228,31 +412,6 @@
       ]
     },
     {
-      "id": "phantom-blade-zero-tga-2026-12-18",
-      "date": "2026-12-18",
-      "category": "breaking_radar",
-      "region": "中国",
-      "game": "影之刃零（Phantom Blade Zero）",
-      "title": "《影之刃零》获 TGA 2026 最佳动作游戏，中国驻美大使谢锋发文祝贺",
-      "summary": "灵游坊开发的 3A 武侠动作游戏《影之刃零》在 TGA 2026 斩获最佳动作游戏，创意监制兼核心动捕演员甄子丹出席典礼。制作人梁其伟在获奖感言中强调“中国功夫的内核在于止杀与守护”，并感谢团队二十多位动捕演员千余日的付出。中国驻美大使谢锋在海外社交平台发文祝贺，称其向世界传递中国功夫内核。💡 洞察：继《黑神话：悟空》后，国产 3A 在 TGA 动作品类实现连续突破，高速武侠战斗体系正成为区别于魂系的主流动作范式，对全球动作游戏赛道形成差异化冲击。",
-      "url": "https://www.gcores.com/articles/223400",
-      "source_name": "机核 GCORES",
-      "sources": [
-        {
-          "name": "机核 GCORES",
-          "url": "https://www.gcores.com/articles/223400"
-        },
-        {
-          "name": "机核 GCORES",
-          "url": "https://www.gcores.com/articles/223498"
-        },
-        {
-          "name": "游研社",
-          "url": "https://www.yystv.cn/p/14744"
-        }
-      ]
-    },
-    {
       "id": "tga2026-recap-2026-12-18",
       "date": "2026-12-18",
       "category": "breaking_radar",
@@ -316,27 +475,6 @@
         {
           "name": "ePrice",
           "url": "https://m.eprice.com.tw/mobile/talk/5179/5827597/1"
-        }
-      ]
-    },
-    {
-      "id": "wuwa-4-0-preview-2026-12-18",
-      "date": "2026-12-18",
-      "category": "game_update",
-      "region": "中国",
-      "game": "鸣潮",
-      "title": "《鸣潮》4.0年度篇章12月22日开启，送十连+800星声并复刻8个卡池",
-      "summary": "《鸣潮》4.0版本《永明的烬焰》将于12月22日上线，前瞻公布邮箱赠送800星声、新版本登录送10抽，上半卡池为安娜、爱弥斯、莫宁，下半为露希尔、清宵、达妮娅，并返场赛博朋克联动，同时上线新大地图与水下地图、新Boss沧龙及老角色加强方案；兑换码包括NEWFEDERATION、CHAPTEROFTHEYEAR、MECHREADY。💡 洞察：库洛以“大版本+高密度福利+多卡池复刻”对冲TGA未获奖项的舆论压力，意在稳住核心付费盘并争夺年末二次元用户时长。",
-      "url": "https://www.taptap.cn/moment/880564413256435992?group_id=330015",
-      "source_name": "TapTap 鸣潮论坛",
-      "sources": [
-        {
-          "name": "TapTap 鸣潮论坛",
-          "url": "https://www.taptap.cn/moment/880564413256435992?group_id=330015"
-        },
-        {
-          "name": "哔哩哔哩",
-          "url": "https://www.bilibili.com/video/BV1YcCtztEbT"
         }
       ]
     },
@@ -3157,13 +3295,13 @@
     }
   ],
   "watchlist": [
+    "失落的秩序 (Lost Order)",
+    "白银之城 (Silver Palace)",
+    "无限大 (ANANTA)",
     "多可比 (DokeV)",
     "黎明之火 (Dawnfire)",
     "深渊传说 重制版 (Tales of the Abyss Reprise)",
     "暮血 (The Duskbloods)",
-    "王国之心4 (Kingdom Hearts 4)",
-    "巫师4 (The Witcher 4)",
-    "C2135：弑神17 (C2135: Kill God 17)",
-    "代号：雨 (Codename Rain)"
+    "王国之心4 (Kingdom Hearts 4)"
   ]
 }
