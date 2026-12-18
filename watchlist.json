@@ -1,5 +1,15 @@
 [
   {
+    "topic": "DokeV",
+    "cn": "多可比",
+    "added_at": "2026-12-18"
+  },
+  {
+    "topic": "Dawnfire",
+    "cn": "黎明之火",
+    "added_at": "2026-12-18"
+  },
+  {
     "topic": "Tales of the Abyss Reprise",
     "cn": "深渊传说 重制版",
     "added_at": "2026-12-18"
@@ -28,15 +38,5 @@
     "topic": "Codename Rain",
     "cn": "代号：雨",
     "added_at": "2026-12-17"
-  },
-  {
-    "topic": "Project Sanguis",
-    "cn": "血之计划",
-    "added_at": "2026-12-17"
-  },
-  {
-    "topic": "Tales of the Abyss: Reprise",
-    "cn": "深渊传说：重制版",
-    "added_at": "2026-12-16"
   }
 ]
