@@ -1,6 +1,94 @@
 {
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-19",
   "items": [
+    {
+      "id": "global-mobile-nov-2026-2026-12-19",
+      "date": "2026-12-19",
+      "category": "global_market",
+      "region": "全球",
+      "game": "王者荣耀",
+      "title": "七麦 11 月榜：腾讯包揽下载与收入前三，《崩坏：星穹铁道》4.7 版本冲进收入榜 Top12",
+      "summary": "七麦数据 2026 年 11 月热门游戏榜显示，腾讯旗下《王者荣耀》《三角洲行动》《和平精英》包揽下载榜与收入榜前三；《崩坏：星穹铁道》4.7 版本「此刻，将群星付之一笑」于 11 月 11 日上线，凭新角色、新玩法与版本福利冲上中国大陆 iOS 畅销榜 Top1，并登顶日本、韩国、新加坡等海外市场 iOS 畅销榜，收入榜排名 Top12；《饥困荒野》上线前预约破 3000 万，首日登顶 iOS 免费榜。💡 洞察：腾讯以“常青三巨头”稳固大盘，米哈游靠版本爆发力实现单点冲榜，说明二游收入高度依赖版本节奏与福利强度，长线运营需持续制造脉冲式峰值。",
+      "url": "https://www.163.com/dy/article/LE6QSCED05198UNI.html",
+      "source_name": "网易订阅",
+      "sources": [
+        {
+          "name": "网易订阅",
+          "url": "https://www.163.com/dy/article/LE6QSCED05198UNI.html"
+        },
+        {
+          "name": "华盛通",
+          "url": "https://www.hstong.com/news/hk/detail/25111714542432779"
+        }
+      ]
+    },
+    {
+      "id": "endfield-17-update-2026-12-19",
+      "date": "2026-12-19",
+      "category": "game_update",
+      "region": "中国",
+      "game": "明日方舟：终末地",
+      "title": "《明日方舟：终末地》1.7 版本二期上线，免费送满潜五星与约 1200 抽卡资源",
+      "summary": "《明日方舟：终末地》1.7 版本进入第二阶段，推出 Rossi 限定卡池、免费满潜五星干员及其武器、限时活动与约 1200 抽卡资源奖励，并开放双干员编队的战斗挑战玩法；版本周期平均约 43.9 天，无固定周期。💡 洞察：鹰角以“免费满潜五星+高抽卡资源”维持版本热度，为 2.0 大版本蓄水，反映二游进入存量竞争后福利前置化、拉长版本蓄力期的运营趋势。",
+      "url": "https://www.youtube.com/watch?v=ZnsKyvMJjQE",
+      "source_name": "YouTube",
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=ZnsKyvMJjQE"
+        },
+        {
+          "name": "BannerHistory",
+          "url": "https://bannerhistory.app/zh/pickup-formula"
+        }
+      ]
+    },
+    {
+      "id": "hsr-48-update-2026-12-19",
+      "date": "2026-12-19",
+      "category": "game_update",
+      "region": "中国",
+      "game": "崩坏：星穹铁道",
+      "title": "《崩坏：星穹铁道》4.8 版本 12 月 23 日上线，联动《绝区零》登录送五星耀嘉音",
+      "summary": "《崩坏：星穹铁道》4.8 版本「来自胶卷的旅客」将于 12 月 23 日上线，联动《绝区零》，艾莲（冰·毁灭）与耀嘉音（量子·同谐）作为可玩角色加入，版本期间登录可免费领取限定五星耀嘉音及养成材料；同步开启限定光锥「雨天不换班」「如她般闪耀」，第一期复刻知更鸟·夏日，第二期复刻砂金·浪花，另有签到送宠物伊欧斯与联动头饰。此前 4.7 版本新角色与福利已推动 11 月海外收入环比增长约 174%，韩国超越美国成为第二大海外市场。💡 洞察：米哈游以“跨作品联动+登录送五星”组合拳拉高版本留存与回流，同时借《绝区零》IP 互相导流，强化 HoYoverse 产品矩阵的内部协同。",
+      "url": "https://gamedailys.com/news/beng-huai-xing-qiong-tie-dao-4-8-qian-zhan-luo-di-12-yue-23-ri-shang-xian-deng-l-56964",
+      "source_name": "每日游戏",
+      "sources": [
+        {
+          "name": "每日游戏",
+          "url": "https://gamedailys.com/news/beng-huai-xing-qiong-tie-dao-4-8-qian-zhan-luo-di-12-yue-23-ri-shang-xian-deng-l-56964"
+        },
+        {
+          "name": "GAMES.GG",
+          "url": "https://games.gg/zh-CN/news/%E5%B4%A9%E5%9D%8F%E6%98%9F%E7%A9%B9%E9%93%81%E9%81%9348%E7%89%88%E6%9C%AC12%E6%9C%8823%E6%97%A5%E4%B8%8A%E7%BA%BF-%E8%81%94%E5%8A%A8%E7%BB%9D%E5%8C%BA%E9%9B%B6"
+        },
+        {
+          "name": "NMIA 尼未亞",
+          "url": "https://nmiagaming.com/news?platform=mobile"
+        }
+      ]
+    },
+    {
+      "id": "witcher4-tga-trailer-2026-12-19",
+      "date": "2026-12-19",
+      "category": "breaking_radar",
+      "region": "欧美",
+      "game": "巫师4（The Witcher 4）",
+      "title": "《巫师4》TGA 2026 新预告亮相，Lady Gaga 参演并登台介绍",
+      "summary": "TGA 2026 期间《巫师4》发布新预告，Lady Gaga 在预告中现身并亲自登台介绍自己的参演；该作同时获得最受期待游戏奖项。💡 洞察：CD Projekt 借助顶级流行文化明星强化《巫师4》的全球大众市场破圈，显示 3A 大作营销正从核心玩家向泛娱乐受众迁移，以对冲开发周期拉长带来的商业风险。",
+      "url": "https://www.youtube.com/watch?v=XKqIaSLHn-c",
+      "source_name": "YouTube",
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=XKqIaSLHn-c"
+        },
+        {
+          "name": "游研社",
+          "url": "https://www.yystv.cn/p/14744"
+        }
+      ]
+    },
     {
       "id": "ewc-relocation-evo-2026-12-18",
       "date": "2026-12-18",
