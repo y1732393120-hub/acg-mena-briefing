@@ -2,19 +2,48 @@
   "updated_at": "2026-12-19",
   "items": [
     {
-      "id": "global-mobile-nov-2026-2026-12-19",
+      "id": "mena-gaming-frontier-2026-12-19",
       "date": "2026-12-19",
-      "category": "global_market",
-      "region": "全球",
-      "game": "王者荣耀",
-      "title": "七麦 11 月榜：腾讯包揽下载与收入前三，《崩坏：星穹铁道》4.7 版本冲进收入榜 Top12",
-      "summary": "七麦数据 2026 年 11 月热门游戏榜显示，腾讯旗下《王者荣耀》《三角洲行动》《和平精英》包揽下载榜与收入榜前三；《崩坏：星穹铁道》4.7 版本「此刻，将群星付之一笑」于 11 月 11 日上线，凭新角色、新玩法与版本福利冲上中国大陆 iOS 畅销榜 Top1，并登顶日本、韩国、新加坡等海外市场 iOS 畅销榜，收入榜排名 Top12；《饥困荒野》上线前预约破 3000 万，首日登顶 iOS 免费榜。💡 洞察：腾讯以“常青三巨头”稳固大盘，米哈游靠版本爆发力实现单点冲榜，说明二游收入高度依赖版本节奏与福利强度，长线运营需持续制造脉冲式峰值。",
-      "url": "https://www.163.com/dy/article/LE6QSCED05198UNI.html",
-      "source_name": "网易订阅",
+      "category": "mena_market",
+      "region": "沙特与阿联酋",
+      "game": "中东游戏市场（MENA Gaming Market）",
+      "title": "中东游戏市场以12.9% CAGR 领跑全球，沙特 PIF 拟将 EA 并入 Savvy",
+      "summary": "卡塔尔投资促进署文章指出，中东地区游戏市场预计以12.9%的复合年增长率成为全球增长最快区域，沙特“国家游戏与电竞战略”目标2030年贡献133亿美元 GDP 与3.9万个岗位，迪拜“Gaming Program 2033”目标10亿美元 GDP 与3万个岗位；同时沙特 PIF 旗下 Savvy 被曝接近将 EA 并入，形成全球最大私营发行商之一，Esports World Cup 2026 因安全原因从利雅得迁至巴黎，PUBG Mobile World Cup 2026 亦随之移师巴黎举办。💡 洞察：海湾资本正从“办赛事、建园区”升级为“直接控股全球发行资产”，中东已从区域市场变为全球游戏产业的所有权与增长双重心。",
+      "url": "https://www.invest.qa/en/media-centre/news-and-articles/why-the-mena-region-is-the-next-frontier-for-global-e-game-developers",
+      "source_name": "Invest Qatar",
       "sources": [
         {
-          "name": "网易订阅",
+          "name": "Invest Qatar",
+          "url": "https://www.invest.qa/en/media-centre/news-and-articles/why-the-mena-region-is-the-next-frontier-for-global-e-game-developers"
+        },
+        {
+          "name": "West Asia Watch（X）",
+          "url": "https://x.com/WestAsiaWatch/status/2132537936004411412"
+        },
+        {
+          "name": "esports.gg",
+          "url": "https://esports.gg/guides/esports/esports-viewership-2026"
+        }
+      ]
+    },
+    {
+      "id": "china-mobile-nov-2026-qimai-2026-12-19",
+      "date": "2026-12-19",
+      "category": "global_market",
+      "region": "中国",
+      "game": "王者荣耀（Honor of Kings）",
+      "title": "七麦11月榜：腾讯包揽下载与收入榜前三，《饥困荒野》预约3000万首日登顶",
+      "summary": "七麦数据2026年11月热门游戏榜显示，腾讯旗下《王者荣耀》《三角洲行动》《和平精英》包揽下载榜与收入榜前三；新游方面，腾讯发行、科雷正版授权、盛趣研发的《饥困荒野》上线前全平台预约突破3000万，11月24日全平台上线首日即登顶 iOS 游戏免费榜并连续霸榜；益世界《疯狂水世界》冲至榜单第8，米哈游《崩坏：星穹铁道》4.7版本上线当日登顶中国大陆 iOS 畅销榜并进入收入榜 Top12。💡 洞察：腾讯以“老产品矩阵+IP 改编新游”双线锁死国内榜单头部，3000万预约的《饥困荒野》验证生存建造品类仍是买量转化效率最高的赛道之一。",
+      "url": "https://www.163.com/dy/article/LE6QSCED05198UNI.html",
+      "source_name": "网易/智通财经",
+      "sources": [
+        {
+          "name": "网易/智通财经",
           "url": "https://www.163.com/dy/article/LE6QSCED05198UNI.html"
+        },
+        {
+          "name": "华盛通",
+          "url": "https://www.hstong.com/news/detail/25120914402524511"
         },
         {
           "name": "华盛通",
@@ -23,41 +52,62 @@
       ]
     },
     {
-      "id": "endfield-17-update-2026-12-19",
+      "id": "arknights-endfield-banners-2026-12-19",
       "date": "2026-12-19",
       "category": "game_update",
       "region": "中国",
       "game": "明日方舟：终末地",
-      "title": "《明日方舟：终末地》1.7 版本二期上线，免费送满潜五星与约 1200 抽卡资源",
-      "summary": "《明日方舟：终末地》1.7 版本进入第二阶段，推出 Rossi 限定卡池、免费满潜五星干员及其武器、限时活动与约 1200 抽卡资源奖励，并开放双干员编队的战斗挑战玩法；版本周期平均约 43.9 天，无固定周期。💡 洞察：鹰角以“免费满潜五星+高抽卡资源”维持版本热度，为 2.0 大版本蓄水，反映二游进入存量竞争后福利前置化、拉长版本蓄力期的运营趋势。",
-      "url": "https://www.youtube.com/watch?v=ZnsKyvMJjQE",
-      "source_name": "YouTube",
+      "title": "《明日方舟：终末地》卡池轮换：Rossi 12月16日上线，Warfarin 与 M3 待定档",
+      "summary": "《明日方舟：终末地》当前卡池 Gilberta 与 Kay 分别于12月16日、12月23日结束，Rossi 的 RE-Factor 寻访“Precious Scarlet”于12月16日开启；官方11月21日直播已预告 Warfarin 与 M3 为 upcoming operators 但未公布卡池日期，同时12月版本更新“Meeting You in the World o'Shrooms”已释出。💡 洞察：终末地以约42天版本周期与双卡池轮换维持节奏，Warfarin 等卫星角色储备显示鹰角正用长线角色管线支撑跨端策略 RPG 的持续付费。",
+      "url": "https://endfieldtools.dev/banners",
+      "source_name": "Endfield Tools",
       "sources": [
+        {
+          "name": "Endfield Tools",
+          "url": "https://endfieldtools.dev/banners"
+        },
+        {
+          "name": "Arknights: Endfield（Instagram）",
+          "url": "https://www.instagram.com/reel/Dg6cFdriZ8v"
+        },
         {
           "name": "YouTube",
           "url": "https://www.youtube.com/watch?v=ZnsKyvMJjQE"
-        },
-        {
-          "name": "BannerHistory",
-          "url": "https://bannerhistory.app/zh/pickup-formula"
         }
       ]
     },
     {
-      "id": "hsr-48-update-2026-12-19",
+      "id": "wuthering-waves-4-0-2026-12-19",
+      "date": "2026-12-19",
+      "category": "game_update",
+      "region": "中国",
+      "game": "鸣潮",
+      "title": "《鸣潮》4.0版本“归于暮乡的旧痂”12月22日上线，新增机甲载具与水下地图",
+      "summary": "库洛游戏《鸣潮》4.0版本“归于暮乡的旧痂”将于12月22日更新，推出五星共鸣者安娜（热熔音感仪）与露希尔（衍射佩枪），开放布法罗山脉与水下亚特兰蒂斯（海底旧伊甸）新地图，新增可改装、可协同战斗的穿戴式机甲载具“隧铠”，并带来卡卡罗奇谭等9项活动；福利含维护补偿星声×300、错误修复补偿星声×300，以及签到5抽+800星声、特殊签到800星声、新联邦见面礼10抽，合计约25抽，同时优化移动端着色器编译与帧率。💡 洞察：鸣潮以“机甲载具+水下大世界”做版本堆料，并用25抽福利与移动端优化对冲二游存量竞争，显示库洛正从角色卡池驱动转向“大世界玩法资产”驱动留存。",
+      "url": "https://wutheringwaves.fandom.com/zh/wiki/%E7%89%88%E6%9C%AC/4.0?variant=zh-hant",
+      "source_name": "鸣潮 Wiki",
+      "sources": [
+        {
+          "name": "鸣潮 Wiki",
+          "url": "https://wutheringwaves.fandom.com/zh/wiki/%E7%89%88%E6%9C%AC/4.0?variant=zh-hant"
+        },
+        {
+          "name": "星炬不熄（Instagram）",
+          "url": "https://www.instagram.com/p/Dg2h1AjIxxD"
+        }
+      ]
+    },
+    {
+      "id": "star-rail-4-8-zzz-collab-2026-12-19",
       "date": "2026-12-19",
       "category": "game_update",
       "region": "中国",
       "game": "崩坏：星穹铁道",
-      "title": "《崩坏：星穹铁道》4.8 版本 12 月 23 日上线，联动《绝区零》登录送五星耀嘉音",
-      "summary": "《崩坏：星穹铁道》4.8 版本「来自胶卷的旅客」将于 12 月 23 日上线，联动《绝区零》，艾莲（冰·毁灭）与耀嘉音（量子·同谐）作为可玩角色加入，版本期间登录可免费领取限定五星耀嘉音及养成材料；同步开启限定光锥「雨天不换班」「如她般闪耀」，第一期复刻知更鸟·夏日，第二期复刻砂金·浪花，另有签到送宠物伊欧斯与联动头饰。此前 4.7 版本新角色与福利已推动 11 月海外收入环比增长约 174%，韩国超越美国成为第二大海外市场。💡 洞察：米哈游以“跨作品联动+登录送五星”组合拳拉高版本留存与回流，同时借《绝区零》IP 互相导流，强化 HoYoverse 产品矩阵的内部协同。",
-      "url": "https://gamedailys.com/news/beng-huai-xing-qiong-tie-dao-4-8-qian-zhan-luo-di-12-yue-23-ri-shang-xian-deng-l-56964",
-      "source_name": "每日游戏",
+      "title": "《崩坏：星穹铁道》4.8版本12月23日上线，联动《绝区零》送五星耀嘉音",
+      "summary": "米哈游宣布《崩坏：星穹铁道》4.8版本“胶卷里的旅人”将于12月23日上线，开启与《绝区零》联动，艾莲与雅（Astra Yao）作为可玩角色加入，同期开启双角色活动跃迁与限定5星光锥；版本内含签到免费领取艾库宠物、鲨牙布主题头饰等福利，并推出“恩那匹诺康尼交响曲”联动活动与掷骰玩法。此前4.7版本“此刻，将群星付之一笑”上线限定五星“星神★阿哈”及免费五星自选，带动11月海外收入环比增长约174%，韩国超越美国成为第二大海外收入市场。💡 洞察：星铁以“跨产品联动+免费五星+老角色强化”组合拳维持版本热度，4.8联动绝区零既是内部 IP 互导，也是在二次元存量竞争中用福利换留存的典型运营范式。",
+      "url": "https://games.gg/zh-CN/news/%E5%B4%A9%E5%9D%8F%E6%98%9F%E7%A9%B9%E9%93%81%E9%81%9348%E7%89%88%E6%9C%AC12%E6%9C%8823%E6%97%A5%E4%B8%8A%E7%BA%BF-%E8%81%94%E5%8A%A8%E7%BB%9D%E5%8C%BA%E9%9B%B6",
+      "source_name": "GAMES.GG",
       "sources": [
-        {
-          "name": "每日游戏",
-          "url": "https://gamedailys.com/news/beng-huai-xing-qiong-tie-dao-4-8-qian-zhan-luo-di-12-yue-23-ri-shang-xian-deng-l-56964"
-        },
         {
           "name": "GAMES.GG",
           "url": "https://games.gg/zh-CN/news/%E5%B4%A9%E5%9D%8F%E6%98%9F%E7%A9%B9%E9%93%81%E9%81%9348%E7%89%88%E6%9C%AC12%E6%9C%8823%E6%97%A5%E4%B8%8A%E7%BA%BF-%E8%81%94%E5%8A%A8%E7%BB%9D%E5%8C%BA%E9%9B%B6"
@@ -65,6 +115,82 @@
         {
           "name": "NMIA 尼未亞",
           "url": "https://nmiagaming.com/news?platform=mobile"
+        },
+        {
+          "name": "Sensor Tower/搜狐",
+          "url": "https://www.sohu.com/a/1114962042_204824"
+        }
+      ]
+    },
+    {
+      "id": "silver-palace-launch-2026-12-19",
+      "date": "2026-12-19",
+      "category": "breaking_radar",
+      "region": "中国",
+      "game": "白银之城（Silver Palace）",
+      "title": "《白银之城》12月14日全球公测，首日下载超1100万、预约破3500万",
+      "summary": "乐元素研发的虚幻引擎5大世界动作冒险游戏《白银之城》于12月14日全球同步公测，登陆 PC、PS5、Android、iOS；官方此前宣布全球预约突破1500万，公测首日下载超1100万，媒体实测称其以维多利亚风情都市、侦探探案与动作战斗结合，并加入产业经营、家园管家、咖啡馆打工、赛马、打牌等“日子人”玩法，开服后官方追加送出角色福利。💡 洞察：在二次元开放世界增长见顶的背景下，《白银之城》用“都市生活模拟+侦探叙事”做差异化，首日千万级下载验证了预约转化能力，但长线留存仍取决于非抽卡玩法的商业化闭环。",
+      "url": "https://www.gcores.com/articles/223513",
+      "source_name": "机核 GCORES",
+      "sources": [
+        {
+          "name": "机核 GCORES",
+          "url": "https://www.gcores.com/articles/223513"
+        },
+        {
+          "name": "机核 GCORES",
+          "url": "https://www.gcores.com/articles/221736"
+        }
+      ]
+    },
+    {
+      "id": "metro-2039-weapons-ign-first-2026-12-19",
+      "date": "2026-12-19",
+      "category": "breaking_radar",
+      "region": "欧美",
+      "game": "地铁2039（Metro 2039）",
+      "title": "《地铁2039》IGN First 揭秘后启示录枪械工程化设计",
+      "summary": "IGN First 专题深入 4A Games 的武器设计流程，展示《地铁2039》以工程学优先的思路、用拾荒零件“麦基弗式”拼装枪械，以及随流程推进的改装与进化系统；游戏已通过 TGA 2026、State of Play 2026 与 gamescom 2026 多轮预告确认发售窗口。💡 洞察：在射击品类同质化严重的当下，4A Games 以“可拆解、可拼装”的硬核武器系统强化生存沉浸感，是单机 3A 用系统深度对抗服务型游戏留存的典型策略。",
+      "url": "https://adria.ign.com/metro-2039/57580/how-metro-2039s-post-apocalyptic-guns-are-built-to-actually-work-ign-first",
+      "source_name": "IGN Adria",
+      "sources": [
+        {
+          "name": "IGN Adria",
+          "url": "https://adria.ign.com/metro-2039/57580/how-metro-2039s-post-apocalyptic-guns-are-built-to-actually-work-ign-first"
+        }
+      ]
+    },
+    {
+      "id": "injustice3-reveal-recap-2026-12-19",
+      "date": "2026-12-19",
+      "category": "breaking_radar",
+      "region": "欧美",
+      "game": "不义联盟3（Injustice 3）",
+      "title": "《不义联盟3》公布后引发格斗玩家怀旧潮，系列经典名场面被集体回顾",
+      "summary": "Eurogamer 报道《不义联盟3》正式公布后，格斗游戏社区掀起对系列最佳与最荒诞时刻的集体怀旧；同篇资讯还汇总了 GTA 6 创美国游戏史上最大首发、Methodical Games 挖角 Bungie 13年老将主导新《光环》剧情、CDPR 在《巫师4》中让 Iorveth 成为关键角色、Pragmata 销量突破300万份等产业动态。💡 洞察：DC 格斗 IP 重启叠加 GTA 6 拉动全行业大盘，显示 2026 年末欧美主机市场正进入“超级 IP 续作+情怀复用”的高确定性周期。",
+      "url": "https://www.eurogamer.net/injustice-3-fighting-game-players-look-back-at-series",
+      "source_name": "Eurogamer",
+      "sources": [
+        {
+          "name": "Eurogamer",
+          "url": "https://www.eurogamer.net/injustice-3-fighting-game-players-look-back-at-series"
+        }
+      ]
+    },
+    {
+      "id": "muramasa-revenant-blades-2026-12-19",
+      "date": "2026-12-19",
+      "category": "breaking_radar",
+      "region": "日韩",
+      "game": "村正：亡魂之刃（Muramasa: Revenant Blades）",
+      "title": "《村正：亡魂之刃》公布桃姬实机预告，2027年2月4日登陆多平台",
+      "summary": "经典横版动作 RPG 复活作《村正：亡魂之刃》发布桃姬（Momohime）实机预告，展示更新后的战斗与武器系统；游戏将登陆 PS5、Switch 2、Switch 与 Steam，2027年2月4日发售，新增英文配音与本地化、4K 分辨率、新战斗系统及额外模式，并收录 Momohime、Kisuke、Okoi、Gonbe、Arashimaru、Rajaki 六条可自由顺序体验的故事线。💡 洞察：Vanillaware 经典 IP 以“重制+多主角叙事”回归，瞄准 Switch 2 首发窗口与怀旧动作 RPG 受众，是日系中小体量 IP 借新硬件周期再商业化的典型样本。",
+      "url": "https://www.ign.com/videos/muramasa-revenant-blades-official-momohime-gameplay-trailer",
+      "source_name": "IGN",
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/videos/muramasa-revenant-blades-official-momohime-gameplay-trailer"
         }
       ]
     },
@@ -3383,13 +3509,13 @@
     }
   ],
   "watchlist": [
+    "地铁2039 (Metro 2039)",
     "失落的秩序 (Lost Order)",
     "白银之城 (Silver Palace)",
     "无限大 (ANANTA)",
     "多可比 (DokeV)",
     "黎明之火 (Dawnfire)",
     "深渊传说 重制版 (Tales of the Abyss Reprise)",
-    "暮血 (The Duskbloods)",
-    "王国之心4 (Kingdom Hearts 4)"
+    "暮血 (The Duskbloods)"
   ]
 }

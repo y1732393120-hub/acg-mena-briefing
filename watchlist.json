@@ -1,5 +1,10 @@
 [
   {
+    "topic": "Metro 2039",
+    "cn": "地铁2039",
+    "added_at": "2026-12-19"
+  },
+  {
     "topic": "Lost Order",
     "cn": "失落的秩序",
     "added_at": "2026-12-18"
@@ -32,11 +37,6 @@
   {
     "topic": "The Duskbloods",
     "cn": "暮血",
-    "added_at": "2026-12-18"
-  },
-  {
-    "topic": "Kingdom Hearts 4",
-    "cn": "王国之心4",
     "added_at": "2026-12-18"
   }
 ]
