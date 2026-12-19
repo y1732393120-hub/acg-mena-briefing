@@ -2,6 +2,186 @@
   "updated_at": "2026-12-19",
   "items": [
     {
+      "id": "mena-esports-2026-2026-12-19",
+      "date": "2026-12-19",
+      "category": "mena_market",
+      "region": "沙特与阿联酋",
+      "game": "电竞世界杯（Esports World Cup）",
+      "title": "2026电竞世界杯移师巴黎、FIFAe总决赛改址东京，沙特赛事主办权遇调整",
+      "summary": "2026年电竞世界杯（EWC）由沙特移师法国巴黎，Esports Nations Cup推迟至2027年11月，ESL Pro League S25改址斯德哥尔摩，FIFAe Finals 2026改至东京（2027年1月11-17日）；EWC预计2027年回归利雅得，沙特PIF旗下RTS则于2026年2月收购EVO格斗赛事。💡 洞察：赛事主办地调整削弱了沙特“电竞中心”叙事，但PIF通过收购EVO等资产继续掌握格斗电竞生态话语权。",
+      "url": "https://dotesports.com/general/news/fifae-finals-2026-tokyo",
+      "source_name": "Dot Esports",
+      "sources": [
+        {
+          "name": "Dot Esports",
+          "url": "https://dotesports.com/general/news/fifae-finals-2026-tokyo"
+        },
+        {
+          "name": "esports.gg",
+          "url": "https://esports.gg/guides/esports/esports-viewership-2026"
+        },
+        {
+          "name": "Anime News Network",
+          "url": "https://www.animenewsnetwork.com/news/2026-02-22/saudi-arabia-rts-acquires-evo-fighting-game-tournaments/.234417"
+        }
+      ]
+    },
+    {
+      "id": "mena-pif-ea-savvy-2026-12-19",
+      "date": "2026-12-19",
+      "category": "mena_market",
+      "region": "沙特与阿联酋",
+      "game": "艺电（Electronic Arts）",
+      "title": "沙特PIF确认将EA并入Savvy Games Group，中东资本重塑全球发行格局",
+      "summary": "沙特公共投资基金（PIF）确认将EA并入旗下Savvy Games Group，交易将缔造全球最大私营游戏发行商之一；PIF此前已布局Moonton、Scopely、Esports World Cup（奖金池7500万美元）等资产，沙特国家游戏与电竞战略目标2030年贡献约133亿美元GDP与3.9万个岗位。💡 洞察：中东主权资本从“财务投资”转向“控股运营”，将深刻影响EA的IP授权、发行节奏与中东本地化投入。",
+      "url": "https://x.com/WestAsiaWatch/status/2132537936004411412",
+      "source_name": "West Asia Watch",
+      "sources": [
+        {
+          "name": "West Asia Watch",
+          "url": "https://x.com/WestAsiaWatch/status/2132537936004411412"
+        },
+        {
+          "name": "Eurogamer.net",
+          "url": "https://www.eurogamer.net/game-awards-star-wars-knights-of-the-old-republic-remake-leak"
+        }
+      ]
+    },
+    {
+      "id": "metroid-ravenous-direct-2026-12-19",
+      "date": "2026-12-19",
+      "category": "breaking_radar",
+      "region": "日韩",
+      "game": "密特罗德：贪婪（Metroid Ravenous）",
+      "title": "任天堂宣布2027年首场Nintendo Direct专攻《密特罗德：贪婪》，1月28日Switch 2独占发售",
+      "summary": "任天堂宣布2027年首场Nintendo Direct将完全聚焦《密特罗德：贪婪》，时长约15分钟，游戏定于1月28日Switch 2独占发售，是Switch 2在2027年的首款重量级独占；本作在2026年9月Nintendo Direct压轴公布。💡 洞察：以单游戏专场Direct为Switch 2开年护航，任天堂用第一方IP巩固新硬件装机节奏，直接对标索尼/微软的跨平台策略。",
+      "url": "https://www.polygon.com/nintendo-direct-metroid-ravenous-announced-january-2027/",
+      "source_name": "Polygon",
+      "sources": [
+        {
+          "name": "Polygon",
+          "url": "https://www.polygon.com/nintendo-direct-metroid-ravenous-announced-january-2027/"
+        }
+      ]
+    },
+    {
+      "id": "exodus-demo-2026-12-19",
+      "date": "2026-12-19",
+      "category": "breaking_radar",
+      "region": "欧美",
+      "game": "EXODUS",
+      "title": "科幻RPG《EXODUS》TGA 2026公布“Who Lives Forever”预告并上线免费试玩Demo",
+      "summary": "Archetype Entertainment在TGA 2026发布《EXODUS》新预告“Who Lives Forever”，聚焦主角Jun从拾荒者成长为Traveler的叙事线；免费试玩Demo现已登陆PC（Steam/Epic/微软商店）、PS5、Xbox Series X|S，Demo任务为协助刺客解救被Gideon势力奴役的觉醒蛙人，支持性别选择与两名同伴Suliman Tenjin、Elise Charroux；2027年4月7日前预购可获“Once and Future Traveler”AEGIS战衣与Aslan赛车夹克。💡 洞察：以免费Demo+预购特典提前锁定科幻RPG核心用户，是前BioWare班底新工作室在3A红海中建立信任的关键动作。",
+      "url": "https://gamespace.com/featured/exodus-demo-available-now/",
+      "source_name": "GameSpace",
+      "sources": [
+        {
+          "name": "GameSpace",
+          "url": "https://gamespace.com/featured/exodus-demo-available-now/"
+        },
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/videos/exodus-official-salt-until-the-tide-returns-cinematic-trailer"
+        }
+      ]
+    },
+    {
+      "id": "tga-2026-china-games-2026-12-19",
+      "date": "2026-12-19",
+      "category": "breaking_radar",
+      "region": "中国",
+      "game": "影之刃零（Phantom Blade Zero）",
+      "title": "《影之刃零》夺TGA最佳动作游戏，中国驻美大使谢锋发文祝贺；《燕云十六声》获最佳移动游戏",
+      "summary": "2026年TGA颁奖典礼上，国产3A武侠动作游戏《影之刃零》斩获最佳动作游戏，成为继《黑神话：悟空》后第二款获此奖的国产游戏，制作人梁其伟现场表示“中国功夫不在于杀戮，而在于止杀”，中国驻美大使谢锋在海外社交平台发文祝贺；最佳移动游戏由《燕云十六声》获得，五个提名中《燕云十六声》《明日方舟：终末地》《异环》占三席。💡 洞察：国产单机与手游在TGA双线开花，标志中国厂商从“出海卖量”转向“文化叙事+全球奖项背书”的品牌升级阶段。",
+      "url": "https://www.gcores.com/articles/223498",
+      "source_name": "机核 GCORES",
+      "sources": [
+        {
+          "name": "机核 GCORES",
+          "url": "https://www.gcores.com/articles/223498"
+        },
+        {
+          "name": "投资界",
+          "url": "https://news.pedaily.cn/202612/573206.shtml"
+        }
+      ]
+    },
+    {
+      "id": "arknights-endfield-20-2026-12-19",
+      "date": "2026-12-19",
+      "category": "game_update",
+      "region": "全球",
+      "game": "明日方舟：终末地",
+      "title": "《明日方舟：终末地》2.0版本预告2027年初上线，罗德岛母舰将登陆塔罗斯-II",
+      "summary": "鹰角GRYPHLINE在TGA 2026公布《明日方舟：终末地》2.0版本预告，更新将于2027年初上线，开放吉普索西亚新章节，原作核心势力与移动陆舰“罗德岛”将驶入塔罗斯-II，玩家可登舰探索；游戏于2026年1月22日全球上线，首发含135抽免费福利。💡 洞察：把原作最具符号价值的“罗德岛”实体化进3D世界，是IP情怀与开放世界探索的强绑定，意在延长终末地的长线生命周期。",
+      "url": "https://themagicrain.com/2026/12/arknights-endfield-teases-rhodes-islands-arrival-in-version-2-0-trailer",
+      "source_name": "THE MAGIC RAIN",
+      "sources": [
+        {
+          "name": "THE MAGIC RAIN",
+          "url": "https://themagicrain.com/2026/12/arknights-endfield-teases-rhodes-islands-arrival-in-version-2-0-trailer"
+        },
+        {
+          "name": "Anime News Network",
+          "url": "https://www.animenewsnetwork.com/press-release/2026-01-22/arknights-endfield-is-out-now-on-pc-playstation-5-and-mobile/.233347"
+        },
+        {
+          "name": "Endfield Tools",
+          "url": "https://endfieldtools.dev/banners"
+        }
+      ]
+    },
+    {
+      "id": "hsr-48-zzz-collab-2026-12-19",
+      "date": "2026-12-19",
+      "category": "game_update",
+      "region": "全球",
+      "game": "崩坏：星穹铁道",
+      "title": "《崩坏：星穹铁道》4.8版本12月23日联动《绝区零》，登录免费送五星耀嘉音",
+      "summary": "米哈游宣布《崩坏：星穹铁道》4.8版本“来自胶卷的旅客”12月23日上线，与《绝区零》双向联动，艾莲（冰毁灭）与耀嘉音（量子同谐）作为可玩角色加入，双人同队触发“新艾利都风格”连携攻击；版本期间登录即免费领取限定五星耀嘉音及养成素材，上半复刻知更鸟·晴歌、下半复刻砂金·戏浪，并预告2027年夏季与《最终幻想7重制版》系列联动。💡 洞察：以“免费五星+跨IP联动”双引擎拉动DAU与付费，同时用FF7R联动为2027年长线蓄水，是米哈游应对二游存量竞争的标准组合拳。",
+      "url": "https://games.gg/zh-CN/news/%E5%B4%A9%E5%9D%8F%E6%98%9F%E7%A9%B9%E9%93%81%E9%81%9348%E7%89%88%E6%9C%AC12%E6%9C%8823%E6%97%A5%E4%B8%8A%E7%BA%BF-%E8%81%94%E5%8A%A8%E7%BB%9D%E5%8C%BA%E9%9B%B6",
+      "source_name": "GAMES.GG",
+      "sources": [
+        {
+          "name": "GAMES.GG",
+          "url": "https://games.gg/zh-CN/news/%E5%B4%A9%E5%9D%8F%E6%98%9F%E7%A9%B9%E9%93%81%E9%81%9348%E7%89%88%E6%9C%AC12%E6%9C%8823%E6%97%A5%E4%B8%8A%E7%BA%BF-%E8%81%94%E5%8A%A8%E7%BB%9D%E5%8C%BA%E9%9B%B6"
+        },
+        {
+          "name": "Nmia 尼未亞",
+          "url": "https://nmiagaming.com/news?platform=mobile"
+        },
+        {
+          "name": "Facebook Nmia",
+          "url": "https://www.facebook.com/Nmia.Gaming/posts/%E5%B4%A9%E5%A3%9E%E6%98%9F%E7%A9%B9%E9%90%B5%E9%81%93%E5%85%A8%E6%96%B0-48-%E7%89%88%E6%9C%AC%E4%BE%86%E8%87%AA%E8%86%A0%E6%8D%B2%E7%9A%84%E6%97%85%E5%AE%A2%E5%B0%87%E6%96%BC-2026-%E5%B9%B4-12-%E6%9C%88-23-%E6%97%A5%E6%AD%A3%E5%BC%8F%E4%B8%8A%E7%B7%9A%E6%9C%AC%E6%AC%A1%E6%9B%B4%E6%96%B0%E7%B9%BC%E5%85%88%E5%89%8D%E7%B5%95%E5%8D%80%E9%9B%B6%E8%81%AF%E5%8B%95%E5%BE%8C%E5%B1%95%E9%96%8B%E9%9B%99%E5%90%91%E5%A5%94%E8%B5%B4%E9%82%80%E8%AB%8B%E4%BE%86%E8%87%AA%E6%96%B0%E8%89%BE%E5%88%A9%E9%83%BD%E7%9A%84%E5%85%A9%E4%BD%8D%E9%AB%98%E4%BA%BA%E6%B0%A3%E4%BB%A3%E7%90%86%E4%BA%BA/2126708441469800"
+        }
+      ]
+    },
+    {
+      "id": "silver-palace-launch-2026-12-19",
+      "date": "2026-12-19",
+      "category": "breaking_radar",
+      "region": "中国",
+      "game": "白银之城（Silver Palace）",
+      "title": "《白银之城》全球公测首日下载破1100万，首24小时全平台超1100万下载并登顶多国iOS榜",
+      "summary": "乐元素虚幻引擎5大世界动作RPG《白银之城》于12月14日全球公测，登陆PC、PS5、iOS、Android，预约量突破1500万；公测首日下载超1100万，连续两天登顶iOS下载榜，官方追加送出免费抽卡福利。游戏以维多利亚时代“液态白银”都市为舞台，融合侦探探案、都市经营与动作战斗。💡 洞察：首日千万级下载验证了“二次元+都市开放世界+非抽卡角色获取”的差异化定位，对米哈游/网易系都市开放世界形成直接分流压力。",
+      "url": "https://www.pushsquare.com/news/2026/12",
+      "source_name": "Push Square",
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12"
+        },
+        {
+          "name": "机核 GCORES",
+          "url": "https://www.gcores.com/articles/223513"
+        },
+        {
+          "name": "机核 GCORES",
+          "url": "https://www.gcores.com/articles/221736"
+        }
+      ]
+    },
+    {
       "id": "mena-gaming-frontier-2026-12-19",
       "date": "2026-12-19",
       "category": "mena_market",
@@ -52,31 +232,6 @@
       ]
     },
     {
-      "id": "arknights-endfield-banners-2026-12-19",
-      "date": "2026-12-19",
-      "category": "game_update",
-      "region": "中国",
-      "game": "明日方舟：终末地",
-      "title": "《明日方舟：终末地》卡池轮换：Rossi 12月16日上线，Warfarin 与 M3 待定档",
-      "summary": "《明日方舟：终末地》当前卡池 Gilberta 与 Kay 分别于12月16日、12月23日结束，Rossi 的 RE-Factor 寻访“Precious Scarlet”于12月16日开启；官方11月21日直播已预告 Warfarin 与 M3 为 upcoming operators 但未公布卡池日期，同时12月版本更新“Meeting You in the World o'Shrooms”已释出。💡 洞察：终末地以约42天版本周期与双卡池轮换维持节奏，Warfarin 等卫星角色储备显示鹰角正用长线角色管线支撑跨端策略 RPG 的持续付费。",
-      "url": "https://endfieldtools.dev/banners",
-      "source_name": "Endfield Tools",
-      "sources": [
-        {
-          "name": "Endfield Tools",
-          "url": "https://endfieldtools.dev/banners"
-        },
-        {
-          "name": "Arknights: Endfield（Instagram）",
-          "url": "https://www.instagram.com/reel/Dg6cFdriZ8v"
-        },
-        {
-          "name": "YouTube",
-          "url": "https://www.youtube.com/watch?v=ZnsKyvMJjQE"
-        }
-      ]
-    },
-    {
       "id": "wuthering-waves-4-0-2026-12-19",
       "date": "2026-12-19",
       "category": "game_update",
@@ -94,52 +249,6 @@
         {
           "name": "星炬不熄（Instagram）",
           "url": "https://www.instagram.com/p/Dg2h1AjIxxD"
-        }
-      ]
-    },
-    {
-      "id": "star-rail-4-8-zzz-collab-2026-12-19",
-      "date": "2026-12-19",
-      "category": "game_update",
-      "region": "中国",
-      "game": "崩坏：星穹铁道",
-      "title": "《崩坏：星穹铁道》4.8版本12月23日上线，联动《绝区零》送五星耀嘉音",
-      "summary": "米哈游宣布《崩坏：星穹铁道》4.8版本“胶卷里的旅人”将于12月23日上线，开启与《绝区零》联动，艾莲与雅（Astra Yao）作为可玩角色加入，同期开启双角色活动跃迁与限定5星光锥；版本内含签到免费领取艾库宠物、鲨牙布主题头饰等福利，并推出“恩那匹诺康尼交响曲”联动活动与掷骰玩法。此前4.7版本“此刻，将群星付之一笑”上线限定五星“星神★阿哈”及免费五星自选，带动11月海外收入环比增长约174%，韩国超越美国成为第二大海外收入市场。💡 洞察：星铁以“跨产品联动+免费五星+老角色强化”组合拳维持版本热度，4.8联动绝区零既是内部 IP 互导，也是在二次元存量竞争中用福利换留存的典型运营范式。",
-      "url": "https://games.gg/zh-CN/news/%E5%B4%A9%E5%9D%8F%E6%98%9F%E7%A9%B9%E9%93%81%E9%81%9348%E7%89%88%E6%9C%AC12%E6%9C%8823%E6%97%A5%E4%B8%8A%E7%BA%BF-%E8%81%94%E5%8A%A8%E7%BB%9D%E5%8C%BA%E9%9B%B6",
-      "source_name": "GAMES.GG",
-      "sources": [
-        {
-          "name": "GAMES.GG",
-          "url": "https://games.gg/zh-CN/news/%E5%B4%A9%E5%9D%8F%E6%98%9F%E7%A9%B9%E9%93%81%E9%81%9348%E7%89%88%E6%9C%AC12%E6%9C%8823%E6%97%A5%E4%B8%8A%E7%BA%BF-%E8%81%94%E5%8A%A8%E7%BB%9D%E5%8C%BA%E9%9B%B6"
-        },
-        {
-          "name": "NMIA 尼未亞",
-          "url": "https://nmiagaming.com/news?platform=mobile"
-        },
-        {
-          "name": "Sensor Tower/搜狐",
-          "url": "https://www.sohu.com/a/1114962042_204824"
-        }
-      ]
-    },
-    {
-      "id": "silver-palace-launch-2026-12-19",
-      "date": "2026-12-19",
-      "category": "breaking_radar",
-      "region": "中国",
-      "game": "白银之城（Silver Palace）",
-      "title": "《白银之城》12月14日全球公测，首日下载超1100万、预约破3500万",
-      "summary": "乐元素研发的虚幻引擎5大世界动作冒险游戏《白银之城》于12月14日全球同步公测，登陆 PC、PS5、Android、iOS；官方此前宣布全球预约突破1500万，公测首日下载超1100万，媒体实测称其以维多利亚风情都市、侦探探案与动作战斗结合，并加入产业经营、家园管家、咖啡馆打工、赛马、打牌等“日子人”玩法，开服后官方追加送出角色福利。💡 洞察：在二次元开放世界增长见顶的背景下，《白银之城》用“都市生活模拟+侦探叙事”做差异化，首日千万级下载验证了预约转化能力，但长线留存仍取决于非抽卡玩法的商业化闭环。",
-      "url": "https://www.gcores.com/articles/223513",
-      "source_name": "机核 GCORES",
-      "sources": [
-        {
-          "name": "机核 GCORES",
-          "url": "https://www.gcores.com/articles/223513"
-        },
-        {
-          "name": "机核 GCORES",
-          "url": "https://www.gcores.com/articles/221736"
         }
       ]
     },
@@ -3509,13 +3618,13 @@
     }
   ],
   "watchlist": [
+    "密特罗德：贪婪 (Metroid Ravenous)",
+    "EXODUS",
     "地铁2039 (Metro 2039)",
     "失落的秩序 (Lost Order)",
     "白银之城 (Silver Palace)",
     "无限大 (ANANTA)",
     "多可比 (DokeV)",
-    "黎明之火 (Dawnfire)",
-    "深渊传说 重制版 (Tales of the Abyss Reprise)",
-    "暮血 (The Duskbloods)"
+    "黎明之火 (Dawnfire)"
   ]
 }

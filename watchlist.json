@@ -1,5 +1,15 @@
 [
   {
+    "topic": "Metroid Ravenous",
+    "cn": "密特罗德：贪婪",
+    "added_at": "2026-12-19"
+  },
+  {
+    "topic": "EXODUS",
+    "cn": "EXODUS",
+    "added_at": "2026-12-19"
+  },
+  {
     "topic": "Metro 2039",
     "cn": "地铁2039",
     "added_at": "2026-12-19"
@@ -27,16 +37,6 @@
   {
     "topic": "Dawnfire",
     "cn": "黎明之火",
-    "added_at": "2026-12-18"
-  },
-  {
-    "topic": "Tales of the Abyss Reprise",
-    "cn": "深渊传说 重制版",
-    "added_at": "2026-12-18"
-  },
-  {
-    "topic": "The Duskbloods",
-    "cn": "暮血",
     "added_at": "2026-12-18"
   }
 ]
