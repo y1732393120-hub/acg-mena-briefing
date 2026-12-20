@@ -2,6 +2,31 @@
   "updated_at": "2026-12-20",
   "items": [
     {
+      "id": "silver-palace-launch-2026-12-20",
+      "date": "2026-12-20",
+      "category": "breaking_radar",
+      "region": "中国",
+      "game": "白银之城（Silver Palace）",
+      "title": "《白银之城》全球公测：预约3500万、首日下载1100万，但iOS畅销榜仅第68",
+      "summary": "乐元素研发的维多利亚都市侦探动作RPG《白银之城》12月14日全球公测，PC/PS5/iOS/安卓同步上线，全平台预约突破3500万，官方当晚宣布全球累计下载破1100万；但七麦数据显示12月14日22点iOS畅销总榜第68、游戏畅销第41、角色扮演畅销第8，全天最高仅总榜79。机核深度体验指出，游戏将探案、探索与动作战斗结合，并加入产业经营、家园管家、打牌、赛马等“日子人”玩法，试图用大世界生活化内容延长留存。💡 洞察：预约与下载热度已兑现，但付费排名未同步，说明“高预约+低付费”的转化断层仍在；生活化副玩法能否把尝鲜用户沉淀为长线付费，是这款二次元大世界新作能否站稳的关键。",
+      "url": "https://www.sina.cn/news/detail/5376473114348841.html",
+      "source_name": "新浪新闻",
+      "sources": [
+        {
+          "name": "新浪新闻",
+          "url": "https://www.sina.cn/news/detail/5376473114348841.html"
+        },
+        {
+          "name": "机核 GCORES",
+          "url": "https://www.gcores.com/articles/223513"
+        },
+        {
+          "name": "GameSpace",
+          "url": "https://gamespace.com/all-articles/news/silver-palace-check-out-the-official-launch-trailer-the-hour-of-unveiling/"
+        }
+      ]
+    },
+    {
       "id": "saudi-savvy-ea-merger-2026-12-20",
       "date": "2026-12-20",
       "category": "mena_market",
