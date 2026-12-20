@@ -2,6 +2,48 @@
   "updated_at": "2026-12-20",
   "items": [
     {
+      "id": "mega-man-dual-override-2026-12-20",
+      "date": "2026-12-20",
+      "category": "breaking_radar",
+      "region": "日韩",
+      "game": "洛克人：双重超控（Mega Man: Dual Override）",
+      "title": "《洛克人：双重超控》发布发售日预告，Build Man 与 Sand Woman 登场",
+      "summary": "Capcom 发布《洛克人：双重超控》发售日预告，展示 Build Man、Sand Woman 等 Robot Masters 与实机玩法，并首次公开英文配音阵容及神秘角色；系列 39 周年纪念预告同步回顾 1987 年至今历史并指向 2027 年新作。💡 洞察：Capcom 以周年营销+新作预告组合拳激活经典 IP，试图在 2027 年动作平台赛道抢占入门与怀旧双重用户。",
+      "url": "https://www.ign.com/videos/mega-man-dual-override-official-release-date-trailer",
+      "source_name": "IGN",
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/videos/mega-man-dual-override-official-release-date-trailer"
+        },
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/videos/the-history-of-mega-man-official-celebrating-39-years-trailer"
+        }
+      ]
+    },
+    {
+      "id": "injustice3-halo-shakeup-2026-12-20",
+      "date": "2026-12-20",
+      "category": "breaking_radar",
+      "region": "欧美",
+      "game": "不义联盟3（Injustice 3）",
+      "title": "《不义联盟3》官宣引发格斗社区怀旧，Halo 新作团队同步换帅",
+      "summary": "Eurogamer 报道《不义联盟3》正式揭晓后格斗玩家集体回顾系列经典与荒诞时刻；同篇资讯还披露 Methodical Games 挖来 Bungie 13 年老将 CJ Cowan 主导新 Halo 剧情，Halo Studios 管理层同步震荡。💡 洞察：华纳格斗 IP 重启与 Halo 叙事团队换血同周发生，反映欧美大厂在 IP 长线运营与核心叙事人才上的双重焦虑。",
+      "url": "https://www.eurogamer.net/injustice-3-fighting-game-players-look-back-at-series",
+      "source_name": "Eurogamer.net",
+      "sources": [
+        {
+          "name": "Eurogamer.net",
+          "url": "https://www.eurogamer.net/injustice-3-fighting-game-players-look-back-at-series"
+        },
+        {
+          "name": "Eurogamer.net",
+          "url": "https://www.eurogamer.net/halo-methodical-games-cj-cowan-veteran"
+        }
+      ]
+    },
+    {
       "id": "silver-palace-launch-2026-12-20",
       "date": "2026-12-20",
       "category": "breaking_radar",
@@ -3924,13 +3966,13 @@
     }
   ],
   "watchlist": [
+    "村正：亡刃 (Muramasa: Revenant Blades)",
     "密特罗德：贪婪 (Metroid Ravenous)",
     "EXODUS",
     "地铁2039 (Metro 2039)",
     "失落的秩序 (Lost Order)",
     "白银之城 (Silver Palace)",
     "无限大 (ANANTA)",
-    "多可比 (DokeV)",
-    "黎明之火 (Dawnfire)"
+    "多可比 (DokeV)"
   ]
 }

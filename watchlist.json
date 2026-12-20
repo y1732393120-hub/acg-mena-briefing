@@ -1,5 +1,10 @@
 [
   {
+    "topic": "Muramasa: Revenant Blades",
+    "cn": "村正：亡刃",
+    "added_at": "2026-12-20"
+  },
+  {
     "topic": "Metroid Ravenous",
     "cn": "密特罗德：贪婪",
     "added_at": "2026-12-19"
@@ -32,11 +37,6 @@
   {
     "topic": "DokeV",
     "cn": "多可比",
-    "added_at": "2026-12-18"
-  },
-  {
-    "topic": "Dawnfire",
-    "cn": "黎明之火",
     "added_at": "2026-12-18"
   }
 ]
