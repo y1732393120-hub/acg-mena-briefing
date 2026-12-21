@@ -1,6 +1,90 @@
 {
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "items": [
+    {
+      "id": "china-pc-console-share-rise-2026-12-22",
+      "date": "2026-12-22",
+      "category": "global_market",
+      "region": "中国",
+      "game": "中国游戏产业（China Game Industry）",
+      "is_update": true,
+      "title": "客户端游戏收入 856.92 亿元同比增 9.64%，份额升至 23.07%，主机端仅微增 0.14%",
+      "summary": "2026 年国内客户端游戏市场实际销售收入 856.92 亿元、同比增长 9.64%，份额提升至 23.07%，多款移动新品同步发行 PC 端成为跨端发行与运营的主要增量来源；移动游戏收入 2684.17 亿元、同比增长 4.41%，占比 72.27%；主机游戏收入 83.51 亿元、同比微降 0.14%，仍未突破百亿。💡 洞察：PC 端的高增速印证“多端互通”已成为头部产品的标配策略，而主机端停滞说明国内主机生态仍缺本土内容供给，跨端红利更多被已有移动 IP 的厂商收割。",
+      "url": "https://jnzstatic.cs.com.cn/zzb/htmlInfo/141170.html",
+      "source_name": "中国证券报",
+      "sources": [
+        {
+          "name": "中国证券报",
+          "url": "https://jnzstatic.cs.com.cn/zzb/htmlInfo/141170.html"
+        },
+        {
+          "name": "新浪财经",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-19/doc-inkerrvq5534001.shtml"
+        },
+        {
+          "name": "腾讯新闻",
+          "url": "https://news.qq.com/rain/a/20261218A0HG2D00"
+        }
+      ]
+    },
+    {
+      "id": "china-overseas-237b-2026-12-22",
+      "date": "2026-12-22",
+      "category": "global_market",
+      "region": "全球",
+      "game": "中国游戏出海（China Game Overseas）",
+      "is_update": true,
+      "title": "2026 全年中国自研游戏海外收入 237.2 亿美元同比增 15.96%，合成类升至第二大品类",
+      "summary": "2026 年中国自主研发游戏海外市场实际销售收入 237.2 亿美元，同比增长 15.96%，其中移动游戏海外收入 220.10 亿美元、同比增长 19.12%，为近五年最高增速；美日韩合计占比降至 52.87%，欧洲及其他市场稳步提升；海外收入 Top100 自研产品中策略类占 43.41% 仍居首但回落，合成类以 20.15% 升至第二，角色扮演类 8.56%。💡 洞察：出海增长已从“押中爆款”转向“经营整条产品线”，SLG 守利润、休闲吃增量的双轮结构让头部厂商抗风险能力显著提升，中腰部洗牌加剧则意味着 2027 年出海门槛将继续抬高。",
+      "url": "https://m.36kr.com/p/4117491237638149",
+      "source_name": "36氪",
+      "sources": [
+        {
+          "name": "36氪",
+          "url": "https://m.36kr.com/p/4117491237638149"
+        },
+        {
+          "name": "中国证券报",
+          "url": "https://jnzstatic.cs.com.cn/zzb/htmlInfo/141170.html"
+        }
+      ]
+    },
+    {
+      "id": "silver-palace-global-ip-push-2026-12-22",
+      "date": "2026-12-22",
+      "category": "breaking_radar",
+      "region": "中国 / 日韩",
+      "game": "白银之城（Silver Palace）",
+      "is_update": true,
+      "title": "《白银之城》公测后加码线下全球化：首尔快闪 1200 人到场、秋叶原百家店铺联动",
+      "summary": "在 12 月 14 日全球公测后，《白银之城》将营销重心转向线下全球化：上线前在首尔弘大入口站举办明信片撕拉墙与主题咖啡车快闪，预约名额 20 分钟售罄、累计吸引 1200 余名玩家到场；日本则在秋叶原发起百家店铺联合庆祝活动，限定周边半小时内派完，并配合雷蛇、万达、罗森、上海公共交通卡等跨界合作覆盖通勤与消费场景。💡 洞察：在 iOS 畅销榜峰值仅约第 20 名、口碑两极的背景下，团队选择用高密度线下事件换取韩国与日本核心二次元人群的品牌认知，本质是把“买量预算”换成“IP 资产”，但能否转化为留存与付费，仍取决于后续版本内容而非快闪热度。",
+      "url": "https://www.chuapp.com/article/291858.html",
+      "source_name": "触乐",
+      "sources": [
+        {
+          "name": "触乐",
+          "url": "https://www.chuapp.com/article/291858.html"
+        }
+      ]
+    },
+    {
+      "id": "myriasands-reveal-2026-12-22",
+      "date": "2026-12-22",
+      "category": "breaking_radar",
+      "region": "全球",
+      "game": "Myriasands（Myriasands）",
+      "is_update": false,
+      "title": "中世纪开放世界新游《Myriasands》曝光，被社区称为“中世纪版原神”",
+      "summary": "一款名为《Myriasands》的中世纪题材开放世界 RPG 在社交平台曝光，被玩家社区直接类比为“中世纪版《原神》”，目前仅有概念性描述与少量画面流出，尚无厂商、平台与发售窗口信息。💡 洞察：开放世界二次元赛道已进入“题材换皮”高发期，若该作确为中小团队立项，其能否在《原神》《鸣潮》等头部产品的内容壁垒下拿到发行资源，将检验 2027 年新开放世界项目的融资窗口是否仍在。",
+      "url": "https://www.facebook.com/en.mobi.gg/posts/a-new-genshin-like-game-set-in-a-medieval-world-is-coming-its-called-myriasands/1102126649518522",
+      "source_name": "mobi.gg",
+      "sources": [
+        {
+          "name": "mobi.gg",
+          "url": "https://www.facebook.com/en.mobi.gg/posts/a-new-genshin-like-game-set-in-a-medieval-world-is-coming-its-called-myriasands/1102126649518522"
+        }
+      ]
+    },
     {
       "id": "mena-localization-niko-2026-12-21",
       "date": "2026-12-21",
@@ -4414,13 +4498,13 @@
     }
   ],
   "watchlist": [
+    "Myriasands",
     "深渊传说：重制版 (Tales of the Abyss Reprise)",
     "Fate/Extra Record",
     "星布谷地 (Star Boulevard)",
     "幻兽帕鲁：帕鲁农场 (Palworld: Palfarm)",
     "村正：亡刃 (Muramasa: Revenant Blades)",
     "密特罗德：贪婪 (Metroid Ravenous)",
-    "EXODUS",
-    "地铁2039 (Metro 2039)"
+    "EXODUS"
   ]
 }
