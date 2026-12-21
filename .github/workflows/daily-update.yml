@@ -7,6 +7,12 @@ on:
     - cron: "17 4 * * *"
     - cron: "17 10 * * *"
   workflow_dispatch:
+    inputs:
+      force_feishu:
+        description: "强制重发一次飞书群消息（用于测试预览）"
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: write
@@ -39,7 +45,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add briefings.json watchlist.json
-          git diff --staged --quiet || git commit -m "chore: daily briefing & watchlist update"
+          git diff --staged --quiet || git commit -m "chore: update daily briefings"
           git push
 
   deploy:
@@ -65,3 +71,37 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+  notify_feishu:
+    needs: deploy
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout latest repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install requests
+        run: pip install requests
+
+      - name: Send daily digest to Feishu
+        env:
+          FEISHU_WEBHOOK_URL: ${{ secrets.FEISHU_WEBHOOK_URL }}
+          FEISHU_SECRET: ${{ secrets.FEISHU_SECRET }}
+          FORCE_SEND: ${{ inputs.force_feishu }}
+        run: python notify_feishu.py
+
+      - name: Commit and push feishu_state.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if [ -f feishu_state.json ]; then
+            git add feishu_state.json
+            git diff --staged --quiet || git commit -m "chore: mark feishu digest sent"
+            git push
+          fi
