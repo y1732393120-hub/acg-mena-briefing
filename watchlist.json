@@ -1,5 +1,10 @@
 [
   {
+    "topic": "Tales of the Abyss Reprise",
+    "cn": "深渊传说：重制版",
+    "added_at": "2026-12-21"
+  },
+  {
     "topic": "Fate/Extra Record",
     "cn": "Fate/Extra Record",
     "added_at": "2026-12-21"
@@ -33,10 +38,5 @@
     "topic": "Metro 2039",
     "cn": "地铁2039",
     "added_at": "2026-12-19"
-  },
-  {
-    "topic": "Lost Order",
-    "cn": "失落的秩序",
-    "added_at": "2026-12-18"
   }
 ]

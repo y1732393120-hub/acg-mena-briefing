@@ -2,6 +2,94 @@
   "updated_at": "2026-12-21",
   "items": [
     {
+      "id": "mena-localization-niko-2026-12-21",
+      "date": "2026-12-21",
+      "category": "mena_market",
+      "region": "沙特与阿联酋",
+      "game": "中东游戏市场（MENA Gaming Market）",
+      "is_update": true,
+      "title": "Niko Partners 调研：沙特、阿联酋、埃及玩家将文化相关性与宗教价值尊重置于文本本地化之上，25.3% 参与线上社群",
+      "summary": "Niko Partners 2026 年 11 月发布的调研显示，沙特、阿联酋与埃及玩家认为游戏内文化代表性及对宗教价值的尊重比单纯的文本翻译更重要，同时 25.3% 的受访者参与线上社群，凸显社交互动在数字娱乐中的权重；同期沙特国家游戏与电竞战略目标 2030 年贡献 133 亿美元 GDP 与 3.9 万个岗位，迪拜 Gaming Program 2033 目标 10 亿美元 GDP 与 3 万个岗位。💡 洞察：中东市场的准入门槛正从“翻译”升级为“文化合规与社群运营”，中国出海厂商若只做语言本地化将难以在 GCC 高付费人群中建立品牌信任。",
+      "url": "https://saudishopper.com.sa/en/saudi-gaming-community-2026-review",
+      "source_name": "Saudi Shopper",
+      "sources": [
+        {
+          "name": "Saudi Shopper",
+          "url": "https://saudishopper.com.sa/en/saudi-gaming-community-2026-review"
+        },
+        {
+          "name": "Invest Qatar",
+          "url": "https://www.invest.qa/en/media-centre/news-and-articles/why-the-mena-region-is-the-next-frontier-for-global-e-game-developers"
+        }
+      ]
+    },
+    {
+      "id": "genshin-7-3-revenue-2026-12-21",
+      "date": "2026-12-21",
+      "category": "game_update",
+      "region": "中国",
+      "game": "原神（Genshin Impact）",
+      "is_update": true,
+      "title": "《原神》7.3 版本 12 月 16 日上线当日登顶 iOS 畅销总榜，时隔约一年半重夺第一且无首充双倍与付费礼包",
+      "summary": "《原神》7.3 版本“她所眷爱世界”12 月 16 日上线，提瓦特与天理迎来最终决战、冰之女皇正式加入可玩阵容，上线当天同时登顶 iOS 畅销总榜与游戏畅销榜，为时隔约一年半重新拿到第一，且本次既无首充双倍也无付费礼包；点点数据显示其今年上半年大陆 App Store 流水同比仍涨 7.1%。💡 洞察：在二次元大盘连跌三年的背景下，原神靠主线终局叙事与高人气角色而非付费促销拉动登顶，验证了长青产品的内容驱动仍能压过买量与礼包刺激。",
+      "url": "https://news.qq.com/rain/a/20261220A08O5H00",
+      "source_name": "腾讯新闻",
+      "sources": [
+        {
+          "name": "腾讯新闻",
+          "url": "https://news.qq.com/rain/a/20261220A08O5H00"
+        },
+        {
+          "name": "NMIA 尼未亞",
+          "url": "https://nmiagaming.com/category/mihoyo?platform=android"
+        }
+      ]
+    },
+    {
+      "id": "infinity-nikki-layoffs-2026-12-21",
+      "date": "2026-12-21",
+      "category": "game_update",
+      "region": "中国",
+      "game": "无限暖暖（Infinity Nikki）",
+      "is_update": true,
+      "title": "《无限暖暖》开发团队大规模裁员，明年更新或转向降本减速、聚焦核心内容",
+      "summary": "据 Inside the Gaming Industry 报道，叠纸游戏近期部门重组并对《无限暖暖》项目团队大规模裁员，游戏无停运风险但失去约千名开发者保障产出，后续大版本更新可能进入成本更低、节奏更慢、更聚焦核心内容的阶段；该作立项为 AAA 级投入、虚幻引擎 5 制作、耗时五年才收回约 10 亿元人民币成本，头两年全球营收约 6790 万美元，而原本输血方《恋与深空》因“敖尹”事件后 7 至 11 月全球营收仅 4702 万美元。💡 洞察：开放世界换装的高维护成本与二游收入下滑叠加，叠纸被迫在旗舰项目上收缩，这将成为高规格二游“投入产出比失衡”的又一警示样本。",
+      "url": "https://news.18183.com/yxxw/202612/9265887.html",
+      "source_name": "18183",
+      "sources": [
+        {
+          "name": "18183",
+          "url": "https://news.18183.com/yxxw/202612/9265887.html"
+        },
+        {
+          "name": "無限暖暖 Instagram",
+          "url": "https://www.instagram.com/reel/Dg7LWBdjvwZ"
+        },
+        {
+          "name": "無限暖暖 Facebook",
+          "url": "https://www.facebook.com/infinitynikki.tw/posts/%E8%A9%A0%E6%95%98%E7%9A%84%E8%88%8A%E5%A4%A2%E5%A5%97%E8%A3%9D%E5%BE%A9%E5%88%BB-%E5%AF%A6%E6%A9%9F%E5%B1%95%E7%A4%BA%E5%85%B1%E9%B3%B4%E6%99%82%E9%96%932026%E5%B9%B412%E6%9C%8816%E6%97%A5%E7%89%88%E6%9C%AC%E6%9B%B4%E6%96%B0%E5%BE%8C2027%E5%B9%B41%E6%9C%886%E6%97%A50349utc8%E5%85%B1%E9%B3%B4%E6%B4%BB%E5%8B%95%E6%B4%BB%E5%8B%95%E6%9C%9F%E9%96%93%E5%89%8D%E5%BE%80%E5%A4%A2%E7%9B%A1%E6%96%BC%E7%84%A1%E7%B5%82%E5%B9%95%E8%99%95%E9%80%B2%E8%A1%8C%E5%85%B1%E9%B3%B4%E5%8D%B3%E6%9C%89%E6%A9%9F%E6%9C%83%E7%8D%B2%E5%BE%97%E4%BA%94%E6%98%9F/1138659322386225"
+        }
+      ]
+    },
+    {
+      "id": "china-game-industry-report-2026-12-21",
+      "date": "2026-12-21",
+      "category": "global_market",
+      "region": "中国",
+      "game": "中国游戏产业（China Game Industry）",
+      "is_update": true,
+      "title": "《2026 年中国游戏产业报告》正式发布：全年收入 3714.19 亿元同比增 5.88%，二次元手游收入 260.73 亿元同比降 7.81%",
+      "summary": "中国音数协在 2026 中国游戏产业年会发布年度报告：国内游戏市场实际销售收入 3714.19 亿元同比增长 5.88%，用户规模 6.87 亿同比增长 0.55%，均创历史新高但增速回落；其中客户端游戏表现突出、小程序游戏收入 720.12 亿元同比增 34.51%，而二次元移动游戏收入 260.73 亿元同比下降 7.81%，主因头部产品流水回落、新品未达预期与多元品类分流；电竞收入 1735.92 亿元同比仅增 2.08%，主机游戏 83.51 亿元微降 0.14%。💡 洞察：二次元赛道连续三年收缩而小程序与客户端双端互通成为新增长极，说明中国游戏产业的增量已从“二游爆款驱动”转向“多端与轻量化产品线驱动”。",
+      "url": "https://www.gcores.com/articles/223728",
+      "source_name": "机核 GCORES",
+      "sources": [
+        {
+          "name": "机核 GCORES",
+          "url": "https://www.gcores.com/articles/223728"
+        }
+      ]
+    },
+    {
       "id": "silver-palace-fextralife-preview-2026-12-21",
       "date": "2026-12-21",
       "category": "breaking_radar",
@@ -224,6 +312,10 @@
         {
           "name": "智研咨询",
           "url": "https://www.chyxx.com/industry/1293083.html"
+        },
+        {
+          "name": "36氪",
+          "url": "https://www.36kr.com/p/4117491237638149"
         }
       ]
     },
@@ -245,27 +337,6 @@
         {
           "name": "Moomoo/智通财经",
           "url": "https://www.moomoo.com/hans/news/post/1007598067/qimai-data-in-november-tencent-00700-reclaimed-the-top-three"
-        }
-      ]
-    },
-    {
-      "id": "infinity-nikki-3-0-rerun-2026-12-21",
-      "date": "2026-12-21",
-      "category": "game_update",
-      "region": "中国 / 全球",
-      "game": "无限暖暖",
-      "title": "《无限暖暖》3.0版本“昨日之声，明日之城”开启，五星套装“咏叙的旧梦”复刻与二周年126抽福利",
-      "summary": "《无限暖暖》3.0版本“昨日之声，明日之城”盛大开启，登录最高可获得折合超过126抽的免费福利及18套免费服装。五星套装“咏叙的旧梦”于12月16日版本更新后至2027年1月6日复刻，四星套装“流金的根芽”同步开放。二周年福利社活动11月27日至1月5日提供学员优惠券、邀友抽iPhone 18 Pro及MyCard储值金。💡 洞察：叠纸以“126抽+18套免费服装”的高福利密度对冲3.0版本内容消耗，二周年节点用实物抽奖拉高社交裂变，但换装赛道用户对复刻套装的付费意愿需持续验证。",
-      "url": "https://www.instagram.com/reel/Dg7LWBdjvwZ",
-      "source_name": "無限暖暖 Instagram",
-      "sources": [
-        {
-          "name": "無限暖暖 Instagram",
-          "url": "https://www.instagram.com/reel/Dg7LWBdjvwZ"
-        },
-        {
-          "name": "無限暖暖 Facebook",
-          "url": "https://www.facebook.com/infinitynikki.tw/posts/%E8%A9%A0%E6%95%98%E7%9A%84%E8%88%8A%E5%A4%A2%E5%A5%97%E8%A3%9D%E5%BE%A9%E5%88%BB-%E5%AF%A6%E6%A9%9F%E5%B1%95%E7%A4%BA%E5%85%B1%E9%B3%B4%E6%99%82%E9%96%932026%E5%B9%B412%E6%9C%8816%E6%97%A5%E7%89%88%E6%9C%AC%E6%9B%B4%E6%96%B0%E5%BE%8C2027%E5%B9%B41%E6%9C%886%E6%97%A50349utc8%E5%85%B1%E9%B3%B4%E6%B4%BB%E5%8B%95%E6%B4%BB%E5%8B%95%E6%9C%9F%E9%96%93%E5%89%8D%E5%BE%80%E5%A4%A2%E7%9B%A1%E6%96%BC%E7%84%A1%E7%B5%82%E5%B9%95%E8%99%95%E9%80%B2%E8%A1%8C%E5%85%B1%E9%B3%B4%E5%8D%B3%E6%9C%89%E6%A9%9F%E6%9C%83%E7%8D%B2%E5%BE%97%E4%BA%94%E6%98%9F/1138659322386225"
         }
       ]
     },
@@ -1540,6 +1611,10 @@
         {
           "name": "GamingTrend",
           "url": "https://gamingtrend.com/news/everything-announced-at-the-game-awards-2026"
+        },
+        {
+          "name": "Instagram",
+          "url": "https://www.instagram.com/reel/DhM5EAxQteD/"
         }
       ]
     },
@@ -4339,13 +4414,13 @@
     }
   ],
   "watchlist": [
+    "深渊传说：重制版 (Tales of the Abyss Reprise)",
     "Fate/Extra Record",
     "星布谷地 (Star Boulevard)",
     "幻兽帕鲁：帕鲁农场 (Palworld: Palfarm)",
     "村正：亡刃 (Muramasa: Revenant Blades)",
     "密特罗德：贪婪 (Metroid Ravenous)",
     "EXODUS",
-    "地铁2039 (Metro 2039)",
-    "失落的秩序 (Lost Order)"
+    "地铁2039 (Metro 2039)"
   ]
 }
