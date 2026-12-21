@@ -1,6 +1,191 @@
 {
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "items": [
+    {
+      "id": "roblox-rivals-enc-2027-2026-12-21",
+      "date": "2026-12-21",
+      "category": "mena_market",
+      "region": "沙特与阿联酋",
+      "game": "Roblox Rivals（Roblox Rivals）",
+      "title": "Roblox《Rivals》入选沙特首届电竞国家杯2027，Esports Foundation与Roblox达成战略合作",
+      "summary": "Esports Foundation与Roblox宣布战略合作，Roblox第一人称射击游戏《Rivals》将加入2027年11月首届电竞国家杯（ENC），选手可代表国家/地区参赛。12月16日起游戏内区域排行榜计入资格赛，2027年2月将在九大区域举办线上预选赛，32强席位通过主办区邀请与最终资格赛补足。沙特目前以48名选手、12个项目领跑中东ENC决赛代表数。💡 洞察：Roblox以UGC射击品类切入国家级电竞赛事，降低电竞参与门槛，沙特借ENC将“国家杯”模式输出为区域电竞标准，为平台型游戏打开中东政企合作通道。",
+      "url": "https://sports.yahoo.com/general/articles/roblox-rivals-first-person-shooter-150000080.html",
+      "source_name": "Yahoo Sports/Variety",
+      "sources": [
+        {
+          "name": "Yahoo Sports/Variety",
+          "url": "https://sports.yahoo.com/general/articles/roblox-rivals-first-person-shooter-150000080.html"
+        },
+        {
+          "name": "Arab News",
+          "url": "https://www.arabnews.com/sport/roblox-partners-with-esports-foundation-to-expand-competitive-gaming-3016818"
+        }
+      ]
+    },
+    {
+      "id": "china-game-overseas-h1-2026-12-21",
+      "date": "2026-12-21",
+      "category": "global_market",
+      "region": "中国 / 全球",
+      "game": "中国游戏出海（China Game Overseas）",
+      "title": "2026上半年中国游戏出海收入123.72亿美元同比增30.22%，美日韩合计占比53.84%",
+      "summary": "《2026年1—6月中国游戏产业报告》显示，国内游戏市场实际销售收入1884.5亿元同比增长12.17%，用户规模6.84亿。自研游戏海外市场收入123.72亿美元同比增长30.22%。区域分布上美国32.31%、日本14.05%、韩国7.48%合计53.84%，德英法合计10.14%。广东上半年出海营收近300亿元同比增长约15%，广州对优秀出海游戏按年度结汇金额给予最高30万元一次性补助。💡 洞察：出海增速（30.22%）远超国内（12.17%），美日韩仍是基本盘但欧洲占比微升，地方补贴从“普惠”转向“单款激励”，反映政策端对精品出海的精准扶持。",
+      "url": "https://www.stcn.com/article/detail/4384532.html",
+      "source_name": "证券时报",
+      "sources": [
+        {
+          "name": "证券时报",
+          "url": "https://www.stcn.com/article/detail/4384532.html"
+        },
+        {
+          "name": "智研咨询",
+          "url": "https://www.chyxx.com/industry/1293083.html"
+        }
+      ]
+    },
+    {
+      "id": "hsr-4-7-qimai-nov-2026-12-21",
+      "date": "2026-12-21",
+      "category": "game_update",
+      "region": "中国 / 全球",
+      "game": "崩坏：星穹铁道",
+      "title": "《崩坏：星穹铁道》4.7版本带动11月收入榜冲至Top12，新版本当日登顶中日韩新四地畅销榜",
+      "summary": "七麦数据2026年11月热门游戏收入榜显示，《崩坏：星穹铁道》强势进入Top12。11月11日4.7版本“此刻，将群星付之一笑”上线，凭借新角色、新玩法与丰厚版本福利，当日即登顶中国大陆iOS游戏畅销榜Top1，并登顶日本、韩国、新加坡等海外市场App Store游戏畅销榜Top1。💡 洞察：星铁以“版本福利+新角色”双引擎驱动全球同步爆发，验证了米哈游在多区域发行节奏上的协同能力，但版本周期内收入波动仍依赖卡池强度。",
+      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-15/doc-inkeevts7492857.shtml",
+      "source_name": "新浪财经/七麦数据",
+      "sources": [
+        {
+          "name": "新浪财经/七麦数据",
+          "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-15/doc-inkeevts7492857.shtml"
+        },
+        {
+          "name": "Moomoo/智通财经",
+          "url": "https://www.moomoo.com/hans/news/post/1007598067/qimai-data-in-november-tencent-00700-reclaimed-the-top-three"
+        }
+      ]
+    },
+    {
+      "id": "infinity-nikki-3-0-rerun-2026-12-21",
+      "date": "2026-12-21",
+      "category": "game_update",
+      "region": "中国 / 全球",
+      "game": "无限暖暖",
+      "title": "《无限暖暖》3.0版本“昨日之声，明日之城”开启，五星套装“咏叙的旧梦”复刻与二周年126抽福利",
+      "summary": "《无限暖暖》3.0版本“昨日之声，明日之城”盛大开启，登录最高可获得折合超过126抽的免费福利及18套免费服装。五星套装“咏叙的旧梦”于12月16日版本更新后至2027年1月6日复刻，四星套装“流金的根芽”同步开放。二周年福利社活动11月27日至1月5日提供学员优惠券、邀友抽iPhone 18 Pro及MyCard储值金。💡 洞察：叠纸以“126抽+18套免费服装”的高福利密度对冲3.0版本内容消耗，二周年节点用实物抽奖拉高社交裂变，但换装赛道用户对复刻套装的付费意愿需持续验证。",
+      "url": "https://www.instagram.com/reel/Dg7LWBdjvwZ",
+      "source_name": "無限暖暖 Instagram",
+      "sources": [
+        {
+          "name": "無限暖暖 Instagram",
+          "url": "https://www.instagram.com/reel/Dg7LWBdjvwZ"
+        },
+        {
+          "name": "無限暖暖 Facebook",
+          "url": "https://www.facebook.com/infinitynikki.tw/posts/%E8%A9%A0%E6%95%98%E7%9A%84%E8%88%8A%E5%A4%A2%E5%A5%97%E8%A3%9D%E5%BE%A9%E5%88%BB-%E5%AF%A6%E6%A9%9F%E5%B1%95%E7%A4%BA%E5%85%B1%E9%B3%B4%E6%99%82%E9%96%932026%E5%B9%B412%E6%9C%8816%E6%97%A5%E7%89%88%E6%9C%AC%E6%9B%B4%E6%96%B0%E5%BE%8C2027%E5%B9%B41%E6%9C%886%E6%97%A50349utc8%E5%85%B1%E9%B3%B4%E6%B4%BB%E5%8B%95%E6%B4%BB%E5%8B%95%E6%9C%9F%E9%96%93%E5%89%8D%E5%BE%80%E5%A4%A2%E7%9B%A1%E6%96%BC%E7%84%A1%E7%B5%82%E5%B9%95%E8%99%95%E9%80%B2%E8%A1%8C%E5%85%B1%E9%B3%B4%E5%8D%B3%E6%9C%89%E6%A9%9F%E6%9C%83%E7%8D%B2%E5%BE%97%E4%BA%94%E6%98%9F/1138659322386225"
+        }
+      ]
+    },
+    {
+      "id": "wuthering-waves-4-0-update-2026-12-21",
+      "date": "2026-12-21",
+      "category": "game_update",
+      "region": "中国 / 全球",
+      "game": "鸣潮",
+      "title": "《鸣潮》4.0版本“归于暮乡的旧痂”12月22日上线，新五星安娜/露希尔与联动返场同步开启",
+      "summary": "《鸣潮》4.0版本“归于暮乡的旧痂”将于12月22日11:00上线，预下载已于12月20日开启。新增5星共鸣者安娜（热熔/音感仪）与露希尔（衍射/佩枪），配套5星武器“魇欲”“喵呜”。版本活动包括方块对决、布法罗淘金记、战域交锋等，并返场“梦行于月畔”“怒烬中重燃”角色联动唤取及“蜃影”“碎骨”武器联动。维护补偿星声×300、结晶溶剂×2，另修复补偿星声×300。💡 洞察：4.0版本以双新五星+联动返场组合拳拉动卡池流水，预下载提前两天开启显示库洛对版本热度的信心，但联动返场能否复刻首发流水仍需观察。",
+      "url": "https://www.taptap.cn/moment/881850168310235697?group_id=330015",
+      "source_name": "TapTap 鸣潮论坛",
+      "sources": [
+        {
+          "name": "TapTap 鸣潮论坛",
+          "url": "https://www.taptap.cn/moment/881850168310235697?group_id=330015"
+        },
+        {
+          "name": "鸣潮 Wiki/Fandom",
+          "url": "https://wutheringwaves.fandom.com/zh/wiki/%E7%89%88%E6%9C%AC/4.0?variant=zh-hant"
+        }
+      ]
+    },
+    {
+      "id": "metro-2039-weapons-ign-first-2026-12-21",
+      "date": "2026-12-21",
+      "category": "breaking_radar",
+      "region": "欧美",
+      "game": "地铁2039（Metro 2039）",
+      "title": "《地铁2039》IGN First揭秘武器系统：工程学导向的废土拼装设计",
+      "summary": "4A Games在IGN First专题中展示《地铁2039》武器设计理念，强调工程学导向与废土拼装风格，例如用自行车轮胎钉在护木上作为握把。武器可随冒险进程自定义与进化。原作者Glukhovsky参与故事协作，并谈及俄乌战争对其创作的影响。💡 洞察：4A Games以“可解释的废土工程学”强化沉浸感，在射击品类同质化背景下，武器叙事化设计成为差异化卖点，但作者的政治立场可能为发行带来区域市场风险。",
+      "url": "https://www.ign.com/articles/what-metros-author-thinks-of-metro-2039-the-invasion-of-ukraine-and-his-life-in-exile-ign-first",
+      "source_name": "IGN",
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/what-metros-author-thinks-of-metro-2039-the-invasion-of-ukraine-and-his-life-in-exile-ign-first"
+        },
+        {
+          "name": "IGN Adria",
+          "url": "https://adria.ign.com/metro-2039/57580/how-metro-2039s-post-apocalyptic-guns-are-built-to-actually-work-ign-first"
+        }
+      ]
+    },
+    {
+      "id": "muramasa-revenant-blades-trailer-2026-12-21",
+      "date": "2026-12-21",
+      "category": "breaking_radar",
+      "region": "日韩 / 全球",
+      "game": "村正：亡魂之刃（Muramasa: Revenant Blades）",
+      "title": "《村正：亡魂之刃》公布百姬实机预告，2027年2月4日登陆PS5/Switch 2/PC",
+      "summary": "Marvelous与Vanillaware发布《村正：亡魂之刃》百姬篇实机预告，展示三刀切换与108种技能系统，并加入恶灵附身机制。游戏为经典横版动作RPG的复活之作，支持4K分辨率、新战斗与武器系统、英文配音，收录百姬、鬼助、阿恋、权兵卫、岚丸、罗刹姬六条故事线，可任意顺序游玩。定档2027年2月4日登陆PS5、Switch 2、Switch及Steam。💡 洞察：Vanillaware以“冷饭新做”策略复活经典IP，多平台覆盖Switch 2首发窗口，瞄准核心动作RPG用户，但需面对2027年初密集档期的竞争。",
+      "url": "https://www.ign.com/videos/muramasa-revenant-blades-official-momohime-gameplay-trailer",
+      "source_name": "IGN",
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/videos/muramasa-revenant-blades-official-momohime-gameplay-trailer"
+        },
+        {
+          "name": "Digg/Gematsu",
+          "url": "https://digg.com/gaming/tvj0q68t"
+        }
+      ]
+    },
+    {
+      "id": "china-game-industry-annual-2026-12-21",
+      "date": "2026-12-21",
+      "category": "breaking_radar",
+      "region": "中国",
+      "game": "中国游戏产业年会（China Game Industry Annual Conference）",
+      "title": "2026中国游戏产业年会：徐汇集聚近80家规上游戏企业，“游戏十强”更名年度行业精选案例",
+      "summary": "2026年度中国游戏产业年会在上海徐汇举行，音数协副秘书长唐贾军与徐汇区副区长魏兰出席。徐汇集聚规上游戏企业近80家，米哈游、鹰角、莉莉丝等龙头在此成长，腾讯、网易设区域总部，Garena、育碧设中国区核心工作室。原“游戏十强”更名为“年度游戏行业精选案例征集”，产品类申报179次、企业类82次，近1.6万人参与投票。💡 洞察：年会从评奖转向案例复盘，反映行业从“造神”向“方法论沉淀”转型，徐汇的产业集群效应为国产游戏出海提供研发-发行-运营全链条支撑。",
+      "url": "https://www.gcores.com/articles/223652",
+      "source_name": "机核 GCORES",
+      "sources": [
+        {
+          "name": "机核 GCORES",
+          "url": "https://www.gcores.com/articles/223652"
+        }
+      ]
+    },
+    {
+      "id": "apple-gaming-showcase-tokyo-2026-12-21",
+      "date": "2026-12-21",
+      "category": "breaking_radar",
+      "region": "中国 / 日韩 / 全球",
+      "game": "绝区零 / 鸣潮 / 明日方舟：终末地",
+      "title": "苹果东京游戏展示会：米哈游、库洛、鹰角齐聚，中国团队占半数席位展示移动端高规格体验",
+      "summary": "12月10日Apple Gaming Showcase在东京举行，米哈游《绝区零》展示细腻震动反馈，库洛《鸣潮》4.0版本展示120帧流畅表现，鹰角《明日方舟：终末地》在iPhone Duo上演示内外屏切换玩法。腾讯《怪物猎人：旅人》《粒粒的小人国》及爪印工作室《伊莫》同台参展，12款作品中一半出自中国团队。💡 洞察：苹果借中国二次元厂商的高规格多端产品展示芯片与Metal技术上限，中国厂商则借苹果生态强化“手游体验接近主机”的品牌认知，形成双向背书。",
+      "url": "https://www.gcores.com/articles/223528",
+      "source_name": "机核 GCORES",
+      "sources": [
+        {
+          "name": "机核 GCORES",
+          "url": "https://www.gcores.com/articles/223528"
+        },
+        {
+          "name": "知乎/游戏葡萄",
+          "url": "https://zhuanlan.zhihu.com/p/2116312002348041343"
+        }
+      ]
+    },
     {
       "id": "mega-man-dual-override-2026-12-20",
       "date": "2026-12-20",
