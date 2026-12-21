@@ -1,5 +1,10 @@
 [
   {
+    "topic": "Fate/Extra Record",
+    "cn": "Fate/Extra Record",
+    "added_at": "2026-12-21"
+  },
+  {
     "topic": "Star Boulevard",
     "cn": "星布谷地",
     "added_at": "2026-12-21"
@@ -32,11 +37,6 @@
   {
     "topic": "Lost Order",
     "cn": "失落的秩序",
-    "added_at": "2026-12-18"
-  },
-  {
-    "topic": "Silver Palace",
-    "cn": "白银之城",
     "added_at": "2026-12-18"
   }
 ]

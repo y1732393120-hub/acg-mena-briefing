@@ -2,6 +2,60 @@
   "updated_at": "2026-12-21",
   "items": [
     {
+      "id": "silver-palace-fextralife-preview-2026-12-21",
+      "date": "2026-12-21",
+      "category": "breaking_radar",
+      "region": "全球",
+      "game": "白银之城（Silver Palace）",
+      "is_update": true,
+      "title": "Fextralife 发布《白银之城》首份媒体评测预览，聚焦玩法、剧情、画面与优化",
+      "summary": "在《白银之城》12 月 14 日全球公测后，Fextralife 于 12 月 21 日发布首份媒体评测预览，覆盖玩法、剧情、画面表现与性能优化，并给出对后续版本的展望。此前公测首日下载破 1100 万、预约 3500 万，但 iOS 畅销榜最高仅第 68 位。💡 洞察：媒体评测开始从热度转向优化与长线内容，正是这款高预约低付费转化产品能否留住用户的关键窗口，优化口碑将直接决定其后续版本能否兑现商业潜力。",
+      "url": "https://www.facebook.com/Fextralife/posts/an-initial-preview-of-our-thoughts-on-silver-palaces-gameplay-story-graphics-and/1959745405747344",
+      "source_name": "Fextralife",
+      "sources": [
+        {
+          "name": "Fextralife",
+          "url": "https://www.facebook.com/Fextralife/posts/an-initial-preview-of-our-thoughts-on-silver-palaces-gameplay-story-graphics-and/1959745405747344"
+        }
+      ]
+    },
+    {
+      "id": "lost-order-tvcm-2026-12-21",
+      "date": "2026-12-21",
+      "category": "breaking_radar",
+      "region": "日韩",
+      "game": "失落的秩序（Lost Order）",
+      "is_update": true,
+      "title": "《失落的秩序》发布电视广告片，确认 2027 年登陆 Steam、iOS 与安卓",
+      "summary": "在 12 月 18 日 Cygames 与白金工作室公布《失落的秩序》之后，官方进一步放出电视广告片，首次以旁白加实机剪辑形式展示世界观，并确认本作将于 2027 年登陆 Steam、iOS 与安卓三端。💡 洞察：松野泰己剧本加白金动作班底，再叠加电视广告投放，说明 Cygames 正把这款作品当作跨端旗舰来推，试图在主机级叙事 RPG 与移动端之间找到新的付费与用户结构。",
+      "url": "https://www.facebook.com/gamerbraves/videos/new-footage-a-special-narration-and-a-fresh-look-at-whats-coming-the-tv-commerci/1728370838965441",
+      "source_name": "GamerBraves",
+      "sources": [
+        {
+          "name": "GamerBraves",
+          "url": "https://www.facebook.com/gamerbraves/videos/new-footage-a-special-narration-and-a-fresh-look-at-whats-coming-the-tv-commerci/1728370838965441"
+        }
+      ]
+    },
+    {
+      "id": "fate-extra-record-demo-2026-12-21",
+      "date": "2026-12-21",
+      "category": "breaking_radar",
+      "region": "日韩",
+      "game": "Fate/Extra Record（Fate/Extra Record）",
+      "is_update": false,
+      "title": "《Fate/Extra Record》试玩版上线，存档可继承至正式版",
+      "summary": "PlayStation 加拿大官方频道发布《Fate/Extra Record》试玩版宣传片，确认试玩版现已可下载，且试玩存档可继承至正式版。该作是 2010 年 PSP 游戏《Fate/Extra》的重制版，由 Type-Moon 与 BB Studio 联合开发。💡 洞察：以存档继承降低试玩门槛，是日系重制作品在发售前拉动预购与口碑转化的标准打法，也显示 Type-Moon 正加速把经典 IP 推向现代主机平台。",
+      "url": "https://www.facebook.com/PlayStationCanada/videos/begin-your-quest-in-fateextra-record-with-the-recently-released-demo-playst4jvfq/2352940202214474",
+      "source_name": "PlayStation Canada",
+      "sources": [
+        {
+          "name": "PlayStation Canada",
+          "url": "https://www.facebook.com/PlayStationCanada/videos/begin-your-quest-in-fateextra-record-with-the-recently-released-demo-playst4jvfq/2352940202214474"
+        }
+      ]
+    },
+    {
       "id": "blue-star-travelogue-2026-12-21",
       "date": "2026-12-21",
       "category": "upcoming_acg",
@@ -4285,13 +4339,13 @@
     }
   ],
   "watchlist": [
+    "Fate/Extra Record",
     "星布谷地 (Star Boulevard)",
     "幻兽帕鲁：帕鲁农场 (Palworld: Palfarm)",
     "村正：亡刃 (Muramasa: Revenant Blades)",
     "密特罗德：贪婪 (Metroid Ravenous)",
     "EXODUS",
     "地铁2039 (Metro 2039)",
-    "失落的秩序 (Lost Order)",
-    "白银之城 (Silver Palace)"
+    "失落的秩序 (Lost Order)"
   ]
 }
