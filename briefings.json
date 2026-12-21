@@ -2,6 +2,82 @@
   "updated_at": "2026-12-21",
   "items": [
     {
+      "id": "ananta-currency-guide-2026-12-21",
+      "date": "2026-12-21",
+      "category": "upcoming_acg",
+      "region": "中国",
+      "game": "无限大（ANANTA）",
+      "is_update": true,
+      "title": "《无限大》确认 2027 年 1 月 15 日全球上线，官方未办全球测试、上海 1 月 8-9 日仅限邀请试玩",
+      "summary": "《无限大》确认 2027 年 1 月 15 日全球免费上线，登陆 PC（自有客户端与 Steam）、PS5、iOS 与 Android，商店显示 02:00 UTC 解锁；网易未安排全球公开测试，仅于 1 月 8-9 日在上海举办邀请制试玩，货币体系含 Golvent 与 Jillion Vouchers，且确认无角色抽卡。💡 洞察：跳过全球测试直接定档是网易对产品完成度的高风险自信，无角色抽卡若成立将直接冲击二游抽卡范式，但缺少公开测试也意味着上线首日的服务器与平衡风险被完全前置到正式版本。",
+      "url": "https://www.ldshop.gg/blog/ananta/ananta-currency-guide.html",
+      "source_name": "LDShop",
+      "sources": [
+        {
+          "name": "LDShop",
+          "url": "https://www.ldshop.gg/blog/ananta/ananta-currency-guide.html"
+        },
+        {
+          "name": "Analytics Insight",
+          "url": "https://www.analyticsinsight.net/gaming/ananta-release-date-gameplay-supported-platforms"
+        }
+      ]
+    },
+    {
+      "id": "silver-palace-grimm-build-2026-12-21",
+      "date": "2026-12-21",
+      "category": "global_market",
+      "region": "全球",
+      "game": "白银之城（Silver Palace）",
+      "is_update": true,
+      "title": "《白银之城》公测后首份社区攻略出炉，四星角色 Grimm 定位 Fulmen 增伤辅助",
+      "summary": "《白银之城》全球公测后社区开始产出角色养成内容，首份 Grimm 攻略将其定位为四星 Fulmen 系通用辅助，通过 Relentless Tail 使敌人承受的 Fulmen 伤害提升 10%、终极技能为全队增伤 8%，推荐搭配 Rex 队伍。💡 洞察：公测首周即出现成体系的配队与词条攻略，说明核心玩家已进入深度养成阶段，但畅销榜未同步兑现的付费表现仍需观察角色池与卡池节奏能否把攻略热度转化为流水。",
+      "url": "https://www.animonlifeofficial.com/animon-hub/silver-palace-grimm-build",
+      "source_name": "Animon Life Official",
+      "sources": [
+        {
+          "name": "Animon Life Official",
+          "url": "https://www.animonlifeofficial.com/animon-hub/silver-palace-grimm-build"
+        }
+      ]
+    },
+    {
+      "id": "bioware-closure-mass-effect-cancel-2026-12-21",
+      "date": "2026-12-21",
+      "category": "breaking_radar",
+      "region": "欧美",
+      "game": "质量效应（Mass Effect）",
+      "is_update": false,
+      "title": "GameSpot 年度回顾确认 BioWare 关闭、《质量效应》新作取消，为 2026 年最大行业事件之一",
+      "summary": "GameSpot 在年度回顾页面中将 BioWare 关闭与《质量效应》新作取消列为 2026 年游戏行业最大事件之一，标志这家以叙事 RPG 闻名的老牌工作室正式退出历史舞台。💡 洞察：BioWare 的终结意味着欧美叙事 RPG 的最后一块招牌倒下，EA 在沙特资本整合背景下进一步收缩高风险单机投入，行业资源正加速向服务型与移动端倾斜。",
+      "url": "https://www.gamespot.com/page/5/?post_type=articles&%3Bp=1920591&jw_start=%7Bseek_to_second_number%7D",
+      "source_name": "GameSpot",
+      "sources": [
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/page/5/?post_type=articles&%3Bp=1920591&jw_start=%7Bseek_to_second_number%7D"
+        }
+      ]
+    },
+    {
+      "id": "palworld-palfarm-dev-interview-2026-12-21",
+      "date": "2026-12-21",
+      "category": "breaking_radar",
+      "region": "日韩",
+      "game": "幻兽帕鲁：帕鲁农场（Palworld: Palfarm）",
+      "is_update": false,
+      "title": "《幻兽帕鲁：帕鲁农场》公开开发者访谈，首次展示与帕鲁对话、恋爱结婚等生活模拟玩法",
+      "summary": "Pocketpair 公布《幻兽帕鲁：帕鲁农场》开发者访谈视频，结合开发阶段实机画面与概念设计图，首次系统展示与帕鲁交流、用帕鲁主题家具布置房间、与岛上居民恋爱结婚等玩法，佐伊等原作角色与原创角色将登场。💡 洞察：Pocketpair 正把《幻兽帕鲁》从生存建造 IP 向低门槛生活模拟衍生线扩张，以角色情感与社交黏性对冲主作玩法争议，试探 IP 长线变现的第二增长曲线。",
+      "url": "https://www.gcores.com/articles/223638",
+      "source_name": "机核 GCORES",
+      "sources": [
+        {
+          "name": "机核 GCORES",
+          "url": "https://www.gcores.com/articles/223638"
+        }
+      ]
+    },
+    {
       "id": "roblox-rivals-enc-2027-2026-12-21",
       "date": "2026-12-21",
       "category": "mena_market",
@@ -4151,13 +4227,13 @@
     }
   ],
   "watchlist": [
+    "幻兽帕鲁：帕鲁农场 (Palworld: Palfarm)",
     "村正：亡刃 (Muramasa: Revenant Blades)",
     "密特罗德：贪婪 (Metroid Ravenous)",
     "EXODUS",
     "地铁2039 (Metro 2039)",
     "失落的秩序 (Lost Order)",
     "白银之城 (Silver Palace)",
-    "无限大 (ANANTA)",
-    "多可比 (DokeV)"
+    "无限大 (ANANTA)"
   ]
 }
