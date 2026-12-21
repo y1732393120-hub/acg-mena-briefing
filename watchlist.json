@@ -1,5 +1,10 @@
 [
   {
+    "topic": "Star Boulevard",
+    "cn": "星布谷地",
+    "added_at": "2026-12-21"
+  },
+  {
     "topic": "Palworld: Palfarm",
     "cn": "幻兽帕鲁：帕鲁农场",
     "added_at": "2026-12-21"
@@ -32,11 +37,6 @@
   {
     "topic": "Silver Palace",
     "cn": "白银之城",
-    "added_at": "2026-12-18"
-  },
-  {
-    "topic": "ANANTA",
-    "cn": "无限大",
     "added_at": "2026-12-18"
   }
 ]

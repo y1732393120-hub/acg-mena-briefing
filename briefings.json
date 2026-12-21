@@ -2,6 +2,24 @@
   "updated_at": "2026-12-21",
   "items": [
     {
+      "id": "blue-star-travelogue-2026-12-21",
+      "date": "2026-12-21",
+      "category": "upcoming_acg",
+      "region": "中国",
+      "game": "蓝色星原：旅谣（Azur Promilia）",
+      "is_update": false,
+      "title": "《蓝色星原：旅谣》年末国服公测，主打大世界捉宠与轻度动作战斗",
+      "summary": "《蓝色星原：旅谣》在 2026 年末国服公测，登陆 PC、iOS、安卓及云游戏，玩法结合大世界探索、奇波捕捉、轻度动作战斗与家园经营，曾获上海市网络游戏行业协会金狮奖最佳美术设计与最佳原创音乐音效奖。💡 洞察：以轻度动作加宠物收集切入二次元开放世界，避开硬核操作门槛，意在争夺休闲向大世界用户并承接年末二次元新品空窗。",
+      "url": "https://www.163.com/dy/article/LEC0R3CU0514989U.html",
+      "source_name": "网易订阅",
+      "sources": [
+        {
+          "name": "网易订阅",
+          "url": "https://www.163.com/dy/article/LEC0R3CU0514989U.html"
+        }
+      ]
+    },
+    {
       "id": "mobile-trends-2027-merge2-2026-12-21",
       "date": "2026-12-21",
       "category": "global_market",
@@ -538,6 +556,10 @@
         {
           "name": "机核 GCORES",
           "url": "https://www.gcores.com/articles/223498"
+        },
+        {
+          "name": "Facebook 社区帖",
+          "url": "https://www.facebook.com/groups/gwfbangla/posts/2227705368138599"
         }
       ]
     },
@@ -4263,13 +4285,13 @@
     }
   ],
   "watchlist": [
+    "星布谷地 (Star Boulevard)",
     "幻兽帕鲁：帕鲁农场 (Palworld: Palfarm)",
     "村正：亡刃 (Muramasa: Revenant Blades)",
     "密特罗德：贪婪 (Metroid Ravenous)",
     "EXODUS",
     "地铁2039 (Metro 2039)",
     "失落的秩序 (Lost Order)",
-    "白银之城 (Silver Palace)",
-    "无限大 (ANANTA)"
+    "白银之城 (Silver Palace)"
   ]
 }
