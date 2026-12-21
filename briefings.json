@@ -2,6 +2,42 @@
   "updated_at": "2026-12-21",
   "items": [
     {
+      "id": "mobile-trends-2027-merge2-2026-12-21",
+      "date": "2026-12-21",
+      "category": "global_market",
+      "region": "全球",
+      "game": "移动游戏市场（Mobile Gaming Market）",
+      "is_update": false,
+      "title": "AppMagic 数据显示 Merge-2 收入从 2025 上半年 6.36 亿美元增至 2026 上半年 12.4 亿美元",
+      "summary": "StudioKrew 援引 AppMagic 数据指出，Merge-2 品类收入由 2025 年上半年 6.36 亿美元增至 2026 年上半年 12.4 亿美元，接近翻倍；同时 Sensor Tower 数据显示 2025 年单次下载平均内购收入为 1.62 美元。💡 洞察：混合休闲与合成品类成为增量主引擎，行业考核重心从买量规模转向留存与单用户价值，这对以抽卡为核心的中重度二游形成反向参照。",
+      "url": "https://studiokrew.com/blog/mobile-gaming-trends",
+      "source_name": "StudioKrew",
+      "sources": [
+        {
+          "name": "StudioKrew",
+          "url": "https://studiokrew.com/blog/mobile-gaming-trends"
+        }
+      ]
+    },
+    {
+      "id": "ai-companion-app-revenue-2026-12-21",
+      "date": "2026-12-21",
+      "category": "global_market",
+      "region": "全球",
+      "game": "AI 角色扮演应用（AI Roleplay Apps）",
+      "is_update": false,
+      "title": "全球移动端 AI 陪伴应用月收入从 1 月约 3.16 亿元升至 8 月约 6.56 亿元",
+      "summary": "行业文档援引 Sensor Tower 与 Appfigures 数据称，全球移动端 AI 陪伴应用月收入由 2026 年 1 月约 3.16 亿元人民币增至 8 月约 6.56 亿元，上半年应用商店内购约 3.28 亿美元；AppMagic 的 Q3 数据显示收入前 100 款应用单季分成后流水约 1.27 亿美元，前 10% 应用拿走约 89% 收入。💡 洞察：AI 陪伴赛道增速远超传统手游，但收入高度头部化，意味着多数团队难以靠买量突围，差异化叙事与角色 IP 运营才是留存与付费的关键。",
+      "url": "https://linux.do/t/topic/3374761",
+      "source_name": "LINUX DO",
+      "sources": [
+        {
+          "name": "LINUX DO",
+          "url": "https://linux.do/t/topic/3374761"
+        }
+      ]
+    },
+    {
       "id": "ananta-currency-guide-2026-12-21",
       "date": "2026-12-21",
       "category": "upcoming_acg",
