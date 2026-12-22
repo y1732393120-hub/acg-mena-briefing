@@ -1,5 +1,10 @@
 [
   {
+    "topic": "Monsterest",
+    "cn": "怪物客栈",
+    "added_at": "2026-12-22"
+  },
+  {
     "topic": "Myriasands",
     "cn": "Myriasands",
     "added_at": "2026-12-22"
@@ -32,11 +37,6 @@
   {
     "topic": "Metroid Ravenous",
     "cn": "密特罗德：贪婪",
-    "added_at": "2026-12-19"
-  },
-  {
-    "topic": "EXODUS",
-    "cn": "EXODUS",
     "added_at": "2026-12-19"
   }
 ]
