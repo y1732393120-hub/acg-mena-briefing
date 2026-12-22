@@ -1,5 +1,15 @@
 [
   {
+    "topic": "Kingdom Hearts IV",
+    "cn": "王国之心4",
+    "added_at": "2026-12-23"
+  },
+  {
+    "topic": "Crimson Desert",
+    "cn": "红色沙漠",
+    "added_at": "2026-12-23"
+  },
+  {
     "topic": "Danganronpa 2x2",
     "cn": "弹丸论破 2x2",
     "added_at": "2026-12-22"
@@ -28,15 +38,5 @@
     "topic": "Star Boulevard",
     "cn": "星布谷地",
     "added_at": "2026-12-21"
-  },
-  {
-    "topic": "Palworld: Palfarm",
-    "cn": "幻兽帕鲁：帕鲁农场",
-    "added_at": "2026-12-21"
-  },
-  {
-    "topic": "Muramasa: Revenant Blades",
-    "cn": "村正：亡刃",
-    "added_at": "2026-12-20"
   }
 ]

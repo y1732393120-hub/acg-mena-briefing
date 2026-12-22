@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "items": [
+    {
+      "id": "wechat-minigame-iaa-guide-2026-12-23",
+      "date": "2026-12-23",
+      "category": "global_market",
+      "region": "中国",
+      "game": "微信小游戏（WeChat Mini Games）",
+      "is_update": false,
+      "title": "腾讯营销发布首本 IAA 微信小游戏商业化指南，披露平台月活破 5 亿、开发者超 50 万",
+      "summary": "12 月 17 日腾讯营销 IAA 游戏生态峰会发布《IAA 微信小游戏商业化指南》，微信小游戏团队披露平台月活突破 5 亿、聚集超 50 万开发者。书中案例显示，某产品因开局加载与授权弹窗导致约八成买量用户流失；指上科技称首包过大、加载超 5 秒流失率可达 30%，指色科技称开局即索要好友授权超六成用户直接退出。💡 洞察：平台方以官方方法论降低中小团队试错成本，本质是把 IAA 小游戏的买量效率标准化，进一步巩固微信小游戏作为国内增量渠道的护城河。",
+      "url": "https://news.qq.com/rain/a/20261217A0FWUV00",
+      "source_name": "腾讯新闻",
+      "sources": [
+        {
+          "name": "腾讯新闻",
+          "url": "https://news.qq.com/rain/a/20261217A0FWUV00"
+        }
+      ]
+    },
+    {
+      "id": "candy-crush-15b-lifetime-2026-12-23",
+      "date": "2026-12-23",
+      "category": "global_market",
+      "region": "欧美",
+      "game": "糖果传奇（Candy Crush Saga）",
+      "is_update": false,
+      "title": "《糖果传奇》累计内购收入突破 150 亿美元，2026 上半年收入约 5.36 亿美元同比降 5%",
+      "summary": "据 Sensor Tower 与 AppMagic 数据，《糖果传奇》累计应用内消费于 2026 年 11 月 23 日突破 150 亿美元，累计下载约 19.4 亿次，预计 2027 年 7 月达 20 亿次；2026 上半年收入约 5.36 亿美元，同比下滑 5%，2025 年全年内购毛收入约 16 亿美元。游戏关卡数接近 2.5 万，每周新增约 60 关。💡 洞察：这款上线 14 年的休闲常青树仍以每年十余亿美元量级贡献现金流，但同比下滑显示买量与内容更新边际收益递减，微软旗下 King 需要新的变现杠杆而非单纯堆关卡。",
+      "url": "https://www.juegostudio.com/blog/candy-crush-success-story",
+      "source_name": "Juego Studio",
+      "sources": [
+        {
+          "name": "Juego Studio",
+          "url": "https://www.juegostudio.com/blog/candy-crush-success-story"
+        }
+      ]
+    },
+    {
+      "id": "crimson-desert-dlc-2026-12-23",
+      "date": "2026-12-23",
+      "category": "breaking_radar",
+      "region": "全球",
+      "game": "红色沙漠（Crimson Desert）",
+      "is_update": false,
+      "title": "《红色沙漠》首个 DLC「未知的航图」定档 2026 年 10 月 15 日，Annapurna Interactive 发布电影级预告",
+      "summary": "Annapurna Interactive 通过官方社交渠道发布《红色沙漠》首个 DLC「未知的航图（Charting the Unknown）」的电影级预告片，并确认该 DLC 将于 2026 年 10 月 15 日发售。这是该作自公布以来首次明确扩展内容的时间节点，预告片以电影化镜头语言展示新区域与叙事线索。💡 洞察：Pearl Abyss 借 Annapurna 的发行与营销网络为这款开放世界动作 RPG 铺设长线内容节奏，DLC 定档也意味着本体发售窗口已锁定在 2026 年 10 月之前，对同档期开放世界竞品构成直接挤压。",
+      "url": "https://www.facebook.com/AnnapurnaInteractive/videos/1183041407608069",
+      "source_name": "Annapurna Interactive",
+      "sources": [
+        {
+          "name": "Annapurna Interactive",
+          "url": "https://www.facebook.com/AnnapurnaInteractive/videos/1183041407608069"
+        }
+      ]
+    },
     {
       "id": "wushang-seven-game-launch-2026-12-22",
       "date": "2026-12-22",
@@ -220,6 +274,10 @@
         {
           "name": "中国证券报",
           "url": "https://jnzstatic.cs.com.cn/zzb/htmlInfo/141170.html"
+        },
+        {
+          "name": "36氪",
+          "url": "https://eu.36kr.com/zh/p/4117491237638149"
         }
       ]
     },
@@ -4676,13 +4734,13 @@
     }
   ],
   "watchlist": [
+    "王国之心4 (Kingdom Hearts IV)",
+    "红色沙漠 (Crimson Desert)",
     "弹丸论破 2x2 (Danganronpa 2x2)",
     "怪物客栈 (Monsterest)",
     "Myriasands",
     "深渊传说：重制版 (Tales of the Abyss Reprise)",
     "Fate/Extra Record",
-    "星布谷地 (Star Boulevard)",
-    "幻兽帕鲁：帕鲁农场 (Palworld: Palfarm)",
-    "村正：亡刃 (Muramasa: Revenant Blades)"
+    "星布谷地 (Star Boulevard)"
   ]
 }
