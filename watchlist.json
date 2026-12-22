@@ -1,5 +1,10 @@
 [
   {
+    "topic": "Danganronpa 2x2",
+    "cn": "弹丸论破 2x2",
+    "added_at": "2026-12-22"
+  },
+  {
     "topic": "Monsterest",
     "cn": "怪物客栈",
     "added_at": "2026-12-22"
@@ -33,10 +38,5 @@
     "topic": "Muramasa: Revenant Blades",
     "cn": "村正：亡刃",
     "added_at": "2026-12-20"
-  },
-  {
-    "topic": "Metroid Ravenous",
-    "cn": "密特罗德：贪婪",
-    "added_at": "2026-12-19"
   }
 ]
