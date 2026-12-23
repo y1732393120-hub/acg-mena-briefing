@@ -427,7 +427,8 @@
       font-size: 11.5px;
       font-weight: 700;
       color: var(--muted);
-      min-width: 72px;
+      min-width: 94px;
+      white-space: nowrap;
     }
 
     .game-pill {
@@ -820,8 +821,8 @@
       en: {
         pageTitle: "SGG Gaming Radar",
         brandTitle: "SGG Gaming Radar",
-        eyebrow: "Mobile Shooters · Top Anime · Breaking Radar · MENA · Market",
-        subtitle: (d) => `Last updated: ${d || "-"} · Mobile Shooters & Top Anime Focus · 14-Day Auto Dedup`,
+        eyebrow: "Mobile Shooters · Anime & Gacha · Breaking News · MENA · Market",
+        subtitle: (d) => `Last updated: ${d || "-"} · Shooters, Anime & Gacha · 14-Day Deduplicated`,
         loadErr: "Failed to load briefing data. Please refresh and try again.",
         views: { daily: "Daily", weekly: "Weekly", monthly: "Monthly" },
         kpiTotal: "Total Briefings",
@@ -831,24 +832,24 @@
         watchlist: "AI Watchlist",
         dateHint: "Filter by date (click active date again to clear)",
         allDatesBtn: "All Dates",
-        allTabs: "All Tracks",
-        highOnly: "Key Only",
+        allTabs: "All",
+        highOnly: "Highlights Only",
         searchPlaceholder: "Search game, crossover, chart, keyword...",
         reset: "Reset",
         shooterRow: "Shooters",
-        acgRow: "Top Anime",
+        acgRow: "Anime & Gacha",
         allGames: "All Games",
-        statusLeft: (n, scope, high) => `Showing ${n} updates · Scope: ${scope}${high ? " · Key Only" : ""}`,
-        statusRight: "Executive Plain English · 14-day deduplication · Verified source links below each card",
+        statusLeft: (n, scope, high) => `${n} updates · ${scope}${high ? " · Highlights Only" : ""}`,
+        statusRight: "Executive Plain English · 14-day deduplicated · Verified source links below each card",
         scopeAll: "All Dates",
         scopeWeek: "Last 7 Days",
         scopeMonth: "Last 30 Days",
         emptyMain: "No briefings match your current filters. Try clicking \"All Dates\" or \"Reset\".",
-        emptySection: "No items in this track for the current filter.",
+        emptySection: "No items in this category for the current filter.",
         countSuffix: (n) => `${n}`,
         dateCount: (n) => (n > 0 ? `${n}` : "·"),
         weekdays: ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
-        badgePriority: "Key",
+        badgePriority: "Highlight",
         badgeUpdate: "↗ Update",
         insightLabel: "💡 Takeaway",
         sourceFallback: "Source",
@@ -872,9 +873,9 @@
       { id: "绝区零", zh: "绝区零", en: "Zenless Zone Zero", aliases: ["绝区零", "zenless"] },
       { id: "鸣潮", zh: "鸣潮", en: "Wuthering Waves", aliases: ["鸣潮", "wuthering waves"] },
       { id: "胜利女神：妮姬", zh: "胜利女神：妮姬", en: "NIKKE", aliases: ["妮姬", "nikke"] },
-      { id: "恋与深空", zh: "恋与深空", en: "Love & Deepspace", aliases: ["恋与深空", "love and deepspace"] },
+      { id: "恋与深空", zh: "恋与深空", en: "Love and Deepspace", aliases: ["恋与深空", "love and deepspace"] },
       { id: "无限大", zh: "无限大", en: "ANANTA", aliases: ["无限大", "ananta"] },
-      { id: "异环", zh: "异环", en: "NTE (Neverness)", aliases: ["异环", "neverness to everness"] },
+      { id: "异环", zh: "异环", en: "NTE", aliases: ["异环", "neverness to everness"] },
       { id: "明日方舟：终末地", zh: "明日方舟：终末地", en: "Arknights: Endfield", aliases: ["终末地", "endfield"] }
     ];
 
@@ -897,17 +898,17 @@
       {
         key: "shooter_mobile",
         zh: { label: "射击手游", title: "射击手游赛道", desc: "头部大版本 / 流水活跃 / 电竞联动 / 中东本地动态" },
-        en: { label: "Mobile Shooters", title: "Mobile Shooters Track", desc: "Major updates, revenue & activity, esports, crossovers & MENA moves" }
+        en: { label: "Mobile Shooters", title: "Mobile Shooters", desc: "Major updates, revenue & activity, esports, crossovers & MENA moves" }
       },
       {
         key: "acg_core",
         zh: { label: "头部二游", title: "头部二次元与重点新游", desc: "9 款核心产品大版本流水、重磅联动与定档节点" },
-        en: { label: "Top Anime", title: "Top Anime & Key Upcoming Titles", desc: "9 core titles: revenue spikes, crossovers, launch & test milestones" }
+        en: { label: "Anime & Gacha", title: "Anime & Gacha", desc: "9 core titles: revenue spikes, crossovers, launch & test milestones" }
       },
       {
         key: "breaking_radar",
         zh: { label: "前沿重磅", title: "前沿重磅事件", desc: "现象级爆款 / 头部大厂战略级动态" },
-        en: { label: "Breaking Radar", title: "Breaking Radar", desc: "Breakout hits & major publisher strategic shifts" }
+        en: { label: "Breaking News", title: "Breaking News", desc: "Breakout hits & major publisher strategic shifts" }
       },
       {
         key: "mena_market",
@@ -1033,7 +1034,6 @@
         list = [{ name: it.source_name || t().sourceFallback, url: it.url }];
       }
       if (state.lang === "en") {
-        // 英文模式下优先把英文信源排前面
         return [...list].sort((a, b) => (isChineseSource(a) ? 1 : 0) - (isChineseSource(b) ? 1 : 0));
       }
       return list;
