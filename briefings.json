@@ -2,6 +2,91 @@
   "updated_at": "2026-12-23",
   "items": [
     {
+      "id": "tencent-ubisoft-investment-2026-12-23",
+      "date": "2026-12-23",
+      "category": "breaking_radar",
+      "priority": "high",
+      "region": "全球",
+      "region_en": "Global",
+      "game": "腾讯",
+      "game_en": "Tencent",
+      "is_update": false,
+      "title": "腾讯再掏32.5亿元补育碧现金流，换全球大作门票",
+      "title_en": "Tencent injects another RMB 3.25B into Ubisoft for global AAA access",
+      "summary": "21经济网报道腾讯再向育碧投入32.5亿元以缓解其现金流缺口，意在换取全球大作合作门票；腾讯本土游戏收入前三季度分别为454亿、473亿、476亿元，同比增6%、17%、11%，三角洲行动与无畏契约源能行动三季度日活均创新高。💡 洞察：大厂用资本换IP和全球发行通道，同时靠长青射击产品稳住现金流，是当前中国游戏出海的典型双轮结构。",
+      "summary_en": "21jingji reports Tencent is putting another RMB 3.25 billion into Ubisoft to ease its cash crunch and secure access to global AAA titles; Tencent's domestic game revenue hit RMB 45.4B, 47.3B and 47.6B in the first three quarters, up 6%, 17% and 11% year on year, with Delta Force and Valorant Mobile both setting Q3 DAU records. 💡 Insight: Big Chinese publishers are trading capital for IP and global distribution while relying on evergreen shooters for cash flow, a classic two-wheel structure for going global.",
+      "url": "https://www.21jingji.com/article/20261211/herald/31d45cdc47a15951a11927c7a8fae265.html",
+      "source_name": "21经济网",
+      "sources": [
+        {
+          "name": "21经济网",
+          "url": "https://www.21jingji.com/article/20261211/herald/31d45cdc47a15951a11927c7a8fae265.html"
+        }
+      ]
+    },
+    {
+      "id": "arena-breakout-infinite-season8-beta-2026-12-23",
+      "date": "2026-12-23",
+      "category": "shooter_mobile",
+      "priority": "normal",
+      "region": "全球",
+      "region_en": "Global",
+      "game": "暗区突围",
+      "game_en": "Arena Breakout",
+      "is_update": false,
+      "title": "暗区突围无限第八赛季测试服开跑，新增两张地图与滑索",
+      "title_en": "Arena Breakout Infinite Season 8 beta adds two maps and ziplines",
+      "summary": "暗区突围端游《暗区突围：无限》第八赛季测试服于12月4日开启，官方确认将带来两张新地图、枪械手感更新、新玩法机制以及滑索交互；正式上线日期尚未公布。💡 洞察：端游与手游同IP双线更新，是腾讯把搜打撤品类从手机扩展到PC网吧场景的关键布局。",
+      "summary_en": "Arena Breakout Infinite's Season 8 test server opened Dec 4, with Morefun confirming two new maps, gunplay updates, new mechanics and a zipline interaction; the live launch date is not yet announced. 💡 Insight: Parallel PC and mobile updates under one IP are Tencent's key move to stretch extraction shooters from phones into PC cafe play.",
+      "url": "https://timesaver.gg/blog/arena-breakout-infinite-season-8-patch-notes",
+      "source_name": "Timesaver",
+      "sources": [
+        {
+          "name": "Timesaver",
+          "url": "https://timesaver.gg/blog/arena-breakout-infinite-season-8-patch-notes"
+        },
+        {
+          "name": "Buffget",
+          "url": "https://buffget.com/id/news/arena-breakout-december-2026-biohazard-mode-re4-collab-armory-siege-c2s1-gungnir-bonds-prices"
+        },
+        {
+          "name": "Instagram",
+          "url": "https://www.instagram.com/reel/DgY5uHwol7u"
+        }
+      ]
+    },
+    {
+      "id": "pubg-mobile-google-play-points-2026-12-23",
+      "date": "2026-12-23",
+      "category": "shooter_mobile",
+      "priority": "high",
+      "region": "全球",
+      "region_en": "Global",
+      "game": "PUBG Mobile",
+      "game_en": "PUBG Mobile",
+      "is_update": false,
+      "title": "PUBG Mobile联手谷歌Play送百万美元积分，推轻量版",
+      "title_en": "PUBG Mobile teams with Google Play on $1M points and a lighter app",
+      "summary": "PUBG Mobile与Google Play达成合作，为2026全球总决赛造势，向玩家提供价值100万美元的Google Play积分，并同步推广对硬件要求更低的轻量版本PUBG Mobile Flash。💡 洞察：用渠道积分换拉新和低端机覆盖，是新兴市场扩大射击手游用户盘子的低成本获客手段。",
+      "summary_en": "PUBG Mobile partnered with Google Play around the 2026 Global Championship, offering $1 million worth of Google Play Points to players while promoting PUBG Mobile Flash, a lighter version built for lower-end hardware. 💡 Insight: Trading store points for installs and low-end device reach is a low-cost acquisition lever for expanding shooter audiences in emerging markets.",
+      "url": "https://insider-gaming.com/pubg-mobile-google-play-points",
+      "source_name": "Insider Gaming",
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/pubg-mobile-google-play-points"
+        },
+        {
+          "name": "Inven Global",
+          "url": "https://www.invenglobal.com/articles/30084/pubg-mobile-reveals-2027-plans-with-erangel-regen-and-godzilla-x-kong-collaboration"
+        },
+        {
+          "name": "Yahoo Tech",
+          "url": "https://tech.yahoo.com/gaming/articles/pubg-mobile-battle-royale-regeneration-132525174.html"
+        }
+      ]
+    },
+    {
       "id": "sensor-tower-appmagic-acquisition-2026-12-23",
       "date": "2026-12-23",
       "category": "global_market",
@@ -48,64 +133,10 @@
         {
           "name": "Game Mobile Index",
           "url": "https://gamemobileindex.com/zh-hans/insights/2026-12-19/report/cn"
-        }
-      ]
-    },
-    {
-      "id": "arena-breakout-c2s1-gungnir-2026-12-23",
-      "date": "2026-12-23",
-      "category": "shooter_mobile",
-      "priority": "normal",
-      "region": "全球",
-      "region_en": "Global",
-      "game": "暗区突围",
-      "game_en": "Arena Breakout",
-      "is_update": false,
-      "title": "暗区突围C2S1新地图Gungnir曝光，生化模式与RE4联动进行中",
-      "title_en": "Arena Breakout teases Gungnir map for C2S1 amid Biohazard mode and RE4 collab",
-      "summary": "暗区突围手游当前处于第二章第0赛季，生化模式、6v6「Armory Siege」模式（12月1日至28日）与《生化危机4》联动正在进行；官方已放出第二章第1赛季新地图Gungnir的首支预览，测试服报名于12月12日截止，正式上线日期未公布。💡 洞察：搜打撤品类正用生化玩法、6v6占点和顶级恐怖IP联动拓宽受众，暗区突围的赛季内容密度显示其正与三角洲行动争夺同一批硬核射击用户。",
-      "summary_en": "Arena Breakout mobile is in Chapter 2 Season 0 with a Biohazard mode, the 6v6 Armory Siege mode running December 1-28, and a Resident Evil 4 collaboration live; the studio has teased the new Gungnir map for Chapter 2 Season 1, with test-server signups closing December 12 and no release date announced. 💡 Insight: Extraction shooters are widening their audience with biohazard modes, 6v6 objective play, and horror IP collabs, and Arena Breakout's content cadence shows it competing head-on with Delta Force for hardcore shooter players.",
-      "url": "https://buffget.com/id/news/arena-breakout-december-2026-biohazard-mode-re4-collab-armory-siege-c2s1-gungnir-bonds-prices",
-      "source_name": "Buffget",
-      "sources": [
-        {
-          "name": "Buffget",
-          "url": "https://buffget.com/id/news/arena-breakout-december-2026-biohazard-mode-re4-collab-armory-siege-c2s1-gungnir-bonds-prices"
         },
         {
-          "name": "Instagram",
-          "url": "https://www.instagram.com/reel/DgY5uHwol7u"
-        }
-      ]
-    },
-    {
-      "id": "honor-falcons-pubg-mobile-saudi-2026-12-23",
-      "date": "2026-12-23",
-      "category": "shooter_mobile",
-      "priority": "high",
-      "region": "中东",
-      "region_en": "MENA",
-      "game": "PUBG Mobile",
-      "game_en": "PUBG Mobile",
-      "is_update": false,
-      "title": "荣耀联手Team Falcons在沙特办PUBG Mobile挑战赛",
-      "title_en": "Honor and Team Falcons launch PUBG Mobile tournament in Saudi Arabia",
-      "summary": "荣耀与两届电竞世界杯俱乐部冠军Team Falcons合作推出HONOR Pro Challenge，面向沙特全国PUBG Mobile战队开放线上预选，12月24日在利雅得举行线下总决赛，奖金池2万沙特里亚尔，官方指定用机为荣耀Magic9 Pro Max。💡 洞察：手机品牌借本土顶级电竞俱乐部做草根赛事，是沙特市场把硬件销售与移动电竞生态绑定的典型路径，也为射击手游提供了本地化赛事合作模板。",
-      "summary_en": "Honor has partnered with two-time Esports World Cup club champion Team Falcons to launch the HONOR Pro Challenge, a nationwide PUBG Mobile tournament with open online qualifiers and a LAN grand final in Riyadh on December 24, a 20,000 Saudi riyal prize pool, and the Honor Magic9 Pro Max as official device. 💡 Insight: Phone brands using top local esports clubs to run grassroots tournaments is a classic Saudi playbook linking hardware sales to mobile esports, offering a localization template for shooter titles.",
-      "url": "https://arabhardware.net/en/news/honor-falcons-pubg-mobile-tournament",
-      "source_name": "ArabHardware",
-      "sources": [
-        {
-          "name": "ArabHardware",
-          "url": "https://arabhardware.net/en/news/honor-falcons-pubg-mobile-tournament"
-        },
-        {
-          "name": "Nabd Al-Hadath",
-          "url": "https://nabd-alhadath.com/archives/159699"
-        },
-        {
-          "name": "Inven Global",
-          "url": "https://www.invenglobal.com/articles/30084/pubg-mobile-reveals-2027-plans-with-erangel-regen-and-godzilla-x-kong-collaboration"
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=nxfP7w7aRzs"
         }
       ]
     },
@@ -1414,6 +1445,10 @@
         {
           "name": "知乎（游戏葡萄）",
           "url": "https://zhuanlan.zhihu.com/p/2116121352767914880"
+        },
+        {
+          "name": "腾讯新闻",
+          "url": "https://news.qq.com/rain/a/20261221A0703H00"
         }
       ],
       "title_en": "Honkai: Star Rail 4.8 launches December 23 with Zenless Zone Zero crossover and free five-star Robin",
