@@ -91,7 +91,14 @@
       font-variant-numeric: tabular-nums;
     }
 
-    .view-switch {
+    .topbar-controls {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .view-switch, .lang-switch {
       display: inline-flex;
       background: var(--surface-subtle);
       border: 1px solid var(--line);
@@ -100,11 +107,11 @@
       gap: 2px;
     }
 
-    .view-btn {
+    .view-btn, .lang-btn {
       border: none;
       background: transparent;
       color: var(--muted);
-      padding: 6px 15px;
+      padding: 6px 14px;
       border-radius: 7px;
       font-size: 13px;
       font-weight: 600;
@@ -112,11 +119,20 @@
       transition: all 0.15s ease;
     }
 
-    .view-btn:hover { color: var(--ink); }
+    .lang-btn { padding: 6px 11px; font-size: 12.5px; }
+
+    .view-btn:hover, .lang-btn:hover { color: var(--ink); }
+
     .view-btn.active {
       background: var(--surface);
       color: var(--ink);
       box-shadow: 0 1px 2px rgba(20, 20, 19, 0.08);
+    }
+
+    .lang-btn.active {
+      background: var(--accent);
+      color: #fff;
+      box-shadow: 0 1px 2px rgba(15, 92, 77, 0.25);
     }
 
     /* KPI Strip */
@@ -411,7 +427,7 @@
       font-size: 11.5px;
       font-weight: 700;
       color: var(--muted);
-      min-width: 56px;
+      min-width: 72px;
     }
 
     .game-pill {
@@ -705,28 +721,34 @@
   <div class="container">
     <header class="topbar">
       <div class="brand-block">
-        <div class="eyebrow"><span class="live-dot"></span>射击手游 · 头部二游 · 前沿重磅 · 中东出海 · 行业大盘</div>
-        <h1>SGG游戏情报站</h1>
+        <div class="eyebrow"><span class="live-dot"></span><span id="eyebrowText">射击手游 · 头部二游 · 前沿重磅 · 中东出海 · 行业大盘</span></div>
+        <h1 id="brandTitle">SGG游戏情报站</h1>
         <div class="subtitle" id="subtitle">正在加载最新情报...</div>
       </div>
-      <div class="view-switch">
-        <button class="view-btn active" data-view="daily">每日视图</button>
-        <button class="view-btn" data-view="weekly">周报汇总</button>
-        <button class="view-btn" data-view="monthly">月报汇总</button>
+      <div class="topbar-controls">
+        <div class="view-switch">
+          <button class="view-btn active" data-view="daily" id="btnViewDaily">每日视图</button>
+          <button class="view-btn" data-view="weekly" id="btnViewWeekly">周报汇总</button>
+          <button class="view-btn" data-view="monthly" id="btnViewMonthly">月报汇总</button>
+        </div>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button class="lang-btn active" data-lang="zh">中</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
       </div>
     </header>
 
     <section class="kpi-row" id="kpiRow"></section>
 
     <div class="watchlist-bar" id="watchlistBar">
-      <span class="watchlist-label">AI 自动追踪</span>
+      <span class="watchlist-label" id="watchlistLabel">AI 自动追踪</span>
       <div class="watchlist-chips" id="watchlistChips"></div>
     </div>
 
     <section class="controls-panel">
       <div class="date-section" id="datePanel">
         <div class="date-header">
-          <span>按日期筛选（再次点击当前日期可取消单日筛选）</span>
+          <span id="dateHeaderHint">按日期筛选（再次点击当前日期可取消单日筛选）</span>
           <button class="btn-ghost" id="allDatesBtn">查看全部日期</button>
         </div>
         <div class="date-strip" id="dateStrip"></div>
@@ -750,57 +772,180 @@
 
     <div class="status-bar">
       <span id="statusText">当前显示 0 条已核实情报</span>
-      <span>白话商业简报 · 同事件 14 天内自动去重 · 卡片底部均附原始出处</span>
+      <span id="statusRight">白话商业简报 · 同事件 14 天内自动去重 · 卡片底部均附原始出处</span>
     </div>
 
     <main id="contentArea"></main>
   </div>
 
   <script>
+    const I18N = {
+      zh: {
+        pageTitle: "SGG游戏情报站",
+        brandTitle: "SGG游戏情报站",
+        eyebrow: "射击手游 · 头部二游 · 前沿重磅 · 中东出海 · 行业大盘",
+        subtitle: (d) => `最后更新：${d || "-"} · 聚焦射击手游与头部二游 · 14 天跨天去重`,
+        loadErr: "数据加载失败，请稍后刷新重试。",
+        views: { daily: "每日视图", weekly: "周报汇总", monthly: "月报汇总" },
+        kpiTotal: "库内累计情报",
+        kpiLatest: (d) => `最新新增（${d || "-"}）`,
+        kpiShooter: "射击手游累计",
+        kpiShown: "当前视图显示",
+        watchlist: "AI 自动追踪",
+        dateHint: "按日期筛选（再次点击当前日期可取消单日筛选）",
+        allDatesBtn: "查看全部日期",
+        allTabs: "全部板块",
+        highOnly: "仅看重要",
+        searchPlaceholder: "搜索游戏、联动、榜单或关键词...",
+        reset: "重置",
+        shooterRow: "射击手游",
+        acgRow: "头部二游",
+        allGames: "全部游戏",
+        statusLeft: (n, scope, high) => `当前显示 ${n} 条情报 · 范围：${scope}${high ? " · 仅看重要" : ""}`,
+        statusRight: "白话商业简报 · 同事件 14 天内自动去重 · 卡片底部均附原始出处",
+        scopeAll: "全部日期",
+        scopeWeek: "近 7 天",
+        scopeMonth: "近 30 天",
+        emptyMain: "当前筛选下暂无情报记录（可切换「查看全部日期」或重置筛选条件）。",
+        emptySection: "该板块在当前筛选下暂无条目。",
+        countSuffix: (n) => `${n} 条`,
+        dateCount: (n) => (n > 0 ? `${n}条` : "·"),
+        weekdays: ["周日", "周一", "周二", "周三", "周四", "周五", "周六"],
+        badgePriority: "重要",
+        badgeUpdate: "↗ 新进展",
+        insightLabel: "💡 商业意义",
+        sourceFallback: "原文",
+        regionFallback: "全球"
+      },
+      en: {
+        pageTitle: "SGG Gaming Radar",
+        brandTitle: "SGG Gaming Radar",
+        eyebrow: "Mobile Shooters · Top Anime · Breaking Radar · MENA · Market",
+        subtitle: (d) => `Last updated: ${d || "-"} · Mobile Shooters & Top Anime Focus · 14-Day Auto Dedup`,
+        loadErr: "Failed to load briefing data. Please refresh and try again.",
+        views: { daily: "Daily", weekly: "Weekly", monthly: "Monthly" },
+        kpiTotal: "Total Briefings",
+        kpiLatest: (d) => `Latest (${d || "-"})`,
+        kpiShooter: "Mobile Shooters",
+        kpiShown: "Showing Now",
+        watchlist: "AI Watchlist",
+        dateHint: "Filter by date (click active date again to clear)",
+        allDatesBtn: "All Dates",
+        allTabs: "All Tracks",
+        highOnly: "Key Only",
+        searchPlaceholder: "Search game, crossover, chart, keyword...",
+        reset: "Reset",
+        shooterRow: "Shooters",
+        acgRow: "Top Anime",
+        allGames: "All Games",
+        statusLeft: (n, scope, high) => `Showing ${n} updates · Scope: ${scope}${high ? " · Key Only" : ""}`,
+        statusRight: "Executive Plain English · 14-day deduplication · Verified source links below each card",
+        scopeAll: "All Dates",
+        scopeWeek: "Last 7 Days",
+        scopeMonth: "Last 30 Days",
+        emptyMain: "No briefings match your current filters. Try clicking \"All Dates\" or \"Reset\".",
+        emptySection: "No items in this track for the current filter.",
+        countSuffix: (n) => `${n}`,
+        dateCount: (n) => (n > 0 ? `${n}` : "·"),
+        weekdays: ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
+        badgePriority: "Key",
+        badgeUpdate: "↗ Update",
+        insightLabel: "💡 Takeaway",
+        sourceFallback: "Source",
+        regionFallback: "Global"
+      }
+    };
+
     const SHOOTER_TAGS = [
-      { label: "PUBG Mobile", aliases: ["pubg mobile", "绝地求生手游", "ببجي"] },
-      { label: "Free Fire", aliases: ["free fire", "فري فاير"] },
-      { label: "使命召唤手游", aliases: ["使命召唤手游", "call of duty mobile", "call of duty: mobile", "codm"] },
-      { label: "三角洲行动", aliases: ["三角洲行动", "delta force"] },
-      { label: "暗区突围", aliases: ["暗区突围", "arena breakout"] },
-      { label: "无畏契约手游", aliases: ["无畏契约手游", "valorant mobile"] },
-      { label: "和平精英", aliases: ["和平精英", "game for peace"] }
+      { id: "PUBG Mobile", zh: "PUBG Mobile", en: "PUBG Mobile", aliases: ["pubg mobile", "绝地求生手游", "ببجي"] },
+      { id: "Free Fire", zh: "Free Fire", en: "Free Fire", aliases: ["free fire", "فري فاير"] },
+      { id: "使命召唤手游", zh: "使命召唤手游", en: "COD: Mobile", aliases: ["使命召唤手游", "call of duty mobile", "call of duty: mobile", "codm"] },
+      { id: "三角洲行动", zh: "三角洲行动", en: "Delta Force", aliases: ["三角洲行动", "delta force"] },
+      { id: "暗区突围", zh: "暗区突围", en: "Arena Breakout", aliases: ["暗区突围", "arena breakout"] },
+      { id: "无畏契约手游", zh: "无畏契约手游", en: "Valorant Mobile", aliases: ["无畏契约手游", "valorant mobile"] },
+      { id: "和平精英", zh: "和平精英", en: "Game for Peace", aliases: ["和平精英", "game for peace"] }
     ];
 
     const ACG_TAGS = [
-      { label: "原神", aliases: ["原神", "genshin"] },
-      { label: "崩坏：星穹铁道", aliases: ["星穹铁道", "honkai: star rail", "honkai star rail"] },
-      { label: "绝区零", aliases: ["绝区零", "zenless"] },
-      { label: "鸣潮", aliases: ["鸣潮", "wuthering waves"] },
-      { label: "胜利女神：妮姬", aliases: ["妮姬", "nikke"] },
-      { label: "恋与深空", aliases: ["恋与深空", "love and deepspace"] },
-      { label: "无限大", aliases: ["无限大", "ananta"] },
-      { label: "异环", aliases: ["异环", "neverness to everness"] },
-      { label: "明日方舟：终末地", aliases: ["终末地", "endfield"] }
+      { id: "原神", zh: "原神", en: "Genshin Impact", aliases: ["原神", "genshin"] },
+      { id: "崩坏：星穹铁道", zh: "崩坏：星穹铁道", en: "Honkai: Star Rail", aliases: ["星穹铁道", "honkai: star rail", "honkai star rail"] },
+      { id: "绝区零", zh: "绝区零", en: "Zenless Zone Zero", aliases: ["绝区零", "zenless"] },
+      { id: "鸣潮", zh: "鸣潮", en: "Wuthering Waves", aliases: ["鸣潮", "wuthering waves"] },
+      { id: "胜利女神：妮姬", zh: "胜利女神：妮姬", en: "NIKKE", aliases: ["妮姬", "nikke"] },
+      { id: "恋与深空", zh: "恋与深空", en: "Love & Deepspace", aliases: ["恋与深空", "love and deepspace"] },
+      { id: "无限大", zh: "无限大", en: "ANANTA", aliases: ["无限大", "ananta"] },
+      { id: "异环", zh: "异环", en: "NTE (Neverness)", aliases: ["异环", "neverness to everness"] },
+      { id: "明日方舟：终末地", zh: "明日方舟：终末地", en: "Arknights: Endfield", aliases: ["终末地", "endfield"] }
     ];
 
     const ALL_GAME_TAGS = [...SHOOTER_TAGS, ...ACG_TAGS];
 
+    const REGION_EN_MAP = {
+      "全球": "Global", "中国": "China", "国内": "China",
+      "中东": "MENA", "东南亚": "SEA", "欧美": "West",
+      "日韩": "JP/KR", "海外": "Global", "拉美": "LATAM"
+    };
+
+    const CN_SOURCE_DOMAINS = [
+      "163.com", "qq.com", "bilibili.com", "qimai.cn", "diandian.com",
+      "youxiputao.com", "gamelook.com.cn", "ithome.com", "3dmgame.com",
+      "gamersky.com", "taptap.cn", "weibo.com", "zhihu.com", "36kr.com",
+      "smzdm.com", "gamer.com.tw", "sina.com.cn", "sohu.com", "17173.com"
+    ];
+
     const SECTIONS = [
-      { key: "shooter_mobile", label: "射击手游", title: "射击手游赛道", desc: "头部大版本 / 流水活跃 / 电竞联动 / 中东本地动态" },
-      { key: "acg_core",       label: "头部二游", title: "头部二次元与重点新游", desc: "9 款核心产品大版本流水、重磅联动与定档节点" },
-      { key: "breaking_radar", label: "前沿重磅", title: "前沿重磅事件", desc: "现象级爆款 / 头部大厂战略级动态" },
-      { key: "mena_market",    label: "中东出海", title: "中东与出海动作", desc: "沙特与阿联酋展会政策、阿语本地化与网红营销" },
-      { key: "global_market",  label: "行业大盘", title: "行业商业大盘", desc: "榜单收入异动 / 商业化复盘 / 大盘趋势" }
+      {
+        key: "shooter_mobile",
+        zh: { label: "射击手游", title: "射击手游赛道", desc: "头部大版本 / 流水活跃 / 电竞联动 / 中东本地动态" },
+        en: { label: "Mobile Shooters", title: "Mobile Shooters Track", desc: "Major updates, revenue & activity, esports, crossovers & MENA moves" }
+      },
+      {
+        key: "acg_core",
+        zh: { label: "头部二游", title: "头部二次元与重点新游", desc: "9 款核心产品大版本流水、重磅联动与定档节点" },
+        en: { label: "Top Anime", title: "Top Anime & Key Upcoming Titles", desc: "9 core titles: revenue spikes, crossovers, launch & test milestones" }
+      },
+      {
+        key: "breaking_radar",
+        zh: { label: "前沿重磅", title: "前沿重磅事件", desc: "现象级爆款 / 头部大厂战略级动态" },
+        en: { label: "Breaking Radar", title: "Breaking Radar", desc: "Breakout hits & major publisher strategic shifts" }
+      },
+      {
+        key: "mena_market",
+        zh: { label: "中东出海", title: "中东与出海动作", desc: "沙特与阿联酋展会政策、阿语本地化与网红营销" },
+        en: { label: "MENA", title: "MENA & Global Expansion", desc: "GCC esports & policy, Arabic localization & local creator campaigns" }
+      },
+      {
+        key: "global_market",
+        zh: { label: "行业大盘", title: "行业商业大盘", desc: "榜单收入异动 / 商业化复盘 / 大盘趋势" },
+        en: { label: "Market", title: "Market & Revenue Charts", desc: "Top Grossing movers, monetization trends & industry reports" }
+      }
     ];
 
     let allItems = [];
+    let rawWatchlist = [];
+    let updatedAtStr = "";
     let latestDate = null;
+
+    function detectInitialLang() {
+      const params = new URLSearchParams(window.location.search);
+      const qLang = (params.get("lang") || "").toLowerCase();
+      if (qLang === "en" || qLang === "zh") return qLang;
+      const saved = localStorage.getItem("sgg_lang");
+      return saved === "en" ? "en" : "zh";
+    }
+
     let state = {
+      lang: detectInitialLang(),
       view: "daily",
       date: null,
       category: "all",
-      game: "全部",
+      game: "ALL",
       highOnly: false,
       keyword: ""
     };
 
-    // 兼容历史数据里的旧分类键
+    function t() { return I18N[state.lang] || I18N.zh; }
+
     function normalizeCategory(cat) {
       if (cat === "game_update" || cat === "upcoming_acg") return "acg_core";
       if (SECTIONS.some(s => s.key === cat)) return cat;
@@ -830,9 +975,44 @@
       return { cn: str, en: "" };
     }
 
-    function renderSummaryBlocks(text) {
-      const raw = String(text || "").trim();
-      const m = raw.match(/💡\s*(?:\*\*)?洞察(?:\*\*)?\s*[：:]\s*/);
+    function getDisplayGame(it) {
+      const parts = splitBilingualName(it.game);
+      if (state.lang === "zh") {
+        return { main: parts.cn, sub: parts.en };
+      }
+      if (it.game_en) {
+        return { main: it.game_en, sub: "" };
+      }
+      if (parts.en) {
+        return { main: parts.en, sub: "" };
+      }
+      const tagMatch = ALL_GAME_TAGS.find(g => g.id === parts.cn || g.zh === parts.cn);
+      if (tagMatch) {
+        return { main: tagMatch.en, sub: "" };
+      }
+      return { main: parts.cn, sub: "" };
+    }
+
+    function getDisplayRegion(it) {
+      if (state.lang === "zh") return it.region || t().regionFallback;
+      if (it.region_en) return it.region_en;
+      const r = String(it.region || "").trim();
+      for (const [k, v] of Object.entries(REGION_EN_MAP)) {
+        if (r.includes(k)) return v;
+      }
+      return r || "Global";
+    }
+
+    function isChineseSource(src) {
+      const url = String(src.url || "").toLowerCase();
+      const name = String(src.name || "");
+      if (/[\u4e00-\u9fff]/.test(name)) return true;
+      return CN_SOURCE_DOMAINS.some(d => url.includes(d));
+    }
+
+    function renderSummaryBlocks(it) {
+      const raw = String((state.lang === "en" && it.summary_en) ? it.summary_en : (it.summary || "")).trim();
+      const m = raw.match(/💡\s*(?:\*\*)?(?:洞察|商业意义|Insight|Takeaway)(?:\*\*)?\s*[：:]\s*/i);
       if (!m) return `<p class="card-fact">${renderInlineMd(raw)}</p>`;
       const idx = m.index;
       const fact = raw.slice(0, idx).trim();
@@ -840,23 +1020,28 @@
       return `
         ${fact ? `<p class="card-fact">${renderInlineMd(fact)}</p>` : ""}
         <div class="insight-box">
-          <span class="insight-label">💡 商业意义</span>${renderInlineMd(insight)}
+          <span class="insight-label">${escapeHtml(t().insightLabel)}</span>${renderInlineMd(insight)}
         </div>
       `;
     }
 
     function getItemSources(it) {
+      let list = [];
       if (Array.isArray(it.sources) && it.sources.length > 0) {
-        return it.sources.filter(s => s && s.url);
+        list = it.sources.filter(s => s && s.url);
+      } else if (it.url) {
+        list = [{ name: it.source_name || t().sourceFallback, url: it.url }];
       }
-      if (it.url) return [{ name: it.source_name || "查看原文", url: it.url }];
-      return [];
+      if (state.lang === "en") {
+        // 英文模式下优先把英文信源排前面
+        return [...list].sort((a, b) => (isChineseSource(a) ? 1 : 0) - (isChineseSource(b) ? 1 : 0));
+      }
+      return list;
     }
 
     function getWeekday(dateStr) {
-      const days = ["周日", "周一", "周二", "周三", "周四", "周五", "周六"];
       const d = new Date(dateStr + "T00:00:00");
-      return isNaN(d) ? "" : days[d.getDay()];
+      return isNaN(d) ? "" : t().weekdays[d.getDay()];
     }
 
     function getAnchorDate() {
@@ -866,14 +1051,14 @@
       return ld > today ? ld : today;
     }
 
-    function matchesSelectedGame(item, selectedLabel) {
-      if (selectedLabel === "全部") return true;
-      const blob = `${item.game || ""} ${item.title || ""} ${item.summary || ""}`.toLowerCase();
-      const tagObj = ALL_GAME_TAGS.find(t => t.label === selectedLabel);
+    function matchesSelectedGame(item, selectedId) {
+      if (selectedId === "ALL") return true;
+      const blob = `${item.game || ""} ${item.game_en || ""} ${item.title || ""} ${item.title_en || ""} ${item.summary || ""} ${item.summary_en || ""}`.toLowerCase();
+      const tagObj = ALL_GAME_TAGS.find(x => x.id === selectedId);
       if (tagObj) {
         return tagObj.aliases.some(a => blob.includes(a.toLowerCase()));
       }
-      return blob.includes(selectedLabel.toLowerCase());
+      return blob.includes(selectedId.toLowerCase());
     }
 
     function filterItems(ignoreCategory = false) {
@@ -895,37 +1080,86 @@
         if (state.keyword) {
           const kw = state.keyword.toLowerCase();
           const srcsText = getItemSources(it).map(s => s.name).join(" ");
-          const blob = `${it.game || ""} ${it.title || ""} ${it.summary || ""} ${it.region || ""} ${srcsText}`.toLowerCase();
+          const blob = [
+            it.game, it.game_en, it.title, it.title_en,
+            it.summary, it.summary_en, it.region, it.region_en, srcsText
+          ].join(" ").toLowerCase();
           if (!blob.includes(kw)) return false;
         }
         return true;
       });
     }
 
+    function applyStaticI18n() {
+      const L = t();
+      document.documentElement.lang = state.lang === "en" ? "en" : "zh-CN";
+      document.title = L.pageTitle;
+      document.getElementById("brandTitle").textContent = L.brandTitle;
+      document.getElementById("eyebrowText").textContent = L.eyebrow;
+      document.getElementById("subtitle").textContent = L.subtitle(updatedAtStr);
+      document.getElementById("btnViewDaily").textContent = L.views.daily;
+      document.getElementById("btnViewWeekly").textContent = L.views.weekly;
+      document.getElementById("btnViewMonthly").textContent = L.views.monthly;
+      document.getElementById("watchlistLabel").textContent = L.watchlist;
+      document.getElementById("dateHeaderHint").textContent = L.dateHint;
+      document.getElementById("allDatesBtn").textContent = L.allDatesBtn;
+      document.getElementById("highOnlyBtn").textContent = L.highOnly;
+      document.getElementById("searchInput").placeholder = L.searchPlaceholder;
+      document.getElementById("resetBtn").textContent = L.reset;
+      document.getElementById("statusRight").textContent = L.statusRight;
+      document.querySelectorAll(".lang-btn").forEach(b => {
+        b.classList.toggle("active", b.dataset.lang === state.lang);
+      });
+    }
+
+    function renderWatchlist() {
+      const bar = document.getElementById("watchlistBar");
+      if (!rawWatchlist.length) {
+        bar.style.display = "none";
+        return;
+      }
+      bar.style.display = "flex";
+      document.getElementById("watchlistChips").innerHTML = rawWatchlist.map(w => {
+        const p = splitBilingualName(w);
+        const mainText = state.lang === "en" ? (p.en || p.cn) : p.cn;
+        const subText = state.lang === "en" ? "" : p.en;
+        const kw = state.lang === "en" ? (p.en || p.cn) : p.cn;
+        return `
+          <button class="watch-chip" type="button" data-kw="${escapeHtml(kw)}">
+            <strong>${escapeHtml(mainText)}</strong>
+            ${subText ? `<span>${escapeHtml(subText)}</span>` : ""}
+          </button>
+        `;
+      }).join("");
+    }
+
     function renderKpis(filteredCount) {
+      const L = t();
       const latestCount = latestDate ? allItems.filter(i => i.date === latestDate).length : 0;
       const shooterCount = allItems.filter(i => normalizeCategory(i.category) === "shooter_mobile").length;
+      const shortLatest = latestDate ? latestDate.slice(5).replace("-", ".") : "-";
       document.getElementById("kpiRow").innerHTML = `
         <div class="kpi-card">
-          <div class="kpi-label">库内累计情报</div>
+          <div class="kpi-label">${escapeHtml(L.kpiTotal)}</div>
           <div class="kpi-value">${allItems.length}</div>
         </div>
         <div class="kpi-card">
-          <div class="kpi-label">最新新增（${latestDate ? latestDate.slice(5).replace("-", ".") : "-"}）</div>
+          <div class="kpi-label">${escapeHtml(L.kpiLatest(shortLatest))}</div>
           <div class="kpi-value accent">${latestCount}</div>
         </div>
         <div class="kpi-card">
-          <div class="kpi-label">射击手游累计</div>
+          <div class="kpi-label">${escapeHtml(L.kpiShooter)}</div>
           <div class="kpi-value navy">${shooterCount}</div>
         </div>
         <div class="kpi-card">
-          <div class="kpi-label">当前视图显示</div>
+          <div class="kpi-label">${escapeHtml(L.kpiShown)}</div>
           <div class="kpi-value">${filteredCount}</div>
         </div>
       `;
     }
 
     function renderCatTabs() {
+      const L = t();
       const pool = filterItems(true);
       const counts = { all: pool.length };
       SECTIONS.forEach(s => {
@@ -934,11 +1168,11 @@
 
       const html = [
         `<button class="cat-pill ${state.category === "all" ? "active" : ""}" data-cat="all">
-          全部板块 <span class="tab-num">${counts.all}</span>
+          ${escapeHtml(L.allTabs)} <span class="tab-num">${counts.all}</span>
         </button>`
       ].concat(SECTIONS.map(s => `
         <button class="cat-pill ${state.category === s.key ? "active" : ""}" data-cat="${s.key}">
-          <span class="cat-dot"></span>${s.label} <span class="tab-num">${counts[s.key] || 0}</span>
+          <span class="cat-dot"></span>${escapeHtml(s[state.lang].label)} <span class="tab-num">${counts[s.key] || 0}</span>
         </button>
       `)).join("");
 
@@ -946,28 +1180,30 @@
     }
 
     function renderGameFilter() {
+      const L = t();
       const box = document.getElementById("gameFilter");
       const shooterRow = SHOOTER_TAGS.map(g =>
-        `<button class="game-pill shooter ${state.game === g.label ? "active" : ""}" data-game="${escapeHtml(g.label)}">${escapeHtml(g.label)}</button>`
+        `<button class="game-pill shooter ${state.game === g.id ? "active" : ""}" data-game="${escapeHtml(g.id)}">${escapeHtml(g[state.lang])}</button>`
       ).join("");
       const acgRow = ACG_TAGS.map(g =>
-        `<button class="game-pill ${state.game === g.label ? "active" : ""}" data-game="${escapeHtml(g.label)}">${escapeHtml(g.label)}</button>`
+        `<button class="game-pill ${state.game === g.id ? "active" : ""}" data-game="${escapeHtml(g.id)}">${escapeHtml(g[state.lang])}</button>`
       ).join("");
 
       box.innerHTML = `
         <div class="game-row">
-          <span class="game-row-label">射击手游</span>
-          <button class="game-pill ${state.game === "全部" ? "active" : ""}" data-game="全部">全部游戏</button>
+          <span class="game-row-label">${escapeHtml(L.shooterRow)}</span>
+          <button class="game-pill ${state.game === "ALL" ? "active" : ""}" data-game="ALL">${escapeHtml(L.allGames)}</button>
           ${shooterRow}
         </div>
         <div class="game-row">
-          <span class="game-row-label">头部二游</span>
+          <span class="game-row-label">${escapeHtml(L.acgRow)}</span>
           ${acgRow}
         </div>
       `;
     }
 
     function renderDateStrip() {
+      const L = t();
       const strip = document.getElementById("dateStrip");
       const counts = {};
       allItems.forEach(it => {
@@ -992,34 +1228,31 @@
         const isActive = state.date === d;
         return `
           <div class="date-card ${isActive ? "active" : ""} ${c === 0 ? "empty" : ""}" data-date="${d}">
-            <div class="weekday">${getWeekday(d)}</div>
+            <div class="weekday">${escapeHtml(getWeekday(d))}</div>
             <div class="day">${shortD}</div>
-            <div class="count">${c > 0 ? c + "条" : "·"}</div>
+            <div class="count">${escapeHtml(L.dateCount(c))}</div>
           </div>
         `;
       }).join("");
     }
 
     function renderContent() {
+      const L = t();
       renderCatTabs();
       const items = filterItems(false);
       renderKpis(items.length);
 
-      let scopeLabel = "全部日期";
+      let scopeLabel = L.scopeAll;
       if (state.view === "daily" && state.date) scopeLabel = state.date;
-      else if (state.view === "weekly") scopeLabel = "近 7 天";
-      else if (state.view === "monthly") scopeLabel = "近 30 天";
+      else if (state.view === "weekly") scopeLabel = L.scopeWeek;
+      else if (state.view === "monthly") scopeLabel = L.scopeMonth;
 
       document.getElementById("statusText").textContent =
-        `当前显示 ${items.length} 条情报 · 范围：${scopeLabel}${state.highOnly ? " · 仅看重要" : ""}`;
+        L.statusLeft(items.length, scopeLabel, state.highOnly);
 
       const area = document.getElementById("contentArea");
       if (!items.length) {
-        area.innerHTML = `
-          <div class="empty-main">
-            当前筛选下暂无情报记录（可切换「查看全部日期」或重置筛选条件）。
-          </div>
-        `;
+        area.innerHTML = `<div class="empty-main">${escapeHtml(L.emptyMain)}</div>`;
         return;
       }
 
@@ -1034,38 +1267,46 @@
 
         if (state.category === "all" && secItems.length === 0) return "";
 
+        const secText = sec[state.lang];
         const cardsHtml = secItems.length
           ? `<div class="grid">${secItems.map(it => {
-              const nameParts = splitBilingualName(it.game);
+              const gDisp = getDisplayGame(it);
               const sources = getItemSources(it);
-              const linksHtml = sources.map(s => `
-                <a class="source-link" href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer">
-                  ${escapeHtml(s.name || "原文")} ↗
-                </a>
-              `).join("");
+              const linksHtml = sources.map(s => {
+                let sName = s.name || L.sourceFallback;
+                if (state.lang === "en" && isChineseSource(s) && !sName.includes("(CN)")) {
+                  sName = `${sName} (CN)`;
+                }
+                return `
+                  <a class="source-link" href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer">
+                    ${escapeHtml(sName)} ↗
+                  </a>
+                `;
+              }).join("");
               const priorityBadge = it.priority === "high"
-                ? `<span class="badge-priority">重要</span>`
+                ? `<span class="badge-priority">${escapeHtml(L.badgePriority)}</span>`
                 : "";
               const updateBadge = it.is_update
-                ? `<span class="badge-update">↗ 新进展</span>`
+                ? `<span class="badge-update">${escapeHtml(L.badgeUpdate)}</span>`
                 : "";
+              const cardTitle = (state.lang === "en" && it.title_en) ? it.title_en : (it.title || "");
 
               return `
                 <article class="card" data-cat="${escapeHtml(sec.key)}">
                   <div class="card-meta-top">
                     <div class="game-identity">
-                      <span class="game-cn">${escapeHtml(nameParts.cn)}</span>
-                      ${nameParts.en ? `<span class="game-en">${escapeHtml(nameParts.en)}</span>` : ""}
+                      <span class="game-cn">${escapeHtml(gDisp.main)}</span>
+                      ${gDisp.sub ? `<span class="game-en">${escapeHtml(gDisp.sub)}</span>` : ""}
                     </div>
                     <div class="meta-badges">
                       ${priorityBadge}
                       ${updateBadge}
-                      <span class="badge-region">${escapeHtml(it.region || "全球")}</span>
+                      <span class="badge-region">${escapeHtml(getDisplayRegion(it))}</span>
                     </div>
                   </div>
-                  <h3 class="card-title">${escapeHtml(it.title || "")}</h3>
+                  <h3 class="card-title">${escapeHtml(cardTitle)}</h3>
                   <div class="card-body">
-                    ${renderSummaryBlocks(it.summary)}
+                    ${renderSummaryBlocks(it)}
                   </div>
                   <div class="card-footer">
                     <div class="source-list">${linksHtml}</div>
@@ -1074,17 +1315,17 @@
                 </article>
               `;
             }).join("")}</div>`
-          : `<div class="empty-strip">该板块在当前筛选下暂无条目。</div>`;
+          : `<div class="empty-strip">${escapeHtml(L.emptySection)}</div>`;
 
         return `
           <section class="section" data-cat="${escapeHtml(sec.key)}">
             <div class="section-header">
               <div class="section-title-wrap">
                 <span class="section-bar"></span>
-                <h2 class="section-title">${sec.title}</h2>
-                <span class="section-desc">${sec.desc}</span>
+                <h2 class="section-title">${escapeHtml(secText.title)}</h2>
+                <span class="section-desc">${escapeHtml(secText.desc)}</span>
               </div>
-              <span class="section-count">${secItems.length} 条</span>
+              <span class="section-count">${escapeHtml(L.countSuffix(secItems.length))}</span>
             </div>
             ${cardsHtml}
           </section>
@@ -1092,7 +1333,27 @@
       }).join("");
     }
 
+    function setLanguage(newLang) {
+      if (newLang !== "zh" && newLang !== "en") return;
+      state.lang = newLang;
+      localStorage.setItem("sgg_lang", newLang);
+      try {
+        const url = new URL(window.location.href);
+        url.searchParams.set("lang", newLang);
+        window.history.replaceState({}, "", url.toString());
+      } catch (e) {}
+      applyStaticI18n();
+      renderWatchlist();
+      renderDateStrip();
+      renderGameFilter();
+      renderContent();
+    }
+
     function bindEvents() {
+      document.querySelectorAll(".lang-btn").forEach(btn => {
+        btn.addEventListener("click", () => setLanguage(btn.dataset.lang));
+      });
+
       document.querySelectorAll(".view-btn").forEach(btn => {
         btn.addEventListener("click", () => {
           document.querySelectorAll(".view-btn").forEach(b => b.classList.remove("active"));
@@ -1129,7 +1390,7 @@
         const btn = e.target.closest(".game-pill");
         if (!btn) return;
         state.game = btn.dataset.game;
-        if (state.game !== "全部") {
+        if (state.game !== "ALL") {
           state.date = null;
           renderDateStrip();
         }
@@ -1162,7 +1423,7 @@
       document.getElementById("resetBtn").addEventListener("click", () => {
         state.date = latestDate;
         state.category = "all";
-        state.game = "全部";
+        state.game = "ALL";
         state.highOnly = false;
         state.keyword = "";
         document.getElementById("searchInput").value = "";
@@ -1174,38 +1435,26 @@
     }
 
     async function init() {
+      applyStaticI18n();
       try {
         const resp = await fetch("briefings.json?t=" + Date.now());
         const data = await resp.json();
         allItems = Array.isArray(data.items) ? data.items : [];
+        rawWatchlist = Array.isArray(data.watchlist) ? data.watchlist : [];
+        updatedAtStr = data.updated_at || "-";
 
         const dates = allItems.map(i => i.date).filter(Boolean).sort().reverse();
         latestDate = dates[0] || null;
         state.date = latestDate;
 
-        document.getElementById("subtitle").textContent =
-          `最后更新：${data.updated_at || "-"} · 聚焦射击手游与头部二游 · 14 天跨天去重`;
-
-        if (Array.isArray(data.watchlist) && data.watchlist.length > 0) {
-          const bar = document.getElementById("watchlistBar");
-          bar.style.display = "flex";
-          document.getElementById("watchlistChips").innerHTML = data.watchlist.map(w => {
-            const p = splitBilingualName(w);
-            return `
-              <button class="watch-chip" type="button" data-kw="${escapeHtml(p.cn)}">
-                <strong>${escapeHtml(p.cn)}</strong>
-                ${p.en ? `<span>${escapeHtml(p.en)}</span>` : ""}
-              </button>
-            `;
-          }).join("");
-        }
-
+        applyStaticI18n();
+        renderWatchlist();
         renderDateStrip();
         renderGameFilter();
         bindEvents();
         renderContent();
       } catch (err) {
-        document.getElementById("subtitle").textContent = "数据加载失败，请稍后刷新重试。";
+        document.getElementById("subtitle").textContent = t().loadErr;
         console.error(err);
       }
     }
