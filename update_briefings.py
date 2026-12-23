@@ -13,16 +13,28 @@ TODAY = NOW_CST.strftime("%Y-%m-%d")
 
 FILE_PATH = "briefings.json"
 WATCHLIST_PATH = "watchlist.json"
-WATCHLIST_TTL_DAYS = 10   # 追踪词保留缩短为 10 天，加速轮换旧展会热游
-HISTORY_DEDUP_DAYS = 14   # 跨天去重记忆窗口（14 天内不重复发同一事件）
+WATCHLIST_TTL_DAYS = 10
+HISTORY_DEDUP_DAYS = 14
 
-FIXED_GAMES = [
-    "异环", "ANANTA", "绝区零", "鸣潮", "原神", "崩坏：星穹铁道",
-    "胜利女神：妮姬", "明日方舟：终末地", "恋与深空", "无限暖暖",
-    "蓝色星原：旅谣", "蔚蓝档案", "重返未来：1999"
+SHOOTER_MOBILE_GAMES = [
+    "PUBG Mobile", "Free Fire", "使命召唤手游", "三角洲行动",
+    "暗区突围", "无畏契约手游", "和平精英"
 ]
 
-GENERIC_NAMES = {"行业动态", "全球市场", "中东市场", "游戏行业", "新游动态", "未知", ""}
+ACG_CORE_GAMES = [
+    "原神", "崩坏：星穹铁道", "绝区零", "鸣潮", "胜利女神：妮姬",
+    "恋与深空", "无限大", "异环", "明日方舟：终末地"
+]
+
+VALID_CATEGORIES = {
+    "shooter_mobile",
+    "acg_core",
+    "breaking_radar",
+    "mena_market",
+    "global_market",
+}
+
+GENERIC_NAMES = {"行业动态", "全球市场", "中东市场", "游戏行业", "新游动态", "射击手游", "未知", ""}
 
 STOP_WORDS = {
     "the", "and", "for", "with", "new", "game", "games", "trailer", "news",
@@ -34,95 +46,78 @@ STOP_WORDS = {
 }
 
 BASE_QUERIES = [
-    # 1. 全球突发重磅（仅搜近 24 小时新闻，移除写死的 TGA 词）
+    # 1. 射击手游（海外英文近 24 小时新闻）
     {
-        "category_hint": "breaking_radar",
+        "category_hint": "shooter_mobile",
         "topic": "news",
         "time_range": "day",
         "max_age_days": 2,
-        "query": "new game announced reveal trailer world premiere AAA RPG anime showcase",
+        "query": '"PUBG Mobile" OR "Free Fire" OR "Call of Duty Mobile" OR "Delta Force Mobile" OR "Arena Breakout" OR "Valorant Mobile" update tournament collaboration revenue',
         "max_results": 8,
     },
+    # 2. 射击手游（中文市场/流水/出海/联动）
     {
-        "category_hint": "breaking_radar",
-        "topic": "news",
-        "time_range": "day",
-        "max_age_days": 2,
-        "query": "action RPG open world anime JRPG reveal trailer delay demo release date",
-        "include_domains": ["gematsu.com", "ign.com", "gamespot.com", "videogameschronicle.com", "automaton-media.com"],
-        "max_results": 8,
-    },
-    # 2. 中文深度文化与测评（触乐 / 机核 / 游研社）
-    {
-        "category_hint": "breaking_radar",
-        "topic": "general",
-        "time_range": "week",
-        "max_age_days": 5,
-        "query": "新游 测评 试玩 访谈 行业观察 二次元 3A 游戏",
-        "include_domains": ["chuapp.com", "gcores.com", "yystv.cn"],
-        "max_results": 6,
-    },
-    # 3. 商业数据与榜单异动（七麦 / 点点 / Sensor Tower / AppMagic）
-    {
-        "category_hint": "global_market",
-        "topic": "general",
-        "time_range": "week",
-        "max_age_days": 5,
-        "query": "七麦数据 OR 点点数据 OR Sensor Tower OR AppMagic 二次元 手游 流水 创新高 畅销榜 收入",
-        "max_results": 6,
-    },
-    # 4. 国内产业媒体与深度复盘
-    {
-        "category_hint": "global_market",
-        "topic": "general",
-        "time_range": "week",
-        "max_age_days": 5,
-        "query": "游戏 复盘 商业化 出海 二次元 竞核 罗斯基 手游矩阵 水母花生 游戏葡萄",
-        "max_results": 6,
-    },
-    # 5. 重点二游版本福利与归因（中文）
-    {
-        "category_hint": "game_update",
+        "category_hint": "shooter_mobile",
         "topic": "general",
         "time_range": "week",
         "max_age_days": 4,
-        "query": "妮姬 鸣潮 原神 星穹铁道 绝区零 恋与深空 无限暖暖 版本 更新 福利 送立绘 卡池 流水",
+        "query": "PUBG Mobile OR Free Fire OR 使命召唤手游 OR 三角洲行动 OR 暗区突围 OR 无畏契约手游 OR 和平精英 流水 联动 电竞 市场 活跃 出海",
         "max_results": 8,
     },
-    # 6. 重点二游海外英文新闻（近 24 小时）
+    # 3. 射击手游中东专项（英阿双语）
     {
-        "category_hint": "game_update",
-        "topic": "news",
-        "time_range": "day",
-        "max_age_days": 2,
-        "query": "Genshin Honkai Wuthering Waves Zenless NIKKE Love and Deepspace Infinity Nikki Arknights Endfield",
-        "max_results": 8,
+        "category_hint": "shooter_mobile",
+        "topic": "general",
+        "time_range": "week",
+        "max_age_days": 5,
+        "query": '("PUBG Mobile" OR "Free Fire" OR "ببجي موبايل" OR "فري فاير" OR "Delta Force") (Saudi OR UAE OR MENA OR السعودية OR بطولة OR تعاون OR event)',
+        "max_results": 6,
     },
-    # 7. 即将上线二次元新游
+    # 4. 头部二游（中文核心动态、流水与大节点）
     {
-        "category_hint": "upcoming_acg",
+        "category_hint": "acg_core",
         "topic": "general",
         "time_range": "week",
         "max_age_days": 4,
-        "query": "异环 ANANTA 蓝色星原 明日方舟终末地 二重螺旋 新游 测试 定档 预约 anime gacha RPG release",
+        "query": "原神 星穹铁道 绝区零 鸣潮 妮姬 恋与深空 无限大 异环 终末地 版本 流水 畅销榜 福利 联动 定档 测试",
+        "max_results": 8,
+    },
+    # 5. 头部二游（海外英文近 24 小时新闻）
+    {
+        "category_hint": "acg_core",
+        "topic": "news",
+        "time_range": "day",
+        "max_age_days": 2,
+        "query": '"Genshin Impact" OR "Honkai Star Rail" OR "Zenless Zone Zero" OR "Wuthering Waves" OR NIKKE OR "Love and Deepspace" OR ANANTA OR "Neverness to Everness" OR Endfield',
+        "max_results": 8,
+    },
+    # 6. 前沿重磅（只捞全行业级爆款/大厂动作，屏蔽小众和玩法细枝末节）
+    {
+        "category_hint": "breaking_radar",
+        "topic": "news",
+        "time_range": "day",
+        "max_age_days": 2,
+        "query": "record breaking game launch viral hit AAA studio acquisition shutdown major announcement",
+        "include_domains": ["gematsu.com", "ign.com", "gamespot.com", "videogameschronicle.com", "pocketgamer.biz"],
         "max_results": 6,
     },
-    # 8. 全球 KOL 联动与中东 GCC 市场
+    # 7. 行业商业大盘与榜单（七麦 / 点点 / Sensor Tower / AppMagic / 行业媒体）
     {
         "category_hint": "global_market",
         "topic": "general",
         "time_range": "week",
         "max_age_days": 5,
-        "query": "anime gacha game collaboration VTuber influencer pop-up store event",
-        "max_results": 5,
+        "query": '七麦数据 OR 点点数据 OR "Sensor Tower" OR AppMagic OR 游戏葡萄 OR 竞核 手游 流水 畅销榜 出海 射击 二次元',
+        "max_results": 7,
     },
+    # 8. 中东与出海（GCC 政策、电竞赛事、阿语本地化、网红营销）
     {
         "category_hint": "mena_market",
         "topic": "general",
         "time_range": "week",
         "max_age_days": 5,
-        "query": "Saudi Arabia UAE MENA anime game gacha gaming event esports localization",
-        "max_results": 5,
+        "query": "Saudi Arabia UAE MENA gaming esports mobile game localization influencer marketing Riyadh",
+        "max_results": 6,
     },
 ]
 
@@ -213,7 +208,6 @@ def clean_markdown_noise(text: str) -> str:
         return ""
     s = str(text).strip()
     s = s.replace("**", "")
-    # 去除单个包裹的斜体星号，保留内容
     s = re.sub(r"\*([^*\n]+)\*", r"\1", s)
     return s
 
@@ -265,24 +259,18 @@ def find_cross_day_duplicate(item: dict, recent_items: list):
     item_keys = get_game_keys(item.get("game", ""))
     item_title_tokens = extract_tokens(item.get("title", ""))
     item_full_tokens = extract_tokens(f"{item.get('title', '')} {item.get('summary', '')}")
-    item_mentions_tga = "tga" in item_full_tokens or "the game awards" in (item.get("summary", "").lower() + item.get("title", "").lower())
     is_declared_update = bool(item.get("is_update", False))
 
     for ex in recent_items:
         ex_keys = get_game_keys(ex.get("game", ""))
         ex_title_tokens = extract_tokens(ex.get("title", ""))
         ex_full_tokens = extract_tokens(f"{ex.get('title', '')} {ex.get('summary', '')}")
-        ex_mentions_tga = "tga" in ex_full_tokens or "the game awards" in (ex.get("summary", "").lower() + ex.get("title", "").lower())
 
         t_ov = overlap_ratio(item_title_tokens, ex_title_tokens)
         f_ov = overlap_ratio(item_full_tokens, ex_full_tokens)
 
         same_game = bool(item_keys and ex_keys and (item_keys & ex_keys))
         if same_game:
-            # 同一款游戏若都在聊 TGA，直接视为重复炒冷饭
-            if item_mentions_tga and ex_mentions_tga:
-                return ex
-            # 模型明确标记了“新进展”，提高拦截阈值仅防完全相同的标题复读
             if is_declared_update:
                 if t_ov >= 0.50:
                     return ex
@@ -290,7 +278,6 @@ def find_cross_day_duplicate(item: dict, recent_items: list):
                 if t_ov >= 0.32 or f_ov >= 0.38:
                     return ex
         else:
-            # 不同游戏标签但标题几乎一模一样（如媒体报道同一大事件）
             if t_ov >= 0.58:
                 return ex
     return None
@@ -322,6 +309,8 @@ def merge_same_game_items(items: list) -> list:
                 if s["url"] not in existing_urls and len(matched["sources"]) < 3:
                     matched["sources"].append(s)
                     existing_urls.add(s["url"])
+            if item.get("priority") == "high":
+                matched["priority"] = "high"
             if "洞察" in item.get("summary", "") and "洞察" not in matched.get("summary", ""):
                 matched["summary"] = item["summary"]
                 matched["title"] = item["title"]
@@ -333,21 +322,21 @@ def merge_same_game_items(items: list) -> list:
 def search_tavily(api_key: str, watchlist: list):
     queries = list(BASE_QUERIES)
     if watchlist:
-        topics = [x["topic"] for x in watchlist[:4]]
+        topics = [x["topic"] for x in watchlist[:3]]
         queries.append({
             "category_hint": "breaking_radar",
             "topic": "news",
             "time_range": "day",
             "max_age_days": 2,
-            "query": " ".join(topics) + " new update announcement",
-            "max_results": 5,
+            "query": " ".join(topics) + " release launch sales news",
+            "max_results": 4,
         })
 
     all_results = []
     seen_urls = set()
     dropped_stale = 0
 
-    for q_cfg in queries:
+    for idx, q_cfg in enumerate(queries, start=1):
         payload = {
             "api_key": api_key,
             "query": q_cfg["query"],
@@ -359,8 +348,13 @@ def search_tavily(api_key: str, watchlist: list):
         if q_cfg.get("include_domains"):
             payload["include_domains"] = q_cfg["include_domains"]
 
-        resp = requests.post("https://api.tavily.com/search", json=payload, timeout=30)
-        resp.raise_for_status()
+        try:
+            resp = requests.post("https://api.tavily.com/search", json=payload, timeout=30)
+            resp.raise_for_status()
+        except Exception as e:
+            print(f"第 {idx} 组查询失败（已跳过）：{e}")
+            continue
+
         max_age = q_cfg.get("max_age_days", 4)
         for r in resp.json().get("results", []):
             url = (r.get("url") or "").strip()
@@ -417,7 +411,7 @@ def main():
         return
 
     prompt = f"""
-今天是 {TODAY}。
+今天是 {TODAY}。你在为「SGG游戏情报站」筛选每日决策简报，读者包含**不天天玩游戏的业务负责人与中东/海外发行及营销团队**。
 
 【近 {HISTORY_DEDUP_DAYS} 天已发布的历史情报清单（严禁重复！）】：
 {json.dumps(history_brief, ensure_ascii=False)}
@@ -425,38 +419,44 @@ def main():
 【本次抓取到的原始资讯候选（JSON）】：
 {json.dumps(raw_results, ensure_ascii=False)}
 
-请你作为资深游戏行业战略分析师，严格过滤旧闻与重复内容，从中筛选出 **0 到 12 条真正新鲜、有增量价值** 的资讯，返回纯 JSON 对象。
+请严格筛选出 **0 到 10 条**真正有商业或市场价值的新鲜资讯（宁缺毋滥，没有大新闻允许少于 6 条），返回纯 JSON 对象。
 
 严格遵守以下规则：
-1. 【最高优先级 — 严禁重复炒冷饭！】：
-   - 凡是与上面历史清单报道的是**同一事件、同一支预告片、同一场发布会（例如 TGA 2026 的首曝/定档/配置需求/盘点汇总）**，哪怕换了一家媒体或发表日期更晚，**一律直接丢弃，严禁再次入选！**
-   - 只有当某游戏出现了**明确的新进展**（如：发布了新的实机/新版本上线、公布新营收里程碑、突然宣布延期、新开测试或新联动），才允许再次收录，并把该条目的 `"is_update"` 设为 `true`，在摘要开头写清相对于此前的新变化。
-   - 宁缺毋滥：若某板块今天没有新鲜事，允许 0 条，绝不强行凑数。
-2. 【同游戏合并】：同一天多篇报道同一款游戏的新鲜事件，合并为 1 条，最多 3 个来源放入 `sources`。
-3. category 仅限以下 5 个值：
-   - "breaking_radar"：全球前沿重磅新游动态、重大投融资/战略事件、以及触乐/机核/游研社/游戏葡萄等最新深度观察与测评（严格排除休闲小游戏、打折促销水文）。
-   - "game_update"：13 款重点二游最新更新与商业里程碑（{"、".join(FIXED_GAMES)}）。
-   - "upcoming_acg"：即将上线的中重度二次元新游新定档/新测试/预约突破。
-   - "global_market"：七麦/点点/Sensor Tower/AppMagic 榜单异动、出海复盘、KOL/VTuber 合作与跨界联动。
-   - "mena_market"：中东 GCC（沙特/阿联酋）及阿语市场动态、本地化与线下活动。
-4. 【强制中英双语】：13 款重点二游用标准中文名；其他海外游戏或厂商写 `中文名（English Name）`。
-5. 【事实 + 归因洞察】：
-   - summary 采用纯文本两段式（**严禁使用 `*` 或 `**` 等 Markdown 符号**）：`具体核心事实（涉及流水/热度变化须结合版本更新、福利送礼或卡池节奏归因）。💡 洞察：一句话点破商业价值、竞争冲击或大厂意图。`
-6. 所有 url 必须原封不动使用原始列表中的 url，严禁编造或修改。
-7. 自学习追踪池（new_watchlist_topics）：仅从本次**新出现的** breaking_radar 中提取 0 到 2 个值得长期跟进的高规格新游（需含 `en` 与 `cn`）。
+1. 【必须“说人话” — 解决看不懂、懒得看】：
+   - **直接丢弃**：纯武器系统/数值平衡补丁、单机玩法细节拆解、小众独立游戏首曝、角色小立绘爆料、社区小吵架、纯 PC/主机端游射击（如 CS2、PC 端 Valorant、彩虹六号、守望先锋等无手游关联新闻）。
+   - **标题**：用 1 句大白话直接说清结果或核心动作（建议 16～30 字），禁止圈内黑话和冗长副标题。
+   - **正文 summary**：严格用纯文本两段式（**严禁 `*` 或 `**` 等 Markdown 符号**）：
+     `用 1～2 句大白话讲清关键事实、数据、时间节点或玩法变化。💡 洞察：用 1 句大白话说明对市场竞争、变现或中东/海外营销有什么实际影响。`
+2. 【严禁重复炒冷饭】：
+   - 与近 {HISTORY_DEDUP_DAYS} 天历史清单报道同一事件/同一支预告片的，哪怕换了媒体或日期更新，**一律丢弃**。
+   - 只有出现明确新进展（新流水峰值、新定档、重大延期、新大型联动）才可收录，并将 `is_update` 设为 `true`。
+3. 【板块分类 category 仅限以下 5 个值】：
+   - `"shooter_mobile"`：**射击手游**（重点：{"、".join(SHOOTER_MOBILE_GAMES)}，及其他爆款射击手游的重大版本/新模式、流水活跃、电竞大赛、KOL 商单与中东本地动作；**不收纯 PC/主机端游射击**）。
+   - `"acg_core"`：**头部二游**（仅限重点追踪名单：{"、".join(ACG_CORE_GAMES)} 的大版本流水峰值、重大福利/争议、重磅联动、定档与测试节点）。
+   - `"breaking_radar"`：**前沿重磅**（只留全行业刷屏级的现象爆款、头部大厂关停/并购/战略转向，严控质量，当天没有可 0 条）。
+   - `"mena_market"`：**中东与出海**（沙特/阿联酋 GCC 重大展会、电竞政策、实质阿语本地化案例与当地头部网红动作）。
+   - `"global_market"`：**行业大盘**（七麦/点点/Sensor Tower/AppMagic 榜单收入报告、出海商业化复盘、头部大盘趋势）。
+4. 【重要性标记 priority】：
+   - `"high"`：流水大幅异动、重大定档/上线、重磅 IP 联动、大厂战略事件、中东重大落地（标为「重要」）。
+   - `"normal"`：常规值得关注的节点动态（标为「关注」）。
+5. 【游戏名规范】：
+   - 射击手游和 9 款头部二游优先使用标准名称（如 `PUBG Mobile`、`Free Fire`、`使命召唤手游`、`三角洲行动`、`暗区突围`、`无畏契约手游`、`和平精英`、`无限大`、`异环`、`明日方舟：终末地` 等）；其他海外游戏写 `中文名（English Name）`。
+6. 所有 url 必须原封不动使用原始列表中的 url，严禁编造或修改；同天同游戏多篇报道合并为 1 条放入 `sources`（最多 3 个）。
+7. `new_watchlist_topics`：仅从本次新出现的爆款大作中提取 0～1 个值得追踪的对象（含 `en` 与 `cn`），没有则输出空数组 `[]`。
 
-只输出合法的纯 JSON 对象，格式如下：
+只输出合法纯 JSON 对象，格式如下：
 {{
   "items": [
     {{
       "id": "简短英文标识-{TODAY}",
       "date": "{TODAY}",
-      "category": "breaking_radar",
-      "region": "全球 / 中国 / 日韩 / 欧美 / 沙特与阿联酋",
-      "game": "游戏中文名（English Name）",
+      "category": "shooter_mobile",
+      "priority": "high",
+      "region": "全球 / 中国 / 中东 / 东南亚 / 欧美 / 日韩",
+      "game": "PUBG Mobile",
       "is_update": false,
-      "title": "一句话中文具体事实标题",
-      "summary": "具体核心事实与归因。💡 洞察：一句话点破商业价值或行业趋势。",
+      "title": "一句大白话结论标题",
+      "summary": "一句大白话核心事实与关键数据。💡 洞察：一句大白话点明商业或中东市场价值。",
       "url": "主来源 https:// 链接",
       "source_name": "主来源媒体名",
       "sources": [
@@ -464,9 +464,7 @@ def main():
       ]
     }}
   ],
-  "new_watchlist_topics": [
-    {{"en": "Game English Name", "cn": "游戏中文名"}}
-  ]
+  "new_watchlist_topics": []
 }}
 """
 
@@ -474,7 +472,7 @@ def main():
     response = client.chat.completions.create(
         model="deepseek-chat",
         messages=[
-            {"role": "system", "content": "你是一个极度注重信息增量和时效性的全球游戏行业战略分析师。你宁可少输出也不重复报道前几天已经发过的旧闻，严禁在文本里使用 * 或 ** 等 Markdown 符号，所有海外游戏必配中文译名，只输出合法 JSON 对象。"},
+            {"role": "system", "content": "你是擅长把复杂游戏行业新闻翻译成大白话的商业情报主编。你严格排除纯端游射击、小众玩法细节和旧闻复读，只输出简洁易懂、有商业价值的合法 JSON 对象，严禁使用 * 或 ** 等 Markdown 符号。"},
             {"role": "user", "content": prompt},
         ],
         temperature=0.2,
@@ -484,7 +482,7 @@ def main():
     new_items = parsed.get("items", [])
     new_topics = parsed.get("new_watchlist_topics", [])
 
-    # 更新追踪池（最多 8 个）
+    # 更新追踪池（最多 6 个，保持精简）
     existing_topics_lower = {x["topic"].lower() for x in watchlist}
     for t in new_topics:
         if isinstance(t, dict) and t.get("en"):
@@ -500,7 +498,7 @@ def main():
             watchlist.insert(0, {"topic": clean_en, "cn": clean_cn, "added_at": TODAY})
             existing_topics_lower.add(clean_en.lower())
 
-    watchlist = watchlist[:8]
+    watchlist = watchlist[:6]
     save_watchlist(watchlist)
 
     seen_urls = set()
@@ -510,9 +508,14 @@ def main():
 
     added = 0
     blocked_dups = 0
-    for item in new_items:
+    for item in new_items[:10]:
         if not isinstance(item, dict) or not item.get("title"):
             continue
+        cat = item.get("category")
+        if cat not in VALID_CATEGORIES:
+            cat = "global_market"
+        item["category"] = cat
+        item["priority"] = "high" if item.get("priority") == "high" else "normal"
         item["title"] = clean_markdown_noise(item.get("title", ""))
         item["summary"] = clean_markdown_noise(item.get("summary", ""))
         item["is_update"] = bool(item.get("is_update", False))
@@ -529,7 +532,6 @@ def main():
         if not clean_srcs:
             continue
 
-        # 全部链接均已在库中 -> 跳过
         fresh_srcs = [s for s in clean_srcs if s["url"] not in seen_urls]
         if not fresh_srcs:
             blocked_dups += 1
@@ -539,7 +541,6 @@ def main():
         item["url"] = item["sources"][0]["url"]
         item["source_name"] = item["sources"][0]["name"]
 
-        # 跨天相似度去重：若撞车近 14 天已有事件，只补外链到原卡片，不发新卡片
         dup_target = find_cross_day_duplicate(item, recent_items)
         if dup_target is not None:
             target_srcs = normalize_sources(dup_target)
