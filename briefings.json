@@ -2,6 +2,71 @@
   "updated_at": "2026-12-23",
   "items": [
     {
+      "id": "china-esports-overseas-2026-12-23",
+      "date": "2026-12-23",
+      "category": "global_market",
+      "priority": "normal",
+      "region": "中国",
+      "game": "中国电竞产业（China Esports Industry）",
+      "is_update": false,
+      "title": "中国电竞年收入约300亿元，出海观赛峰值568万人创新高",
+      "summary": "《2026年中国电子竞技产业报告》显示，中国电竞产业实际销售收入约300.61亿元，用户规模超4.96亿；海外赛事热度最高的全赛程累计观看约1.24亿小时，单场观赛峰值约568万人，创历史新高。💡 洞察：中国电竞出海正从“参赛拿成绩”转向“运营海外观众”，观赛数据已成为可量化的营销资产，适合与中东本地赛事和平台合作放大。",
+      "url": "https://news.supwil.com/news/gaming/2026-12-16",
+      "source_name": "Swil-News",
+      "sources": [
+        {
+          "name": "Swil-News",
+          "url": "https://news.supwil.com/news/gaming/2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "saudi-baloot-localization-2026-12-23",
+      "date": "2026-12-23",
+      "category": "mena_market",
+      "priority": "normal",
+      "region": "中东",
+      "game": "沙特本地化游戏（Saudi Localized Games）",
+      "is_update": false,
+      "title": "华为AppGallery在沙特办Baloot纸牌赛，四周吸引3800多名玩家",
+      "summary": "华为AppGallery支持的Tarbi3ah Challenge Baloot锦标赛2026年在沙特举办，四周线上预选吸引超过3800名玩家，决赛在利雅得举行；华为方面引用Niko Partners调研称，沙特、阿联酋、埃及玩家更看重文化相关性和宗教价值尊重，而非单纯文本翻译。💡 洞察：中东本地化不能只做阿语翻译，把当地社交玩法（如Baloot）做成赛事和活动，是渠道方低成本拉新和建立品牌好感的路子。",
+      "url": "https://arabhardware.net/en/news/huawei-saudi-gaming-community-2026",
+      "source_name": "ArabHardware",
+      "sources": [
+        {
+          "name": "ArabHardware",
+          "url": "https://arabhardware.net/en/news/huawei-saudi-gaming-community-2026"
+        }
+      ]
+    },
+    {
+      "id": "pubg-mobile-pmgc-2026-12-23",
+      "date": "2026-12-23",
+      "category": "shooter_mobile",
+      "priority": "high",
+      "region": "全球",
+      "game": "PUBG Mobile",
+      "is_update": false,
+      "title": "PUBG Mobile 2026全球总决赛在伊斯坦布尔收官，三天到场超3.18万人",
+      "summary": "PUBG Mobile 2026全球总决赛（PMGC）在伊斯坦布尔落幕，三天累计到场观众超过3.18万人，韩国Dplus KIA夺冠；赛事与PC端PGC合并为PUBG UNITED，总奖金池450万美元，IVE、OneRepublic等艺人登台演出。💡 洞察：射击手游电竞正在从“比赛”升级为“城市级娱乐事件”，中东和土耳其这类高热度市场适合用音乐+线下活动拉新和做品牌曝光。",
+      "url": "https://www.mynewsdesk.com/uk/swipe-right/pressreleases/pubg-mobile-reveals-its-plans-for-2027-as-dplus-kia-wins-the-2026-pubg-mobile-global-championship-3488792",
+      "source_name": "Swipe Right",
+      "sources": [
+        {
+          "name": "Swipe Right",
+          "url": "https://www.mynewsdesk.com/uk/swipe-right/pressreleases/pubg-mobile-reveals-its-plans-for-2027-as-dplus-kia-wins-the-2026-pubg-mobile-global-championship-3488792"
+        },
+        {
+          "name": "KRAFTON",
+          "url": "https://www.krafton.com/en/news/pubg-united-2026-in-istanbul-brings-in-record-high-attendance"
+        },
+        {
+          "name": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/general/articles/ive-onerepublic-pubg-united-advance-171101618.html"
+        }
+      ]
+    },
+    {
       "id": "drunken-goddess-reflux-2026-12-23",
       "date": "2026-12-23",
       "category": "breaking_radar",
@@ -59,33 +124,6 @@
         {
           "name": "富途牛牛",
           "url": "https://news.futunn.com/post/1007926598/gamma-data-in-2026-sales-revenue-from-the-overseas-market"
-        }
-      ]
-    },
-    {
-      "id": "honor-falcons-pubg-mobile-2026-12-23",
-      "date": "2026-12-23",
-      "category": "shooter_mobile",
-      "priority": "high",
-      "region": "中东",
-      "game": "PUBG Mobile",
-      "is_update": false,
-      "title": "荣耀联手沙特Team Falcons办PUBG Mobile挑战赛，利雅得线下决赛奖金2万沙特里亚尔",
-      "summary": "荣耀与沙特电竞俱乐部Team Falcons合作举办Honor Pro Challenge PUBG Mobile赛事，线上预选后16支队伍于12月24日在利雅得打线下决赛，奖金池2万沙特里亚尔，仅限沙特居民16岁以上参加。💡 洞察：手机品牌借本地头部电竞俱乐部做区域赛事，是中东市场低成本高曝光的营销模板，可复制到其他GCC国家。",
-      "url": "https://arabhardware.net/en/news/honor-falcons-pubg-mobile-tournament",
-      "source_name": "ArabHardware",
-      "sources": [
-        {
-          "name": "ArabHardware",
-          "url": "https://arabhardware.net/en/news/honor-falcons-pubg-mobile-tournament"
-        },
-        {
-          "name": "Mynewsdesk",
-          "url": "https://www.mynewsdesk.com/uk/swipe-right/pressreleases/pubg-mobile-reveals-its-plans-for-2027-as-dplus-kia-wins-the-2026-pubg-mobile-global-championship-3488792"
-        },
-        {
-          "name": "Hardcore Gamer",
-          "url": "https://hardcoregamer.com/pubg-mobile-championship-2026-grand-finals"
         }
       ]
     },
@@ -4826,11 +4864,11 @@
     }
   ],
   "watchlist": [
+    "怪物猎人：旅人 (Monster Hunter Outlanders)",
     "Drunken Goddess Reflux",
     "王国之心4 (Kingdom Hearts IV)",
     "红色沙漠 (Crimson Desert)",
     "弹丸论破 2x2 (Danganronpa 2x2)",
-    "怪物客栈 (Monsterest)",
-    "Myriasands"
+    "怪物客栈 (Monsterest)"
   ]
 }
