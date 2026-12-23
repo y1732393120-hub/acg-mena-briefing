@@ -2,6 +2,94 @@
   "updated_at": "2026-12-23",
   "items": [
     {
+      "id": "drunken-goddess-reflux-2026-12-23",
+      "date": "2026-12-23",
+      "category": "breaking_radar",
+      "priority": "normal",
+      "region": "全球",
+      "game": "Drunken Goddess Reflux",
+      "is_update": false,
+      "title": "《Drunken Goddess Reflux》上线两周销量破300万份，Steam同时在线超12.8万",
+      "summary": "俄罗斯轮盘喝酒游戏《Drunken Goddess Reflux》在Steam上线两周销量突破300万份，同时在线峰值超过12.8万人；开发商此前因担心AI克隆而取消试玩版。💡 洞察：小团队靠强话题玩法也能做出现象级爆款，但AI克隆风险已成发行方必须提前防范的新问题。",
+      "url": "https://www.pcgamer.com/games/strategy/after-cancelling-its-planned-demo-over-ai-cloning-fears-drunken-goddess-reflux-sells-more-than-3-million-copies-in-just-2-weeks/",
+      "source_name": "PC Gamer",
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/strategy/after-cancelling-its-planned-demo-over-ai-cloning-fears-drunken-goddess-reflux-sells-more-than-3-million-copies-in-just-2-weeks/"
+        }
+      ]
+    },
+    {
+      "id": "roblox-saudi-esports-2026-12-23",
+      "date": "2026-12-23",
+      "category": "mena_market",
+      "priority": "normal",
+      "region": "中东",
+      "game": "Roblox Rivals（Roblox Rivals）",
+      "is_update": true,
+      "title": "Roblox与沙特电竞基金会合作，Rivals入选2027电竞国家杯，沙特开发者收入增59%",
+      "summary": "Roblox与沙特电竞基金会达成战略合作，旗下射击游戏Rivals将进入2027年11月首届电竞国家杯，玩家可代表国家参赛；沙特Roblox开发者2025年收入同比增长59%，Roblox计划在利雅得设区域总部。💡 洞察：沙特用国家赛事和平台合作把UGC游戏纳入电竞体系，为海外平台和创作者进入中东提供政策入口。",
+      "url": "https://www.arabnews.com/e-sport/roblox-partners-with-esports-foundation-to-expand-competitive-gaming-3016818",
+      "source_name": "Arab News",
+      "sources": [
+        {
+          "name": "Arab News",
+          "url": "https://www.arabnews.com/e-sport/roblox-partners-with-esports-foundation-to-expand-competitive-gaming-3016818"
+        },
+        {
+          "name": "Saudi Press Agency",
+          "url": "https://www.spa.gov.sa/en/N2756453"
+        }
+      ]
+    },
+    {
+      "id": "china-acg-cross-platform-overseas-2026-12-23",
+      "date": "2026-12-23",
+      "category": "global_market",
+      "priority": "normal",
+      "region": "全球",
+      "game": "中国二次元游戏出海（China ACG Games Overseas）",
+      "is_update": false,
+      "title": "伽马数据：2026年中国自研游戏海外收入237.2亿美元，跨端二游贡献移动端流水68.1%",
+      "summary": "伽马数据显示2026年中国自研游戏海外销售收入达237.2亿美元，同比增长15.96%；出海移动游戏流水TOP100中，跨端二次元产品贡献了68.1%的移动端流水，《鸣潮》联动版本海外移动端月收入超3300万美元。💡 洞察：跨端发行已成二游出海标配，PC和主机端贡献海外收入大头，中东和欧美市场对多端产品接受度更高。",
+      "url": "https://news.futunn.com/post/1007926598/gamma-data-in-2026-sales-revenue-from-the-overseas-market",
+      "source_name": "富途牛牛",
+      "sources": [
+        {
+          "name": "富途牛牛",
+          "url": "https://news.futunn.com/post/1007926598/gamma-data-in-2026-sales-revenue-from-the-overseas-market"
+        }
+      ]
+    },
+    {
+      "id": "honor-falcons-pubg-mobile-2026-12-23",
+      "date": "2026-12-23",
+      "category": "shooter_mobile",
+      "priority": "high",
+      "region": "中东",
+      "game": "PUBG Mobile",
+      "is_update": false,
+      "title": "荣耀联手沙特Team Falcons办PUBG Mobile挑战赛，利雅得线下决赛奖金2万沙特里亚尔",
+      "summary": "荣耀与沙特电竞俱乐部Team Falcons合作举办Honor Pro Challenge PUBG Mobile赛事，线上预选后16支队伍于12月24日在利雅得打线下决赛，奖金池2万沙特里亚尔，仅限沙特居民16岁以上参加。💡 洞察：手机品牌借本地头部电竞俱乐部做区域赛事，是中东市场低成本高曝光的营销模板，可复制到其他GCC国家。",
+      "url": "https://arabhardware.net/en/news/honor-falcons-pubg-mobile-tournament",
+      "source_name": "ArabHardware",
+      "sources": [
+        {
+          "name": "ArabHardware",
+          "url": "https://arabhardware.net/en/news/honor-falcons-pubg-mobile-tournament"
+        },
+        {
+          "name": "Mynewsdesk",
+          "url": "https://www.mynewsdesk.com/uk/swipe-right/pressreleases/pubg-mobile-reveals-its-plans-for-2027-as-dplus-kia-wins-the-2026-pubg-mobile-global-championship-3488792"
+        },
+        {
+          "name": "Hardcore Gamer",
+          "url": "https://hardcoregamer.com/pubg-mobile-championship-2026-grand-finals"
+        }
+      ]
+    },
+    {
       "id": "wechat-minigame-iaa-guide-2026-12-23",
       "date": "2026-12-23",
       "category": "global_market",
@@ -1684,6 +1772,10 @@
         {
           "name": "Investing.com / 智通财经",
           "url": "https://hk.investing.com/news/stock-market-news/article-1803309"
+        },
+        {
+          "name": "知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2117384616621428997"
         }
       ]
     },
@@ -4734,13 +4826,11 @@
     }
   ],
   "watchlist": [
+    "Drunken Goddess Reflux",
     "王国之心4 (Kingdom Hearts IV)",
     "红色沙漠 (Crimson Desert)",
     "弹丸论破 2x2 (Danganronpa 2x2)",
     "怪物客栈 (Monsterest)",
-    "Myriasands",
-    "深渊传说：重制版 (Tales of the Abyss Reprise)",
-    "Fate/Extra Record",
-    "星布谷地 (Star Boulevard)"
+    "Myriasands"
   ]
 }
