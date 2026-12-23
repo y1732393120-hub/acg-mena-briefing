@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "items": [
+    {
+      "id": "platinumgames-project-gg-suspended-2026-12-24",
+      "date": "2026-12-24",
+      "category": "breaking_radar",
+      "priority": "normal",
+      "region": "日韩",
+      "region_en": "JP/KR",
+      "game": "白金工作室",
+      "game_en": "PlatinumGames",
+      "is_update": false,
+      "title": "白金工作室暂停Project G.G.开发，全面重构制作方式",
+      "title_en": "PlatinumGames suspends Project G.G. and rethinks how it makes games",
+      "summary": "白金工作室社长稻叶敦志确认，2020年公布、原由神谷英树执导的Project G.G.开发已暂停，原因是大型项目叠加多项新挑战导致基础脆弱，公司正全面重构游戏制作方式。💡 洞察：头部动作工作室收缩项目，反映行业高成本周期下对研发管线的重新校准。",
+      "summary_en": "PlatinumGames president Atsushi Inaba confirmed that Project G.G., announced in 2020 and originally directed by Hideki Kamiya, is on hold after multiple new challenges exposed a fragile foundation, prompting a broad rethink of how the studio makes games. 💡 Insight: A top action studio shelving a project reflects industry-wide recalibration of R&D pipelines amid rising costs.",
+      "url": "https://www.gematsu.com/2026/12/platinumgames-pauses-development-on-project-gg",
+      "source_name": "Gematsu",
+      "sources": [
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/platinumgames-pauses-development-on-project-gg"
+        }
+      ]
+    },
+    {
+      "id": "pubg-mobile-google-play-points-2026-12-24",
+      "date": "2026-12-24",
+      "category": "shooter_mobile",
+      "priority": "high",
+      "region": "全球",
+      "region_en": "Global",
+      "game": "PUBG Mobile",
+      "game_en": "PUBG Mobile",
+      "is_update": false,
+      "title": "PUBG Mobile联手谷歌Play送百万美元积分，推轻量版",
+      "title_en": "PUBG Mobile teams with Google Play on $1M points and a lightweight build",
+      "summary": "PUBG Mobile与Google Play达成合作，为2026全球总决赛造势，向玩家提供价值100万美元的Google Play积分，并同步推出对硬件要求更低的PUBG Mobile Flash轻量版。💡 洞察：轻量版加平台积分是低成本拉新与覆盖中低端机市场的组合拳，对中东、东南亚等安卓主导市场尤其关键。",
+      "summary_en": "PUBG Mobile partnered with Google Play to promote the 2026 Global Championship, offering $1 million worth of Google Play Points and launching PUBG Mobile Flash, a lighter build for lower-spec devices. 💡 Insight: A lightweight build plus platform rewards is a low-cost acquisition play for mid- and low-end Android markets, especially in MENA and SEA.",
+      "url": "https://insider-gaming.com/pubg-mobile-google-play-points",
+      "source_name": "Insider Gaming",
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/pubg-mobile-google-play-points"
+        },
+        {
+          "name": "Inven Global",
+          "url": "https://www.invenglobal.com/articles/30084/pubg-mobile-reveals-2027-plans-with-erangel-regen-and-godzilla-x-kong-collaboration"
+        },
+        {
+          "name": "Yahoo Tech",
+          "url": "https://tech.yahoo.com/gaming/articles/pubg-mobile-battle-royale-regeneration-132525174.html"
+        }
+      ]
+    },
     {
       "id": "pubg-mobile-honor-falcons-saudi-2026-12-23",
       "date": "2026-12-23",
@@ -137,6 +191,10 @@
         {
           "name": "YouTube",
           "url": "https://www.youtube.com/watch?v=nxfP7w7aRzs"
+        },
+        {
+          "name": "Game Mobile Index",
+          "url": "https://gamemobileindex.com/zh-hans/insights/2026-12-22/report/cn"
         }
       ]
     },
