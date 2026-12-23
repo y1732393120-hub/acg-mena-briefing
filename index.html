@@ -25,12 +25,12 @@
       --radius-sm: 8px;
     }
 
-    /* 板块低饱和矿物语义色 */
+    /* 五大板块低饱和矿物语义色 */
+    [data-cat="shooter_mobile"] { --c: #1e4d7b; --c-soft: #edf3f8; --c-border: #c4d7e8; }
+    [data-cat="acg_core"]       { --c: #0f5c4d; --c-soft: #edf4f2; --c-border: #c7dfd8; }
     [data-cat="breaking_radar"] { --c: #b8422b; --c-soft: #fbf1ee; --c-border: #ecd1c9; }
-    [data-cat="game_update"]    { --c: #0f5c4d; --c-soft: #edf4f2; --c-border: #c7dfd8; }
-    [data-cat="upcoming_acg"]   { --c: #5b528c; --c-soft: #f2f1f7; --c-border: #d6d2e7; }
-    [data-cat="global_market"]  { --c: #255e82; --c-soft: #eef4f8; --c-border: #c6d9e5; }
     [data-cat="mena_market"]    { --c: #9a631a; --c-soft: #faf3e8; --c-border: #ead5b5; }
+    [data-cat="global_market"]  { --c: #5b528c; --c-soft: #f2f1f7; --c-border: #d6d2e7; }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -43,10 +43,7 @@
       padding: 28px 22px 76px;
     }
 
-    .container {
-      max-width: 1320px;
-      margin: 0 auto;
-    }
+    .container { max-width: 1320px; margin: 0 auto; }
 
     /* Masthead Header */
     .topbar {
@@ -60,11 +57,7 @@
       border-bottom: 1px solid var(--line);
     }
 
-    .brand-block {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
+    .brand-block { display: flex; flex-direction: column; gap: 6px; }
 
     .eyebrow {
       display: inline-flex;
@@ -120,7 +113,6 @@
     }
 
     .view-btn:hover { color: var(--ink); }
-
     .view-btn.active {
       background: var(--surface);
       color: var(--ink);
@@ -146,11 +138,7 @@
       gap: 2px;
     }
 
-    .kpi-label {
-      font-size: 12px;
-      color: var(--muted);
-      font-weight: 500;
-    }
+    .kpi-label { font-size: 12px; color: var(--muted); font-weight: 500; }
 
     .kpi-value {
       font-size: 26px;
@@ -162,7 +150,7 @@
     }
 
     .kpi-value.accent { color: var(--accent); }
-    .kpi-value.terra { color: #b8422b; }
+    .kpi-value.navy { color: #1e4d7b; }
 
     /* AI Watchlist Strip */
     .watchlist-bar {
@@ -196,11 +184,7 @@
       background: var(--accent);
     }
 
-    .watchlist-chips {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-    }
+    .watchlist-chips { display: flex; flex-wrap: wrap; gap: 6px; }
 
     .watch-chip {
       display: inline-flex;
@@ -215,15 +199,11 @@
       transition: all 0.14s ease;
     }
 
-    .watch-chip:hover {
-      border-color: var(--accent);
-      background: var(--accent-soft);
-    }
-
+    .watch-chip:hover { border-color: var(--accent); background: var(--accent-soft); }
     .watch-chip strong { color: var(--ink); font-weight: 600; }
     .watch-chip span { color: var(--muted); font-size: 11px; }
 
-    /* Unified Filter Panel */
+    /* Controls Panel */
     .controls-panel {
       background: var(--surface);
       border: 1px solid var(--line);
@@ -266,6 +246,13 @@
       color: var(--ink);
     }
 
+    .btn-ghost.active-toggle {
+      background: #fbf1ee;
+      border-color: #e4b4a7;
+      color: #b8422b;
+      font-weight: 700;
+    }
+
     .date-strip {
       display: flex;
       gap: 7px;
@@ -290,10 +277,7 @@
       font-variant-numeric: tabular-nums;
     }
 
-    .date-card:hover {
-      background: var(--surface-hover);
-      border-color: var(--line);
-    }
+    .date-card:hover { background: var(--surface-hover); border-color: var(--line); }
 
     .date-card.active {
       background: var(--accent);
@@ -329,11 +313,7 @@
       border-bottom: 1px solid var(--line-soft);
     }
 
-    .cat-tabs {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-    }
+    .cat-tabs { display: flex; flex-wrap: wrap; gap: 6px; }
 
     .cat-pill {
       display: inline-flex;
@@ -350,10 +330,7 @@
       transition: all 0.14s ease;
     }
 
-    .cat-pill:hover {
-      border-color: #c2beb3;
-      color: var(--ink);
-    }
+    .cat-pill:hover { border-color: #c2beb3; color: var(--ink); }
 
     .cat-dot {
       width: 6.5px;
@@ -380,26 +357,12 @@
       font-weight: 600;
     }
 
-    .cat-pill.active .cat-dot {
-      box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.35);
-    }
+    .cat-pill.active .cat-dot { box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.35); }
+    .cat-pill.active .tab-num { background: rgba(255, 255, 255, 0.18); color: #fff; }
 
-    .cat-pill.active .tab-num {
-      background: rgba(255, 255, 255, 0.18);
-      color: #fff;
-    }
+    .search-box { display: flex; align-items: center; flex-wrap: wrap; gap: 7px; }
 
-    .search-box {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .search-wrap {
-      position: relative;
-      display: flex;
-      align-items: center;
-    }
+    .search-wrap { position: relative; display: flex; align-items: center; }
 
     .search-icon {
       position: absolute;
@@ -417,31 +380,38 @@
       padding: 6px 14px 6px 32px;
       font-size: 13px;
       color: var(--ink);
-      width: 230px;
+      width: 215px;
       outline: none;
       transition: all 0.15s ease;
     }
 
     .search-wrap input::placeholder { color: #9a978e; }
-
     .search-wrap input:focus {
       background: var(--surface);
       border-color: var(--accent);
       box-shadow: 0 0 0 3px rgba(15, 92, 77, 0.11);
     }
 
-    .game-filter {
+    /* Two-row Game Tag Filters */
+    .game-filter-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      padding-top: 12px;
+    }
+
+    .game-row {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       gap: 6px;
-      padding-top: 12px;
     }
 
-    .game-filter-label {
-      font-size: 12px;
+    .game-row-label {
+      font-size: 11.5px;
+      font-weight: 700;
       color: var(--muted);
-      margin-right: 4px;
+      min-width: 56px;
     }
 
     .game-pill {
@@ -456,10 +426,7 @@
       transition: all 0.14s ease;
     }
 
-    .game-pill:hover {
-      background: var(--surface-hover);
-      color: var(--ink);
-    }
+    .game-pill:hover { background: var(--surface-hover); color: var(--ink); }
 
     .game-pill.active {
       background: var(--accent-soft);
@@ -468,7 +435,13 @@
       font-weight: 600;
     }
 
-    /* Status Line */
+    .game-pill.shooter.active {
+      background: #edf3f8;
+      border-color: #c4d7e8;
+      color: #1e4d7b;
+    }
+
+    /* Status Bar */
     .status-bar {
       display: flex;
       justify-content: space-between;
@@ -481,9 +454,7 @@
     }
 
     /* Sections */
-    .section {
-      margin-bottom: 34px;
-    }
+    .section { margin-bottom: 34px; }
 
     .section-header {
       display: flex;
@@ -516,10 +487,7 @@
       color: var(--ink);
     }
 
-    .section-desc {
-      font-size: 12px;
-      color: var(--muted);
-    }
+    .section-desc { font-size: 12px; color: var(--muted); }
 
     .section-count {
       font-size: 11.5px;
@@ -567,11 +535,7 @@
       margin-bottom: 10px;
     }
 
-    .game-identity {
-      display: flex;
-      flex-direction: column;
-      min-width: 0;
-    }
+    .game-identity { display: flex; flex-direction: column; min-width: 0; }
 
     .game-cn {
       font-size: 12.5px;
@@ -594,6 +558,17 @@
       align-items: center;
       gap: 5px;
       flex-shrink: 0;
+    }
+
+    .badge-priority {
+      font-size: 10.5px;
+      font-weight: 700;
+      color: #b8422b;
+      background: #fbf1ee;
+      border: 1px solid #ecd1c9;
+      padding: 1px 7px;
+      border-radius: 999px;
+      white-space: nowrap;
     }
 
     .badge-region {
@@ -666,11 +641,7 @@
       border-top: 1px solid var(--line-soft);
     }
 
-    .source-list {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-    }
+    .source-list { display: flex; flex-wrap: wrap; gap: 6px; }
 
     .source-link {
       display: inline-flex;
@@ -687,11 +658,7 @@
       transition: all 0.14s ease;
     }
 
-    .source-link:hover {
-      background: var(--ink);
-      border-color: var(--ink);
-      color: #fff;
-    }
+    .source-link:hover { background: var(--ink); border-color: var(--ink); color: #fff; }
 
     .card-date {
       font-size: 11px;
@@ -719,7 +686,6 @@
       font-size: 14px;
     }
 
-    /* Responsive */
     @media (max-width: 1080px) {
       .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .kpi-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -739,7 +705,7 @@
   <div class="container">
     <header class="topbar">
       <div class="brand-block">
-        <div class="eyebrow"><span class="live-dot"></span>重磅新作 · 重点二游 · 市场榜单 · 中东出海</div>
+        <div class="eyebrow"><span class="live-dot"></span>射击手游 · 头部二游 · 前沿重磅 · 中东出海 · 行业大盘</div>
         <h1>SGG游戏情报站</h1>
         <div class="subtitle" id="subtitle">正在加载最新情报...</div>
       </div>
@@ -769,39 +735,58 @@
       <div class="filter-top">
         <div class="cat-tabs" id="catTabs"></div>
         <div class="search-box">
+          <button class="btn-ghost" id="highOnlyBtn">仅看重要</button>
           <div class="search-wrap">
             <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
               <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
             </svg>
-            <input type="text" id="searchInput" placeholder="搜索游戏、版本、机构或关键词..." />
+            <input type="text" id="searchInput" placeholder="搜索游戏、联动、榜单或关键词..." />
           </div>
           <button class="btn-ghost" id="resetBtn">重置</button>
         </div>
       </div>
-      <div class="game-filter" id="gameFilter"></div>
+      <div class="game-filter-wrap" id="gameFilter"></div>
     </section>
 
     <div class="status-bar">
       <span id="statusText">当前显示 0 条已核实情报</span>
-      <span>同事件 14 天内自动去重 · 卡片底部均附原始出处</span>
+      <span>白话商业简报 · 同事件 14 天内自动去重 · 卡片底部均附原始出处</span>
     </div>
 
     <main id="contentArea"></main>
   </div>
 
   <script>
-    const FIXED_GAMES = [
-      "全部", "异环", "ANANTA", "绝区零", "鸣潮", "原神", "崩坏：星穹铁道",
-      "胜利女神：妮姬", "明日方舟：终末地", "恋与深空", "无限暖暖",
-      "蓝色星原：旅谣", "蔚蓝档案", "重返未来：1999"
+    const SHOOTER_TAGS = [
+      { label: "PUBG Mobile", aliases: ["pubg mobile", "绝地求生手游", "ببجي"] },
+      { label: "Free Fire", aliases: ["free fire", "فري فاير"] },
+      { label: "使命召唤手游", aliases: ["使命召唤手游", "call of duty mobile", "call of duty: mobile", "codm"] },
+      { label: "三角洲行动", aliases: ["三角洲行动", "delta force"] },
+      { label: "暗区突围", aliases: ["暗区突围", "arena breakout"] },
+      { label: "无畏契约手游", aliases: ["无畏契约手游", "valorant mobile"] },
+      { label: "和平精英", aliases: ["和平精英", "game for peace"] }
     ];
 
+    const ACG_TAGS = [
+      { label: "原神", aliases: ["原神", "genshin"] },
+      { label: "崩坏：星穹铁道", aliases: ["星穹铁道", "honkai: star rail", "honkai star rail"] },
+      { label: "绝区零", aliases: ["绝区零", "zenless"] },
+      { label: "鸣潮", aliases: ["鸣潮", "wuthering waves"] },
+      { label: "胜利女神：妮姬", aliases: ["妮姬", "nikke"] },
+      { label: "恋与深空", aliases: ["恋与深空", "love and deepspace"] },
+      { label: "无限大", aliases: ["无限大", "ananta"] },
+      { label: "异环", aliases: ["异环", "neverness to everness"] },
+      { label: "明日方舟：终末地", aliases: ["终末地", "endfield"] }
+    ];
+
+    const ALL_GAME_TAGS = [...SHOOTER_TAGS, ...ACG_TAGS];
+
     const SECTIONS = [
-      { key: "breaking_radar", label: "前沿重磅", title: "前沿重磅与深度观察", desc: "全球首发大作 / 深度评测 / 战略动态" },
-      { key: "game_update",    label: "二游更新", title: "重点二游动态", desc: "13 款核心追踪产品版本与商业里程碑" },
-      { key: "upcoming_acg",   label: "新游预告", title: "即将上线新游", desc: "定档 / 测试 / 预约节点" },
-      { key: "global_market",  label: "全球市场", title: "全球市场与商业榜单", desc: "流水异动 / 买量复盘 / KOL 与联动" },
-      { key: "mena_market",    label: "中东市场", title: "中东 GCC 与阿语市场", desc: "沙特与阿联酋本地化、展会与营销" }
+      { key: "shooter_mobile", label: "射击手游", title: "射击手游赛道", desc: "头部大版本 / 流水活跃 / 电竞联动 / 中东本地动态" },
+      { key: "acg_core",       label: "头部二游", title: "头部二次元与重点新游", desc: "9 款核心产品大版本流水、重磅联动与定档节点" },
+      { key: "breaking_radar", label: "前沿重磅", title: "前沿重磅事件", desc: "现象级爆款 / 头部大厂战略级动态" },
+      { key: "mena_market",    label: "中东出海", title: "中东与出海动作", desc: "沙特与阿联酋展会政策、阿语本地化与网红营销" },
+      { key: "global_market",  label: "行业大盘", title: "行业商业大盘", desc: "榜单收入异动 / 商业化复盘 / 大盘趋势" }
     ];
 
     let allItems = [];
@@ -811,8 +796,16 @@
       date: null,
       category: "all",
       game: "全部",
+      highOnly: false,
       keyword: ""
     };
+
+    // 兼容历史数据里的旧分类键
+    function normalizeCategory(cat) {
+      if (cat === "game_update" || cat === "upcoming_acg") return "acg_core";
+      if (SECTIONS.some(s => s.key === cat)) return cat;
+      return "global_market";
+    }
 
     function escapeHtml(str) {
       return String(str || "")
@@ -840,16 +833,14 @@
     function renderSummaryBlocks(text) {
       const raw = String(text || "").trim();
       const m = raw.match(/💡\s*(?:\*\*)?洞察(?:\*\*)?\s*[：:]\s*/);
-      if (!m) {
-        return `<p class="card-fact">${renderInlineMd(raw)}</p>`;
-      }
+      if (!m) return `<p class="card-fact">${renderInlineMd(raw)}</p>`;
       const idx = m.index;
       const fact = raw.slice(0, idx).trim();
       const insight = raw.slice(idx + m[0].length).trim();
       return `
         ${fact ? `<p class="card-fact">${renderInlineMd(fact)}</p>` : ""}
         <div class="insight-box">
-          <span class="insight-label">💡 洞察</span>${renderInlineMd(insight)}
+          <span class="insight-label">💡 商业意义</span>${renderInlineMd(insight)}
         </div>
       `;
     }
@@ -858,9 +849,7 @@
       if (Array.isArray(it.sources) && it.sources.length > 0) {
         return it.sources.filter(s => s && s.url);
       }
-      if (it.url) {
-        return [{ name: it.source_name || "查看原文", url: it.url }];
-      }
+      if (it.url) return [{ name: it.source_name || "查看原文", url: it.url }];
       return [];
     }
 
@@ -877,6 +866,16 @@
       return ld > today ? ld : today;
     }
 
+    function matchesSelectedGame(item, selectedLabel) {
+      if (selectedLabel === "全部") return true;
+      const blob = `${item.game || ""} ${item.title || ""} ${item.summary || ""}`.toLowerCase();
+      const tagObj = ALL_GAME_TAGS.find(t => t.label === selectedLabel);
+      if (tagObj) {
+        return tagObj.aliases.some(a => blob.includes(a.toLowerCase()));
+      }
+      return blob.includes(selectedLabel.toLowerCase());
+    }
+
     function filterItems(ignoreCategory = false) {
       const anchor = getAnchorDate();
       return allItems.filter(it => {
@@ -889,11 +888,10 @@
           const diff = (anchor - new Date(it.date + "T00:00:00")) / 86400000;
           if (diff > 30) return false;
         }
-        if (!ignoreCategory && state.category !== "all" && it.category !== state.category) return false;
-        if (state.game !== "全部") {
-          const text = `${it.game || ""} ${it.title || ""} ${it.summary || ""}`;
-          if (!text.includes(state.game)) return false;
-        }
+        const cat = normalizeCategory(it.category);
+        if (!ignoreCategory && state.category !== "all" && cat !== state.category) return false;
+        if (state.highOnly && it.priority !== "high") return false;
+        if (!matchesSelectedGame(it, state.game)) return false;
         if (state.keyword) {
           const kw = state.keyword.toLowerCase();
           const srcsText = getItemSources(it).map(s => s.name).join(" ");
@@ -906,7 +904,7 @@
 
     function renderKpis(filteredCount) {
       const latestCount = latestDate ? allItems.filter(i => i.date === latestDate).length : 0;
-      const radarCount = allItems.filter(i => i.category === "breaking_radar").length;
+      const shooterCount = allItems.filter(i => normalizeCategory(i.category) === "shooter_mobile").length;
       document.getElementById("kpiRow").innerHTML = `
         <div class="kpi-card">
           <div class="kpi-label">库内累计情报</div>
@@ -917,8 +915,8 @@
           <div class="kpi-value accent">${latestCount}</div>
         </div>
         <div class="kpi-card">
-          <div class="kpi-label">前沿重磅累计</div>
-          <div class="kpi-value terra">${radarCount}</div>
+          <div class="kpi-label">射击手游累计</div>
+          <div class="kpi-value navy">${shooterCount}</div>
         </div>
         <div class="kpi-card">
           <div class="kpi-label">当前视图显示</div>
@@ -931,7 +929,7 @@
       const pool = filterItems(true);
       const counts = { all: pool.length };
       SECTIONS.forEach(s => {
-        counts[s.key] = pool.filter(it => it.category === s.key).length;
+        counts[s.key] = pool.filter(it => normalizeCategory(it.category) === s.key).length;
       });
 
       const html = [
@@ -949,9 +947,24 @@
 
     function renderGameFilter() {
       const box = document.getElementById("gameFilter");
-      box.innerHTML = '<span class="game-filter-label">重点游戏</span>' + FIXED_GAMES.map(g =>
-        `<button class="game-pill ${state.game === g ? "active" : ""}" data-game="${g}">${g}</button>`
+      const shooterRow = SHOOTER_TAGS.map(g =>
+        `<button class="game-pill shooter ${state.game === g.label ? "active" : ""}" data-game="${escapeHtml(g.label)}">${escapeHtml(g.label)}</button>`
       ).join("");
+      const acgRow = ACG_TAGS.map(g =>
+        `<button class="game-pill ${state.game === g.label ? "active" : ""}" data-game="${escapeHtml(g.label)}">${escapeHtml(g.label)}</button>`
+      ).join("");
+
+      box.innerHTML = `
+        <div class="game-row">
+          <span class="game-row-label">射击手游</span>
+          <button class="game-pill ${state.game === "全部" ? "active" : ""}" data-game="全部">全部游戏</button>
+          ${shooterRow}
+        </div>
+        <div class="game-row">
+          <span class="game-row-label">头部二游</span>
+          ${acgRow}
+        </div>
+      `;
     }
 
     function renderDateStrip() {
@@ -998,13 +1011,13 @@
       else if (state.view === "monthly") scopeLabel = "近 30 天";
 
       document.getElementById("statusText").textContent =
-        `当前显示 ${items.length} 条情报 · 范围：${scopeLabel}`;
+        `当前显示 ${items.length} 条情报 · 范围：${scopeLabel}${state.highOnly ? " · 仅看重要" : ""}`;
 
       const area = document.getElementById("contentArea");
       if (!items.length) {
         area.innerHTML = `
           <div class="empty-main">
-            当前筛选下暂无情报记录（可能当日无重大新动态，或重复旧闻已被跨天去重拦截）。
+            当前筛选下暂无情报记录（可切换「查看全部日期」或重置筛选条件）。
           </div>
         `;
         return;
@@ -1015,7 +1028,10 @@
         : SECTIONS.filter(s => s.key === state.category);
 
       area.innerHTML = targetSections.map(sec => {
-        const secItems = items.filter(it => it.category === sec.key);
+        const secItems = items
+          .filter(it => normalizeCategory(it.category) === sec.key)
+          .sort((a, b) => (b.priority === "high" ? 1 : 0) - (a.priority === "high" ? 1 : 0));
+
         if (state.category === "all" && secItems.length === 0) return "";
 
         const cardsHtml = secItems.length
@@ -1027,6 +1043,9 @@
                   ${escapeHtml(s.name || "原文")} ↗
                 </a>
               `).join("");
+              const priorityBadge = it.priority === "high"
+                ? `<span class="badge-priority">重要</span>`
+                : "";
               const updateBadge = it.is_update
                 ? `<span class="badge-update">↗ 新进展</span>`
                 : "";
@@ -1039,6 +1058,7 @@
                       ${nameParts.en ? `<span class="game-en">${escapeHtml(nameParts.en)}</span>` : ""}
                     </div>
                     <div class="meta-badges">
+                      ${priorityBadge}
                       ${updateBadge}
                       <span class="badge-region">${escapeHtml(it.region || "全球")}</span>
                     </div>
@@ -1109,7 +1129,17 @@
         const btn = e.target.closest(".game-pill");
         if (!btn) return;
         state.game = btn.dataset.game;
+        if (state.game !== "全部") {
+          state.date = null;
+          renderDateStrip();
+        }
         renderGameFilter();
+        renderContent();
+      });
+
+      document.getElementById("highOnlyBtn").addEventListener("click", e => {
+        state.highOnly = !state.highOnly;
+        e.target.classList.toggle("active-toggle", state.highOnly);
         renderContent();
       });
 
@@ -1133,8 +1163,10 @@
         state.date = latestDate;
         state.category = "all";
         state.game = "全部";
+        state.highOnly = false;
         state.keyword = "";
         document.getElementById("searchInput").value = "";
+        document.getElementById("highOnlyBtn").classList.remove("active-toggle");
         renderDateStrip();
         renderGameFilter();
         renderContent();
@@ -1152,7 +1184,7 @@
         state.date = latestDate;
 
         document.getElementById("subtitle").textContent =
-          `最后更新：${data.updated_at || "-"} · 全自动抓取与 14 天跨天去重`;
+          `最后更新：${data.updated_at || "-"} · 聚焦射击手游与头部二游 · 14 天跨天去重`;
 
         if (Array.isArray(data.watchlist) && data.watchlist.length > 0) {
           const bar = document.getElementById("watchlistBar");
