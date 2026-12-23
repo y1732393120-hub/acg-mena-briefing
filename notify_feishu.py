@@ -17,12 +17,19 @@ STATE_PATH = "feishu_state.json"
 BOARD_URL = "https://y1732393120-hub.github.io/acg-mena-briefing/"
 
 CATEGORY_CONFIG = [
+    ("shooter_mobile", "射击手游", "🎯"),
+    ("acg_core", "头部二游", "🎨"),
     ("breaking_radar", "前沿重磅", "🔥"),
-    ("game_update", "重点二游", "🎮"),
-    ("upcoming_acg", "新游预告", "🚀"),
-    ("global_market", "全球市场", "📊"),
-    ("mena_market", "中东市场", "🏜️"),
+    ("mena_market", "中东出海", "🌍"),
+    ("global_market", "行业大盘", "📊"),
 ]
+VALID_CATS = {k for k, _, _ in CATEGORY_CONFIG}
+
+
+def normalize_category(cat: str) -> str:
+    if cat in ("game_update", "upcoming_acg"):
+        return "acg_core"
+    return cat if cat in VALID_CATS else "global_market"
 
 
 def gen_sign(secret: str, timestamp: str) -> str:
@@ -63,11 +70,13 @@ def strip_redundant_prefix(title: str, game: str) -> str:
     return t
 
 
-def fact_only(summary: str) -> str:
+def split_fact_and_insight(summary: str):
     s = str(summary or "").strip().replace("\n", " ")
     if "💡" in s:
-        s = s.split("💡", 1)[0].strip()
-    return s[:160]
+        parts = s.split("💡", 1)
+        insight = re.sub(r"^(?:洞察|商业意义)\s*[：:]\s*", "", parts[1].strip())
+        return parts[0].strip()[:140], insight[:100]
+    return s[:140], ""
 
 
 def source_count(item: dict) -> int:
@@ -83,6 +92,7 @@ def sort_candidates(items: list) -> list:
         for pair in sorted(
             enumerate(items),
             key=lambda p: (
+                -1 if p[1].get("priority") == "high" else 0,
                 -source_count(p[1]),
                 -1 if p[1].get("is_update") else 0,
                 p[0],
@@ -94,7 +104,7 @@ def sort_candidates(items: list) -> list:
 def group_by_category(items: list) -> dict:
     grouped = {}
     for cat_key, _, _ in CATEGORY_CONFIG:
-        cands = [x for x in items if x.get("category") == cat_key]
+        cands = [x for x in items if normalize_category(x.get("category", "")) == cat_key]
         if cands:
             grouped[cat_key] = sort_candidates(cands)
     return grouped
@@ -123,30 +133,15 @@ def format_bullet_md(line: str) -> str:
 
 
 def build_fallback_lines(candidates: list) -> list:
-    lines = []
-    if len(candidates) <= 3:
-        for it in candidates:
-            g = short_game_name(it.get("game", ""))
-            t = strip_redundant_prefix(it.get("title", ""), it.get("game", ""))
-            mark = "（新进展）" if it.get("is_update") else ""
-            if len(t) > 95:
-                t = t[:95] + "…"
-            lines.append(f"• **{g}**：{t}{mark}")
-    else:
-        for it in candidates[:2]:
-            g = short_game_name(it.get("game", ""))
-            t = strip_redundant_prefix(it.get("title", ""), it.get("game", ""))
-            mark = "（新进展）" if it.get("is_update") else ""
-            if len(t) > 85:
-                t = t[:85] + "…"
-            lines.append(f"• **{g}**：{t}{mark}")
-        rest = candidates[2:]
-        rest_brief = "；".join(
-            f"{short_game_name(x.get('game', ''))}"
-            for x in rest[:5]
-        )
-        suffix = " 等" if len(rest) > 5 else ""
-        lines.append(f"• <font color='grey'>其余 {len(rest)} 条：</font>{rest_brief}{suffix}")
+    top = candidates[0]
+    g = short_game_name(top.get("game", ""))
+    t = strip_redundant_prefix(top.get("title", ""), top.get("game", ""))
+    mark = "（新进展）" if top.get("is_update") else ""
+    lines = [f"• **{g}**：{t}{mark}"]
+    if len(candidates) > 1:
+        rest = candidates[1:]
+        rest_names = "、".join(dict.fromkeys(short_game_name(x.get("game", "")) for x in rest[:4]))
+        lines.append(f"• <font color='grey'>另有 {len(rest)} 条：</font>{rest_names} 等动态见网页")
     return lines
 
 
@@ -158,36 +153,37 @@ def call_deepseek_digest(grouped: dict, api_key: str):
     for cat_key, label, _ in CATEGORY_CONFIG:
         if cat_key not in grouped:
             continue
+        items_brief = []
+        for it in grouped[cat_key][:5]:
+            fact, insight = split_fact_and_insight(it.get("summary", ""))
+            items_brief.append({
+                "game": short_game_name(it.get("game", "")),
+                "priority": it.get("priority", "normal"),
+                "is_update": bool(it.get("is_update")),
+                "title": str(it.get("title") or "").strip(),
+                "fact": fact,
+                "insight": insight,
+            })
         payload_input[cat_key] = {
             "label": label,
             "count": len(grouped[cat_key]),
-            "items": [
-                {
-                    "game": short_game_name(it.get("game", "")),
-                    "is_update": bool(it.get("is_update")),
-                    "title": str(it.get("title") or "").strip(),
-                    "fact": fact_only(it.get("summary", "")),
-                }
-                for it in grouped[cat_key][:10]
-            ],
+            "items": items_brief,
         }
 
-    prompt = f"""请把下面按板块分好的今日游戏行业情报，浓缩为适合飞书/Lark 群手机一屏扫读的精简速递，返回纯 JSON 对象。
+    prompt = f"""请把下面今日游戏情报浓缩成飞书群 10 秒能扫完的「大白话头条速递」，读者包含不日常玩游戏的管理层与业务团队。返回纯 JSON 对象。
 
 输入数据：
 {json.dumps(payload_input, ensure_ascii=False)}
 
-严格规则（根据每个板块当日实际条数 count 弹性处理）：
-1. 若某板块 count == 1：输出 1 条字符串，格式为 `游戏名或主体：关键事实`，保留关键日期/数字/结论，不丢信息，长度约 25~55 字（不要截断成半句话）。
-2. 若某板块 count == 2 或 3：输出 2~3 条简短要点（每条约 20~42 字），格式为 `游戏名或主体：关键事实`；不要重复写两次游戏名。
-3. 若某板块 count >= 4：输出 2 条最重要头条要点（每条约 20~42 字），再加 1 条浓缩汇总句，格式固定为 `其余 X 条：要点1；要点2；要点3`（X 为剩余条数，把其余重要游戏与关键动作一口气带到，总长不超过 65 字）。
-4. 若某条目 is_update 为 true，可在句尾带 `（新进展）`。
-5. 严禁输出 `*`、`**` 等 Markdown 符号，严禁编造数据。
+严格规则：
+1. 每个有数据的板块**只输出 1 条最核心的白话头条**（格式：`游戏名或主体：大白话结论 + 关键数字或影响`，30～55 字，禁止黑话，不要截断成半句话）。
+2. 如果该板块 `count >= 2`，可在数组第 2 项补 1 条极简尾巴句（不超过 35 字），格式：`其余 X 条：用短词带过其他重点游戏和动向`；如果 `count == 1`，数组只放 1 项。
+3. 严禁输出 `*`、`**` 等 Markdown 符号，严禁编造数据。
 
-只输出 JSON 对象，键名与输入板块完全一致，值为字符串数组，例如：
+只输出 JSON 对象，键名与输入板块一致，值为字符串数组，例如：
 {{
-  "breaking_radar": ["地铁2039：IGN First 揭秘废土拼装武器系统", "其余 2 条：某新作曝实机；某厂商确认档期"],
-  "game_update": ["崩坏：星穹铁道：4.7 版本带动 11 月收入榜升至 Top 12，登顶中日韩新四地畅销榜"]
+  "shooter_mobile": ["PUBG Mobile：中东冬季联赛开打并上线联动皮肤，拉动当地假期活跃", "其余 2 条：Free Fire 新版本上线；三角洲行动海外破纪录"],
+  "acg_core": ["崩坏：星穹铁道：新版本上线当日登顶中日韩新四地畅销榜"]
 }}"""
 
     try:
@@ -200,7 +196,7 @@ def call_deepseek_digest(grouped: dict, api_key: str):
             json={
                 "model": "deepseek-chat",
                 "messages": [
-                    {"role": "system", "content": "你是精炼干练的游戏情报编辑，擅长在极少字数内保留关键数据与结论，只输出合法 JSON 对象。"},
+                    {"role": "system", "content": "你是面向管理层的大白话商业情报编辑，字少重点清、绝不说圈内黑话，只输出合法 JSON 对象。"},
                     {"role": "user", "content": prompt},
                 ],
                 "temperature": 0.2,
@@ -219,17 +215,16 @@ def call_deepseek_digest(grouped: dict, api_key: str):
         return None
 
 
-def build_card(grouped: dict, total_count: int, display_date: str, watchlist: list, is_preview: bool, ai_digest) -> dict:
+def build_card(grouped: dict, total_count: int, display_date: str, is_preview: bool, ai_digest) -> dict:
     short_date = display_date[5:].replace("-", ".") if len(display_date) >= 10 else display_date
     title_prefix = "【预览】" if is_preview else ""
 
-    # 紧凑单行顶部栏（移除原本留白过大的 header 横幅）+ 右上角直达按钮
     elements = [
         {
             "tag": "div",
             "text": {
                 "tag": "lark_md",
-                "content": f"**{title_prefix}二游 × 全球情报速递**  ·  {short_date}  ·  共 {total_count} 条",
+                "content": f"**{title_prefix}SGG游戏情报站**  ·  {short_date}  ·  精选 {len(grouped)} 大板块（共 {total_count} 条）",
             },
             "extra": {
                 "tag": "button",
@@ -241,14 +236,13 @@ def build_card(grouped: dict, total_count: int, display_date: str, watchlist: li
         {"tag": "hr"},
     ]
 
-    # 每个板块独立成块，视觉区分清晰、块内紧凑
     for cat_key, label, icon in CATEGORY_CONFIG:
         if cat_key not in grouped:
             continue
         candidates = grouped[cat_key]
         raw_ai_lines = ai_digest.get(cat_key) if isinstance(ai_digest, dict) else None
         if isinstance(raw_ai_lines, list) and raw_ai_lines:
-            bullet_lines = [format_bullet_md(x) for x in raw_ai_lines[:3]]
+            bullet_lines = [format_bullet_md(x) for x in raw_ai_lines[:2]]
             bullet_lines = [b for b in bullet_lines if b]
         else:
             bullet_lines = build_fallback_lines(candidates)
@@ -259,17 +253,15 @@ def build_card(grouped: dict, total_count: int, display_date: str, watchlist: li
         block_md = f"{icon} **{label}** <font color='grey'>· {len(candidates)}条</font>\n" + "\n".join(bullet_lines)
         elements.append({"tag": "markdown", "content": block_md})
 
-    # 底部压缩成单行浅灰备注，去掉多层留白
-    if watchlist:
-        wl_short = " / ".join(short_game_name(w) for w in watchlist[:4])
-        footer_text = f"AI 追踪：{wl_short}  ·  完整洞察与原文出处见右上角看板"
-    else:
-        footer_text = "完整洞察拆解与原文出处请点右上角「完整看板 ↗」"
-
     elements.append(
         {
             "tag": "note",
-            "elements": [{"tag": "plain_text", "content": footer_text}],
+            "elements": [
+                {
+                    "tag": "plain_text",
+                    "content": "完整商业意义拆解、按游戏筛选与原文出处，请点右上角「完整看板 ↗」",
+                }
+            ],
         }
     )
 
@@ -295,7 +287,6 @@ def main():
 
     data = load_json(BRIEFINGS_PATH, {})
     all_items = data.get("items", []) if isinstance(data, dict) else []
-    watchlist = data.get("watchlist", []) if isinstance(data, dict) else []
 
     today_items = [x for x in all_items if x.get("date") == TODAY]
     is_preview = False
@@ -322,7 +313,7 @@ def main():
 
     payload = {
         "msg_type": "interactive",
-        "card": build_card(grouped, len(target_pool), display_date, watchlist, is_preview, ai_digest),
+        "card": build_card(grouped, len(target_pool), display_date, is_preview, ai_digest),
     }
 
     if secret:
