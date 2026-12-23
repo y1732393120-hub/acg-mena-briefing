@@ -2,6 +2,37 @@
   "updated_at": "2026-12-23",
   "items": [
     {
+      "id": "pubg-mobile-honor-falcons-saudi-2026-12-23",
+      "date": "2026-12-23",
+      "category": "shooter_mobile",
+      "priority": "high",
+      "region": "中东",
+      "region_en": "MENA",
+      "game": "PUBG Mobile",
+      "game_en": "PUBG Mobile",
+      "is_update": false,
+      "title": "荣耀联手Falcons在沙特办PUBG Mobile挑战赛，决赛利雅得",
+      "title_en": "Honor and Team Falcons launch Saudi PUBG Mobile challenge with Riyadh final",
+      "summary": "荣耀与两届电竞世界杯俱乐部冠军Team Falcons合作推出HONOR Pro Challenge，面向沙特全国PUBG Mobile战队开放线上预选，12月24日在利雅得举行线下总决赛，奖金池2万里亚尔，官方指定用机为荣耀Magic9 Pro Max。💡 洞察：手机品牌借本土电竞俱乐部做草根赛事，是沙特市场把硬件销售和手游生态绑定的典型本地化打法。",
+      "summary_en": "Honor partnered with two-time Esports World Cup club champion Team Falcons to launch the HONOR Pro Challenge, a nationwide PUBG Mobile tournament with open online qualifiers and a December 24 LAN final in Riyadh, a SAR 20,000 prize pool, and the Honor Magic9 Pro Max as official device. 💡 Insight: Phone brands using local esports clubs for grassroots tournaments is a classic Saudi playbook tying hardware sales to mobile gaming ecosystems.",
+      "url": "https://arabhardware.net/en/news/honor-falcons-pubg-mobile-tournament",
+      "source_name": "ArabHardware",
+      "sources": [
+        {
+          "name": "ArabHardware",
+          "url": "https://arabhardware.net/en/news/honor-falcons-pubg-mobile-tournament"
+        },
+        {
+          "name": "Nabd Al-Hadath",
+          "url": "https://nabd-alhadath.com/archives/159699"
+        },
+        {
+          "name": "Inven Global",
+          "url": "https://www.invenglobal.com/articles/30084/pubg-mobile-reveals-2027-plans-with-erangel-regen-and-godzilla-x-kong-collaboration"
+        }
+      ]
+    },
+    {
       "id": "tencent-ubisoft-investment-2026-12-23",
       "date": "2026-12-23",
       "category": "breaking_radar",
@@ -52,37 +83,6 @@
         {
           "name": "Instagram",
           "url": "https://www.instagram.com/reel/DgY5uHwol7u"
-        }
-      ]
-    },
-    {
-      "id": "pubg-mobile-google-play-points-2026-12-23",
-      "date": "2026-12-23",
-      "category": "shooter_mobile",
-      "priority": "high",
-      "region": "全球",
-      "region_en": "Global",
-      "game": "PUBG Mobile",
-      "game_en": "PUBG Mobile",
-      "is_update": false,
-      "title": "PUBG Mobile联手谷歌Play送百万美元积分，推轻量版",
-      "title_en": "PUBG Mobile teams with Google Play on $1M points and a lighter app",
-      "summary": "PUBG Mobile与Google Play达成合作，为2026全球总决赛造势，向玩家提供价值100万美元的Google Play积分，并同步推广对硬件要求更低的轻量版本PUBG Mobile Flash。💡 洞察：用渠道积分换拉新和低端机覆盖，是新兴市场扩大射击手游用户盘子的低成本获客手段。",
-      "summary_en": "PUBG Mobile partnered with Google Play around the 2026 Global Championship, offering $1 million worth of Google Play Points to players while promoting PUBG Mobile Flash, a lighter version built for lower-end hardware. 💡 Insight: Trading store points for installs and low-end device reach is a low-cost acquisition lever for expanding shooter audiences in emerging markets.",
-      "url": "https://insider-gaming.com/pubg-mobile-google-play-points",
-      "source_name": "Insider Gaming",
-      "sources": [
-        {
-          "name": "Insider Gaming",
-          "url": "https://insider-gaming.com/pubg-mobile-google-play-points"
-        },
-        {
-          "name": "Inven Global",
-          "url": "https://www.invenglobal.com/articles/30084/pubg-mobile-reveals-2027-plans-with-erangel-regen-and-godzilla-x-kong-collaboration"
-        },
-        {
-          "name": "Yahoo Tech",
-          "url": "https://tech.yahoo.com/gaming/articles/pubg-mobile-battle-royale-regeneration-132525174.html"
         }
       ]
     },
