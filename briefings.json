@@ -2,6 +2,114 @@
   "updated_at": "2026-12-24",
   "items": [
     {
+      "id": "destiny-rising-shutdown-2026-12-24",
+      "date": "2026-12-24",
+      "category": "breaking_radar",
+      "priority": "high",
+      "region": "全球",
+      "region_en": "Global",
+      "game": "命运：崛起",
+      "game_en": "Destiny: Rising",
+      "is_update": false,
+      "title": "Bungie与网易合作的命运崛起将于2027年2月关停，上线仅18个月",
+      "title_en": "Bungie and NetEase's Destiny: Rising to shut down in February 2027",
+      "summary": "Bungie与网易合作的手游命运崛起将于2027年2月停止运营，距离上线仅约18个月，成为2026年又一款快速关停的头部IP手游。💡 洞察：大厂IP加手游的组合并非稳赢，关停潮提醒发行团队在立项阶段就要把长线运营成本算清楚。",
+      "summary_en": "Bungie and NetEase's mobile shooter Destiny: Rising will cease operations in February 2027, roughly 18 months after launch, marking another fast shutdown of a major IP mobile title in 2026. 💡 Insight: Big IP plus mobile is no guaranteed win, and the shutdown wave is a reminder to model long-term live-ops costs before greenlighting.",
+      "url": "https://www.pocketgamer.biz/latest",
+      "source_name": "PocketGamer.biz",
+      "sources": [
+        {
+          "name": "PocketGamer.biz",
+          "url": "https://www.pocketgamer.biz/latest"
+        }
+      ]
+    },
+    {
+      "id": "wuthering-waves-4-0-iphone-120fps-2026-12-24",
+      "date": "2026-12-24",
+      "category": "acg_core",
+      "priority": "normal",
+      "region": "全球",
+      "region_en": "Global",
+      "game": "鸣潮",
+      "game_en": "Wuthering Waves",
+      "is_update": false,
+      "title": "鸣潮4.0在iPhone 18 Pro实现120帧，靠插帧而非原生渲染",
+      "title_en": "Wuthering Waves 4.0 hits 120fps on iPhone 18 Pro via frame generation",
+      "summary": "鸣潮4.0版本在iPhone 18 Pro上通过插帧实现120帧，苹果介绍页同时列出更广的间接光照、MetalFX和对折叠屏iPhone Duo的支持，库洛战斗技术总监强调高帧率不影响公平性。💡 洞察：跨端二游把高帧率当作新机卖点，说明移动端性能营销正成为头部产品争夺高端用户的常规手段。",
+      "summary_en": "Wuthering Waves 4.0 reaches 120fps on iPhone 18 Pro through frame generation, with Apple's listing also citing broader indirect lighting, MetalFX and support for the foldable iPhone Duo, while Kuro's combat tech director stressed high frame rates do not affect fairness. 💡 Insight: Cross-platform ACG titles are using high frame rates as a device marketing hook, making mobile performance a standard battleground for premium users.",
+      "url": "https://yuphora.com/news/wuthering-waves-4-iphone-18-pro-120fps-frame-generation",
+      "source_name": "Yuphora",
+      "sources": [
+        {
+          "name": "Yuphora",
+          "url": "https://yuphora.com/news/wuthering-waves-4-iphone-18-pro-120fps-frame-generation"
+        }
+      ]
+    },
+    {
+      "id": "mobile-esports-2026-viewership-2026-12-24",
+      "date": "2026-12-24",
+      "category": "shooter_mobile",
+      "priority": "high",
+      "region": "全球",
+      "region_en": "Global",
+      "game": "PUBG Mobile",
+      "game_en": "PUBG Mobile",
+      "is_update": false,
+      "title": "2026手游电竞观看榜：PUBG Mobile世界杯与全球总决赛双双进前十",
+      "title_en": "PUBG Mobile World Cup and Global Championship both crack 2026 top-10 mobile esports",
+      "summary": "Esports Charts年度回顾显示，PUBG Mobile世界杯2026、PUBG Mobile全球总决赛2026与Free Fire世界系列赛全球总决赛均进入观看时长前十，Free Fire世界赛还创下该游戏观看时长新纪录。💡 洞察：射击手游在电竞观看量上持续压过多数品类，说明赛事仍是中东和东南亚市场拉新与品牌曝光的核心抓手。",
+      "summary_en": "Esports Charts' 2026 year in review shows PUBG Mobile World Cup 2026, PUBG Mobile Global Championship 2026 and Free Fire World Series Global Finals all ranked in the top 10 by hours watched, with Free Fire setting a new watch-time record. 💡 Insight: Shooter mobile esports keeps outdrawing most genres, confirming tournaments remain a core acquisition and brand channel in MENA and SEA.",
+      "url": "https://escharts.com/news/top-mobile-esports-tournaments-2026",
+      "source_name": "Esports Charts",
+      "sources": [
+        {
+          "name": "Esports Charts",
+          "url": "https://escharts.com/news/top-mobile-esports-tournaments-2026"
+        },
+        {
+          "name": "REDX Game",
+          "url": "https://redxgame.com/blog/pubg-mobile/pubg-mobile-2027-roadmap-erangel-regen-and-godzilla-x-kong"
+        },
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=m_IDSig9WOM"
+        }
+      ]
+    },
+    {
+      "id": "delta-force-winter-fest-2026-12-24",
+      "date": "2026-12-24",
+      "category": "shooter_mobile",
+      "priority": "high",
+      "region": "全球",
+      "region_en": "Global",
+      "game": "三角洲行动",
+      "game_en": "Delta Force",
+      "is_update": false,
+      "title": "三角洲行动冬季嘉年华上线：元旦登录送史诗枪皮，多档活动跨年",
+      "title_en": "Delta Force Winter Fest brings free Epic skin and cross-year events",
+      "summary": "三角洲行动冬季嘉年华从12月11日持续到2027年1月26日，元旦登录即可领取史诗级MCX战术装甲枪皮，假日街机模式12月29日结束，多数圣诞活动1月3日截止，新行动AZ3 Supercritical延续至1月26日。💡 洞察：用免费史诗皮肤和分档截止时间制造登录节奏，是跨年拉活跃和留存的标准打法，对中东和全球发行团队的节日运营排期有参考价值。",
+      "summary_en": "Delta Force's Winter Fest runs from December 11 to January 26, 2027, with a free Epic MCX Tactical Armor skin for New Year's Day logins, Holiday Arcade modes ending December 29, most Christmas events closing January 3, and the new AZ3 Supercritical operation running through January 26. 💡 Insight: Staggered event deadlines plus a free Epic skin are a proven holiday retention playbook worth mirroring in MENA and global seasonal calendars.",
+      "url": "https://igamemag.com/delta-force-winter-events-2026",
+      "source_name": "iGameMag",
+      "sources": [
+        {
+          "name": "iGameMag",
+          "url": "https://igamemag.com/delta-force-winter-events-2026"
+        },
+        {
+          "name": "Denfaminicogamer",
+          "url": "https://news.denfaminicogamer.jp/news/2612182j"
+        },
+        {
+          "name": "36氪",
+          "url": "https://www.36kr.com/p/3429848880893569"
+        }
+      ]
+    },
+    {
       "id": "arena-breakout-delta-force-crossover-2026-12-24",
       "date": "2026-12-24",
       "category": "shooter_mobile",
@@ -21,68 +129,6 @@
         {
           "name": "应用宝",
           "url": "https://sj.qq.com/topic/88714"
-        }
-      ]
-    },
-    {
-      "id": "tencent-fps-flywheel-delta-force-2026-12-24",
-      "date": "2026-12-24",
-      "category": "shooter_mobile",
-      "priority": "high",
-      "region": "中国",
-      "region_en": "China",
-      "game": "三角洲行动",
-      "game_en": "Delta Force",
-      "is_update": false,
-      "title": "腾讯FPS飞轮：三角洲行动日活破2000万，暗区无限网吧榜前十",
-      "title_en": "Tencent's FPS flywheel: Delta Force hits 20M DAU, Arena Breakout Infinite in top 10",
-      "summary": "36氪复盘腾讯射击赛道：三角洲行动7月日活突破2000万，跻身国内日活前五、流水前三；暗区突围IP全球注册用户超1.8亿，端游暗区突围无限4月底上线首日用户破百万、三个月内稳居网吧热力榜前十；和平精英地铁逃生模式5月1日日活超3700万。💡 洞察：搜打撤与战术射击已成腾讯国内增长主引擎，多端协同把同一IP的用户和流水盘子做大，是海外发行团队最值得对标的组合拳。",
-      "summary_en": "A 36Kr review of Tencent's shooter portfolio shows Delta Force passed 20 million DAU in July, ranking top five in China by DAU and top three by revenue. The Arena Breakout IP has over 180 million registered users globally, while PC title Arena Breakout: Infinite hit 1 million users on day one in late April and stayed in the top 10 of internet-cafe heat charts for three months. 💡 Insight: Extraction and tactical shooters are now Tencent's main domestic growth engine, and multi-platform synergy is expanding the same IP's user and revenue pool, a playbook overseas publishing teams should benchmark.",
-      "url": "https://www.36kr.com/p/3429848880893569",
-      "source_name": "36氪",
-      "sources": [
-        {
-          "name": "36氪",
-          "url": "https://www.36kr.com/p/3429848880893569"
-        },
-        {
-          "name": "36氪",
-          "url": "https://www.36kr.com/p/3380318291289861"
-        },
-        {
-          "name": "IGN",
-          "url": "https://www.ign.com/articles/everything-you-need-to-know-ahead-of-the-delta-force-invitationals-grand-final"
-        }
-      ]
-    },
-    {
-      "id": "pubg-mobile-3pct-payers-29b-2026-12-24",
-      "date": "2026-12-24",
-      "category": "shooter_mobile",
-      "priority": "high",
-      "region": "全球",
-      "region_en": "Global",
-      "game": "PUBG Mobile",
-      "game_en": "PUBG Mobile",
-      "is_update": false,
-      "title": "免费游戏29亿美元真相：3%付费玩家养活全盘",
-      "title_en": "Free games, $29B: the 3% of payers funding everyone",
-      "summary": "视频拆解PUBG Mobile累计流水超150亿美元（含中国版）、部落冲突超100亿美元、Free Fire超40亿美元，三款免费游戏合计约290亿美元；并指出PUBG Mobile在2025年10月无大联动时月流水骤降至约6000万美元。💡 洞察：联动日历就是免费射击游戏的收入引擎，没有大IP活动的月份流水会肉眼可见地塌陷，发行排期必须按联动节奏倒推。",
-      "summary_en": "A breakdown shows PUBG Mobile has grossed over $15 billion lifetime including its China version, Clash of Clans over $10 billion, and Free Fire over $4 billion, roughly $29 billion combined from three free-to-play titles. It also notes PUBG Mobile fell to about $60 million in October 2025, a month with no major collaboration. 💡 Insight: The collab calendar is the revenue engine for free shooters; a quiet month without a big IP event visibly dents the top line, so publishing schedules should be built backward from collab cadence.",
-      "url": "https://www.youtube.com/watch?v=m_IDSig9WOM",
-      "source_name": "YouTube",
-      "sources": [
-        {
-          "name": "YouTube",
-          "url": "https://www.youtube.com/watch?v=m_IDSig9WOM"
-        },
-        {
-          "name": "Inven Global",
-          "url": "https://www.invenglobal.com/articles/30084/pubg-mobile-reveals-2027-plans-with-erangel-regen-and-godzilla-x-kong-collaboration"
-        },
-        {
-          "name": "Yahoo Tech",
-          "url": "https://tech.yahoo.com/gaming/articles/pubg-mobile-battle-royale-regeneration-132525174.html"
         }
       ]
     },
