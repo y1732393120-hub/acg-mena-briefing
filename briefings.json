@@ -2,6 +2,33 @@
   "updated_at": "2026-12-25",
   "items": [
     {
+      "id": "china-acg-mobile-decline-2026-12-25",
+      "date": "2026-12-25",
+      "category": "global_market",
+      "priority": "normal",
+      "region": "中国",
+      "region_en": "China",
+      "game": "中国二次元手游",
+      "game_en": "China ACG Mobile Games",
+      "is_update": false,
+      "title": "国内二次元手游收入连跌三年至260.73亿元，头部新游集体撤往PC",
+      "title_en": "China ACG mobile revenue falls third straight year to RMB 26.07B as hits shift to PC",
+      "summary": "2026年国内二次元移动游戏实销收入260.73亿元同比下降7.81%，腰部以下大面积出清；《明日方舟：终末地》国内PC流水占比近六成，《异环》PS5与PC玩家合占七成，《蓝色星原：旅谣》首日PC收入占比超65%。💡 洞察：二游的钱没有消失而是换了设备，发行与营销团队需要把PC和主机渠道当作主战场而非补充。",
+      "summary_en": "China's domestic ACG mobile game revenue fell 7.81% to RMB 26.073 billion in 2026 with mid-tier titles clearing out; Arknights: Endfield drew nearly 60% of domestic revenue from PC, Neverness to Everness saw PS5 and PC players make up 70%, and Azur Promilia took over 65% of day-one revenue on PC. 💡 Insight: ACG money has not vanished, it has changed devices, so publishing and marketing teams should treat PC and console as primary channels rather than add-ons.",
+      "url": "https://news.qq.com/rain/a/20261220A08O5H00",
+      "source_name": "腾讯新闻",
+      "sources": [
+        {
+          "name": "腾讯新闻",
+          "url": "https://news.qq.com/rain/a/20261220A08O5H00"
+        },
+        {
+          "name": "搜狐",
+          "url": "https://www.sohu.com/a/1116682161_267123"
+        }
+      ]
+    },
+    {
       "id": "pubg-mobile-naruto-collab-2026-12-25",
       "date": "2026-12-25",
       "category": "shooter_mobile",
