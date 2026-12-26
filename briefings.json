@@ -2,6 +2,102 @@
   "updated_at": "2026-12-26",
   "items": [
     {
+      "id": "mena-saudi-gaming-dominance-2026-12-26",
+      "date": "2026-12-26",
+      "category": "mena_market",
+      "priority": "high",
+      "region": "中东",
+      "region_en": "MENA",
+      "game": "中东游戏市场",
+      "game_en": "MENA Gaming Market",
+      "is_update": false,
+      "title": "沙特资本主导中东游戏业，非沙特工作室融资更难",
+      "title_en": "Saudi capital dominates MENA gaming, squeezing non-Saudi studios' fundraising",
+      "summary": "沙特通过 Impact46、Exel 等计划要求参与工作室迁往利雅得，形成对本土开发者的明显倾斜；Roblox 在利雅得设区域总部并与 Savvy 合作，试图把中东 3.8 亿玩家变成创作者。💡 洞察：中东游戏生态正被沙特资本与政策重塑，海外发行商进入该市场需优先考虑与沙特体系绑定。",
+      "summary_en": "Saudi programs like Impact46 and Exel, the latter requiring studios to relocate to Riyadh, create a clear advantage for Saudi-based developers and make fundraising harder for other MENA studios; Roblox is opening a Riyadh regional HQ and partnering with Savvy to turn the region's 380 million gamers into creators. 💡 Insight: Saudi capital and policy are reshaping the MENA gaming ecosystem, so overseas publishers entering the market should prioritize aligning with Saudi institutions.",
+      "url": "https://www.grombi.com/news/key-mena-trends-2026-saudi-ownership-era-the-publisher-debate-roblox-and-the-role-of-98830674b644",
+      "source_name": "Grombi News",
+      "sources": [
+        {
+          "name": "Grombi News",
+          "url": "https://www.grombi.com/news/key-mena-trends-2026-saudi-ownership-era-the-publisher-debate-roblox-and-the-role-of-98830674b644"
+        }
+      ]
+    },
+    {
+      "id": "pubg-mobile-map-the-kingdom-saudi-2026-12-26",
+      "date": "2026-12-26",
+      "category": "mena_market",
+      "priority": "normal",
+      "region": "中东",
+      "region_en": "MENA",
+      "game": "PUBG Mobile",
+      "game_en": "PUBG Mobile",
+      "is_update": false,
+      "title": "PUBG Mobile 沙特地图创作赛收官，四所大学学生参赛",
+      "title_en": "PUBG Mobile wraps Map the Kingdom 2026 contest with Saudi universities",
+      "summary": "PUBG Mobile 与沙特电竞联合会、沙特大学体育联合会合作，在沙特完成 Map the Kingdom 2026 地图创作赛，四所沙特大学学生用 World of Wonder 工具提交作品并评出优胜者。💡 洞察：这是把本地玩家变成内容创作者、绑定沙特官方电竞体系的长期本地化动作，值得中东发行团队借鉴。",
+      "summary_en": "PUBG Mobile concluded its Map the Kingdom 2026 competition in Saudi Arabia with the Saudi Esports Federation and Saudi Universities Sports Federation, with students from four universities building maps via the World of Wonder tool. 💡 Insight: This is a long-term localization play that turns local players into creators and ties the game to Saudi's official esports system, a model worth copying for MENA publishing teams.",
+      "url": "https://www.digitalmahattat.com/pubg-mobile-concludes-map-the-kingdom-2026-competition-and-announces-winners-in-saudi-arabia",
+      "source_name": "Digital Mahattat",
+      "sources": [
+        {
+          "name": "Digital Mahattat",
+          "url": "https://www.digitalmahattat.com/pubg-mobile-concludes-map-the-kingdom-2026-competition-and-announces-winners-in-saudi-arabia"
+        }
+      ]
+    },
+    {
+      "id": "valorant-mobile-china-new-mode-2026-12-26",
+      "date": "2026-12-26",
+      "category": "shooter_mobile",
+      "priority": "normal",
+      "region": "中国",
+      "region_en": "China",
+      "game": "无畏契约手游",
+      "game_en": "VALORANT Mobile",
+      "is_update": false,
+      "title": "无畏契约手游国服测试新瞄准挑战模式，强化枪法训练",
+      "title_en": "VALORANT Mobile China tests new aim-focused challenge mode",
+      "summary": "无畏契约手游国服出现全新游戏模式实机画面，玩家在科幻竞技场中射击发光目标，主打纯枪法挑战；同期 12 月 24 日上线“熊熊的冬日假期”节日内容。💡 洞察：腾讯正用轻量训练模式降低新手门槛、拉长日活，为这款重点射击手游的持续增长补足留存环节。",
+      "summary_en": "Footage shows a new VALORANT Mobile mode in China where players shoot glowing targets in a sci-fi arena, focused purely on mechanical aim; a winter holiday event launched December 24. 💡 Insight: Tencent is using light training modes to lower the entry barrier and lift daily engagement, filling the retention gap for this key shooter title.",
+      "url": "https://www.instagram.com/reel/DhVLc-rBzvs",
+      "source_name": "Strafe Esports",
+      "sources": [
+        {
+          "name": "Strafe Esports",
+          "url": "https://www.instagram.com/reel/DhVLc-rBzvs"
+        },
+        {
+          "name": "沐雨工作室",
+          "url": "https://www.instagram.com/reel/DhM5JGypH8O"
+        }
+      ]
+    },
+    {
+      "id": "arena-breakout-dark-zone-windfall-2026-12-26",
+      "date": "2026-12-26",
+      "category": "shooter_mobile",
+      "priority": "normal",
+      "region": "全球",
+      "region_en": "Global",
+      "game": "暗区突围",
+      "game_en": "Arena Breakout",
+      "is_update": false,
+      "title": "暗区突围圣诞活动上线，送2400外观券与无人机专家",
+      "title_en": "Arena Breakout launches Dark Zone Windfall holiday event with 2,400 vouchers",
+      "summary": "暗区突围于 12 月 25 日开启 Dark Zone Windfall 节日活动，推出精英无人机专家 Goshawk 的 20 次专属抽取赠送，并发放 2400 外观券、武器与服装皮肤及复合箱礼盒，活动持续至元旦。💡 洞察：硬核撤离射击手游正用高价值外观福利拉节日留存，是中东等市场岁末买量窗口的典型运营打法。",
+      "summary_en": "Arena Breakout kicked off its Dark Zone Windfall holiday event on December 25, offering 20 exclusive Goshawk draws for the elite drone specialist plus 2,400 appearance vouchers, weapon and outfit skins, and composite case gift boxes through New Year's. 💡 Insight: Hardcore extraction shooters are using high-value cosmetic giveaways to hold holiday retention, a standard playbook for year-end user acquisition in MENA and beyond.",
+      "url": "https://x.com/Arena__Breakout/status/2135705494493004172",
+      "source_name": "Arena Breakout Official X",
+      "sources": [
+        {
+          "name": "Arena Breakout Official X",
+          "url": "https://x.com/Arena__Breakout/status/2135705494493004172"
+        }
+      ]
+    },
+    {
       "id": "china-overseas-mobile-nov-2026-12-26",
       "date": "2026-12-26",
       "category": "global_market",
