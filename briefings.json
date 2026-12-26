@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "items": [
+    {
+      "id": "china-overseas-new-games-2026-12-27",
+      "date": "2026-12-27",
+      "category": "global_market",
+      "priority": "normal",
+      "region": "全球",
+      "region_en": "Global",
+      "game": "中国手游出海",
+      "game_en": "China Mobile Games Overseas",
+      "is_update": false,
+      "title": "Sensor Tower预计2026年全球新游内购34亿美元，策略类腰斩益智类暴涨",
+      "title_en": "Sensor Tower sees 2026 new-game IAP at $3.4B as strategy halves and puzzle surges",
+      "summary": "Sensor Tower预计2026年全球首年新游内购约34亿美元，策略类新游内购同比减少47%，益智类增长209%，模拟类增长124%。💡 洞察：出海新游品类结构正从SLG转向益智与模拟，发行商需重新评估买量模型与品类组合。",
+      "summary_en": "Sensor Tower expects global first-year new-game IAP of about $3.4 billion in 2026, with strategy new games down 47% year-on-year while puzzle rose 209% and simulation 124%. 💡 Insight: The overseas new-game mix is shifting from SLG toward puzzle and simulation, forcing publishers to rethink user-acquisition models and genre portfolios.",
+      "url": "https://news.qq.com/rain/a/20261222A0FP8700",
+      "source_name": "腾讯新闻",
+      "sources": [
+        {
+          "name": "腾讯新闻",
+          "url": "https://news.qq.com/rain/a/20261222A0FP8700"
+        }
+      ]
+    },
     {
       "id": "mena-saudi-influencer-licensing-2026-12-26",
       "date": "2026-12-26",
@@ -56,6 +79,10 @@
         {
           "name": "17173",
           "url": "https://news.17173.com/content/12192026/171929514.shtml"
+        },
+        {
+          "name": "NewsFusion",
+          "url": "https://www.newsfusion.com/news/86393140/celebrate-the-holidays-in-delta-force-with-the-cozy-winter-exchange"
         }
       ]
     },
