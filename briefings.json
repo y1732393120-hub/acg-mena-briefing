@@ -2,6 +2,64 @@
   "updated_at": "2026-12-26",
   "items": [
     {
+      "id": "mena-saudi-influencer-licensing-2026-12-26",
+      "date": "2026-12-26",
+      "category": "mena_market",
+      "priority": "normal",
+      "region": "中东",
+      "region_en": "MENA",
+      "game": "中东网红营销",
+      "game_en": "MENA Influencer Marketing",
+      "is_update": false,
+      "title": "沙特网红广告需持牌，投放前须核查Mawthooq资质",
+      "title_en": "Saudi influencer ads require licensing; check Mawthooq status",
+      "summary": "沙特网红营销指南指出，当地网红广告受监管，创作者投放一般需持牌，品牌应通过代理与创作者确认最新要求并明确披露赞助内容。💡 洞察：合规是海湾网红投放的隐形门槛，发行团队若忽视持牌与披露要求，可能面临下架与罚款风险，应把资质核查写进投放流程。",
+      "summary_en": "A Saudi influencer marketing guide notes that creator advertising is regulated, creators generally need a license, and brands should confirm current requirements with agencies and creators while clearly disclosing sponsored content. 💡 Insight: Compliance is a hidden barrier in Gulf influencer campaigns, and ignoring licensing or disclosure rules can trigger takedowns and fines, so qualification checks belong in every launch workflow.",
+      "url": "https://hivestudio.net/en/blog/public-relations-events-communications/influencer-marketing-in-saudi-arabia",
+      "source_name": "Hive Studio",
+      "sources": [
+        {
+          "name": "Hive Studio",
+          "url": "https://hivestudio.net/en/blog/public-relations-events-communications/influencer-marketing-in-saudi-arabia"
+        },
+        {
+          "name": "Hypein",
+          "url": "https://hypein.me/blog/tiktok-influencer-marketing-uae-saudi-arabia"
+        },
+        {
+          "name": "Communicate Online",
+          "url": "https://communicateonline.me/insights/mena-advertising-recovery-to-reinvention"
+        }
+      ]
+    },
+    {
+      "id": "delta-force-tencent-q3-dau-2026-12-26",
+      "date": "2026-12-26",
+      "category": "shooter_mobile",
+      "priority": "high",
+      "region": "中国",
+      "region_en": "China",
+      "game": "三角洲行动",
+      "game_en": "Delta Force",
+      "is_update": false,
+      "title": "腾讯Q3：三角洲行动日活同比增超50%，峰值破5800万",
+      "title_en": "Tencent Q3: Delta Force DAU up over 50%, peak tops 58M",
+      "summary": "腾讯2026年三季度财报显示，三角洲行动日活同比增长超50%并创历史新高，10月峰值日活突破5800万，与无畏契约手游、王者荣耀共同拉动国内游戏收入增长11%。💡 洞察：搜打撤品类在中国已跑出国民级体量，三角洲行动成为腾讯下一阶段增长的核心引擎，海外发行团队可将其视为重点对标产品。",
+      "summary_en": "Tencent's Q3 2026 results show Delta Force DAU grew over 50% year-on-year to a record high, with peak DAU exceeding 58 million in October, helping drive 11% domestic games revenue growth alongside VALORANT Mobile and Honor of Kings. 💡 Insight: Extraction shooters have reached mass-market scale in China, making Delta Force Tencent's key growth engine and a benchmark for overseas publishing teams.",
+      "url": "https://www.tipranks.com/stocks/gb:0lea/earnings/q3-2026-report",
+      "source_name": "TipRanks",
+      "sources": [
+        {
+          "name": "TipRanks",
+          "url": "https://www.tipranks.com/stocks/gb:0lea/earnings/q3-2026-report"
+        },
+        {
+          "name": "17173",
+          "url": "https://news.17173.com/content/12192026/171929514.shtml"
+        }
+      ]
+    },
+    {
       "id": "mena-saudi-gaming-dominance-2026-12-26",
       "date": "2026-12-26",
       "category": "mena_market",
@@ -71,6 +129,10 @@
         {
           "name": "沐雨工作室",
           "url": "https://www.instagram.com/reel/DhM5JGypH8O"
+        },
+        {
+          "name": "GamerScroll",
+          "url": "https://gamerscroll.com/zh-cn/rankings"
         }
       ]
     },
@@ -117,52 +179,6 @@
         {
           "name": "网易",
           "url": "https://www.163.com/dy/article/LEPE70KP05568DTV.html"
-        }
-      ]
-    },
-    {
-      "id": "mena-gcc-influencer-market-2026-12-26",
-      "date": "2026-12-26",
-      "category": "mena_market",
-      "priority": "normal",
-      "region": "中东",
-      "region_en": "MENA",
-      "game": "中东网红营销",
-      "game_en": "MENA Influencer Marketing",
-      "is_update": false,
-      "title": "海湾网红营销市场2032年将达7.7亿美元，沙特占四成支出",
-      "title_en": "GCC influencer market to hit $771.6M by 2032, Saudi takes 40%",
-      "summary": "PS Market Research预计海湾合作委员会网红营销市场将从2026年的3.562亿美元增至2032年的7.716亿美元，沙特约占海湾支出的40%，并受Mawthooq强制牌照制度约束。💡 洞察：中东买量越来越依赖本地网红，牌照合规和真实受众核验是发行团队投放前必须做好的功课。",
-      "summary_en": "PS Market Research projects the GCC influencer marketing market to grow from $356.2 million in 2026 to $771.6 million by 2032, with Saudi Arabia taking roughly 40 percent of spend under the mandatory Mawthooq licensing system. 💡 Insight: MENA user acquisition increasingly runs through local creators, making licensing compliance and audience verification essential before spending.",
-      "url": "https://communicateonline.me/insights/mena-advertising-recovery-to-reinvention",
-      "source_name": "Communicate Online",
-      "sources": [
-        {
-          "name": "Communicate Online",
-          "url": "https://communicateonline.me/insights/mena-advertising-recovery-to-reinvention"
-        }
-      ]
-    },
-    {
-      "id": "delta-force-anti-cheat-review-2026-12-26",
-      "date": "2026-12-26",
-      "category": "shooter_mobile",
-      "priority": "normal",
-      "region": "中国",
-      "region_en": "China",
-      "game": "三角洲行动",
-      "game_en": "Delta Force",
-      "is_update": false,
-      "title": "三角洲行动公布雷达透视外挂打击阶段回顾，反作弊治理持续加码",
-      "title_en": "Delta Force publishes radar and wallhack crackdown progress report",
-      "summary": "三角洲行动官方发布雷达与透视外挂打击专项阶段回顾，披露近期反外挂治理进展并强调持续净化战局环境。💡 洞察：搜打撤品类对公平性极度敏感，反作弊透明度直接影响玩家信任和长线付费意愿。",
-      "summary_en": "Delta Force published a progress report on its crackdown against radar and wallhack cheats, detailing recent enforcement and pledging continued efforts to clean up matches. 💡 Insight: Extraction shooters are highly sensitive to fairness, so transparent anti-cheat enforcement directly protects player trust and long-term spending.",
-      "url": "https://news.17173.com/content/12192026/171929514.shtml",
-      "source_name": "17173",
-      "sources": [
-        {
-          "name": "17173",
-          "url": "https://news.17173.com/content/12192026/171929514.shtml"
         }
       ]
     },
