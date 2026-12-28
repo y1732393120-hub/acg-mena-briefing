@@ -2,6 +2,52 @@
   "updated_at": "2026-12-28",
   "items": [
     {
+      "id": "wuthering-waves-tw-google-play-2026-12-28",
+      "date": "2026-12-28",
+      "category": "acg_core",
+      "priority": "normal",
+      "region": "中国",
+      "region_en": "China",
+      "game": "鸣潮",
+      "game_en": "Wuthering Waves",
+      "is_update": false,
+      "title": "鸣潮4.0台服Google Play四天从54名冲到第7",
+      "title_en": "Wuthering Waves 4.0 climbs from No.54 to No.7 on Taiwan Google Play",
+      "summary": "鸣潮4.0版本12月22日上线后，台湾Google Play畅销榜四天内从第54名升至第7名；同期崩坏：星穹铁道4.8也从第38名升至第9名，但两款在App Store三天后分别回落至第67和第61名。💡 洞察：Google Play名次反映累积消费，App Store反映首日集中付费，跨端二游的版本爆发力更依赖长线留存而非开服冲榜。",
+      "summary_en": "After its December 22 update, Wuthering Waves rose from No.54 to No.7 on Taiwan's Google Play grossing chart in four days; Honkai: Star Rail 4.8 also climbed from No.38 to No.9, but both fell to No.67 and No.61 on the App Store three days later. 💡 Insight: Google Play rankings reflect cumulative spending while the App Store reflects day-one bursts, so cross-platform anime games depend more on retention than launch spikes.",
+      "url": "https://www.ludens.com.tw/taiwan-google-play-grossing-weekly-2026-12-20",
+      "source_name": "Ludens Media",
+      "sources": [
+        {
+          "name": "Ludens Media",
+          "url": "https://www.ludens.com.tw/taiwan-google-play-grossing-weekly-2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "pubg-esports-2027-roadmap-2026-12-28",
+      "date": "2026-12-28",
+      "category": "shooter_mobile",
+      "priority": "high",
+      "region": "全球",
+      "region_en": "Global",
+      "game": "PUBG Mobile",
+      "game_en": "PUBG Mobile",
+      "is_update": false,
+      "title": "PUBG电竞2027大改：取消合作特权，统一积分",
+      "title_en": "PUBG Esports 2027 overhaul ends partner privilege, unifies points",
+      "summary": "PUBG电竞公布2027路线图：PGS扩至32队、覆盖11个赛区，取消合作战队直通特权，改用统一PUBG Esports Points决定PGC名额，全球总决赛奖金200万美元。💡 洞察：赛事体系去特权化，靠成绩说话，对中东和新兴赛区战队是上位窗口，品牌赞助逻辑也要从买席位转向买成绩。",
+      "summary_en": "PUBG Esports' 2027 roadmap expands PGS to 32 teams across 11 regions, scraps partner-team seeding privileges, and uses unified PUBG Esports Points to decide PGC slots with a $2 million prize pool. 💡 Insight: Merit-based qualification opens a path for MENA and emerging-region teams, and shifts sponsor logic from buying slots to backing performance.",
+      "url": "https://custommapposter.com/article/2027-pubg-esports-roadmap-32-team-pgs-11-regions-new-points-gpt-changes/17890",
+      "source_name": "Custom Map Poster",
+      "sources": [
+        {
+          "name": "Custom Map Poster",
+          "url": "https://custommapposter.com/article/2027-pubg-esports-roadmap-32-team-pgs-11-regions-new-points-gpt-changes/17890"
+        }
+      ]
+    },
+    {
       "id": "china-new-games-cross-platform-2026-12-28",
       "date": "2026-12-28",
       "category": "global_market",
