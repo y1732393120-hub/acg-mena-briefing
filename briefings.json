@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "items": [
+    {
+      "id": "savvy-games-group-profile-2026-12-30",
+      "date": "2026-12-30",
+      "category": "mena_market",
+      "priority": "normal",
+      "region": "中东",
+      "region_en": "MENA",
+      "game": "Savvy Games Group",
+      "game_en": "Savvy Games Group",
+      "is_update": false,
+      "title": "沙特主权基金旗下Savvy手握Scopely、沐瞳与ESL FACEIT",
+      "title_en": "Saudi PIF's Savvy controls Scopely, Moonton and ESL FACEIT",
+      "summary": "Savvy Games Group是沙特公共投资基金全资持有的游戏与电竞控股公司，总部利雅得，旗下拥有手游发行商Scopely、沐瞳科技以及全球最大电竞赛事运营商ESL FACEIT Group。💡 洞察：沙特已把发行、研发和赛事运营串成一条链，任何想进中东的射击手游都绕不开与Savvy系资源的合作或竞争。",
+      "summary_en": "Savvy Games Group is a Riyadh-based gaming and esports holding company wholly owned by Saudi Arabia's PIF, controlling mobile publishers Scopely and Moonton plus the world's largest esports operator ESL FACEIT Group. 💡 Insight: Saudi Arabia now links publishing, studios and tournament operations in one chain, so any shooter entering MENA must engage or compete with Savvy-linked assets.",
+      "url": "https://akta.pro/company-profiles/0000m37/savvy-games-group",
+      "source_name": "akta.pro",
+      "sources": [
+        {
+          "name": "akta.pro",
+          "url": "https://akta.pro/company-profiles/0000m37/savvy-games-group"
+        }
+      ]
+    },
     {
       "id": "arena-breakout-global-launch-2026-12-29",
       "date": "2026-12-29",
