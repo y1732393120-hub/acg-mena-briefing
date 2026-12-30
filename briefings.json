@@ -2,22 +2,26 @@
   "updated_at": "2026-12-30",
   "items": [
     {
-      "id": "global-mobile-top-games-2026-appmagic-2026-12-30",
+      "id": "anime-gacha-market-contraction-2026-12-30",
       "date": "2026-12-30",
       "category": "global_market",
-      "priority": "normal",
+      "priority": "high",
       "region": "全球",
       "region_en": "Global",
       "game": "全球手游市场",
       "game_en": "Global Mobile Games Market",
       "is_update": false,
-      "title": "2026全球手游收入榜：王者荣耀12亿美元重回第一",
-      "title_en": "Honor of Kings retakes No.1 on 2026 mobile revenue list at $1.2B",
-      "summary": "AppMagic估算，2026年1月1日至12月22日《王者荣耀》净收入略高于12亿美元重回全球第一，Roblox以10.5亿美元居次，Monopoly GO以9.8亿美元第三但同比降27.4%；榜单不含官网直付与广告收入。💡 洞察：头部产品正把支付迁往官网商店，应用商店榜单已低估真实流水，发行团队评估竞品时应把直付渠道算进去。",
-      "summary_en": "AppMagic estimates Honor of Kings netted just over $1.2 billion from January 1 to December 22, 2026, retaking the global No.1 spot, with Roblox at $1.05 billion and Monopoly GO at $980 million, down 27.4% year-on-year; the ranking excludes direct web payments and ads. 💡 Insight: Top titles are shifting payments to web stores, so app-store charts now understate real revenue and competitive benchmarking should include direct channels.",
-      "url": "https://news.qq.com/rain/a/20261225A0IRVU00",
-      "source_name": "腾讯新闻",
+      "title": "二次元抽卡手游全球收入下滑8.97%，中国市场反增12.17%",
+      "title_en": "Anime gacha games fall 8.97% globally while China market grows 12.17%",
+      "summary": "最新数据显示二次元抽卡手游全球收入下滑8.97%，而中国整体手游市场增长12.17%；米哈游2025年App Store与Google Play收入从17.7亿美元降至9.127亿美元，其中星穹铁道4.055亿、原神3.194亿、绝区零1.621亿，绝区零中国iOS收入较上线峰值跌约88%。💡 洞察：二游大盘见顶、头部厂商内部互相分流已成事实，发行团队应把预算从押注新品转向长线版本运营与跨端变现。",
+      "summary_en": "New data shows anime gacha games fell 8.97% globally while China's overall mobile market grew 12.17%; HoYoverse's App Store and Google Play revenue dropped to $912.7 million in 2025 from $1.77 billion, with Honkai: Star Rail at $405.5 million, Genshin at $319.4 million and Zenless Zone Zero at $162.1 million, the latter down about 88% in China iOS from its launch peak. 💡 Insight: The anime gacha segment has hit a ceiling with top publishers cannibalizing each other, so teams should shift budgets from new-title bets to long-term version operations and cross-platform monetization.",
+      "url": "https://shattered.io/china-anime-gacha-games-fall-8-97-percent-market-grows-12-17-dec-29",
+      "source_name": "Shattered",
       "sources": [
+        {
+          "name": "Shattered",
+          "url": "https://shattered.io/china-anime-gacha-games-fall-8-97-percent-market-grows-12-17-dec-29"
+        },
         {
           "name": "腾讯新闻",
           "url": "https://news.qq.com/rain/a/20261225A0IRVU00"
@@ -25,6 +29,29 @@
         {
           "name": "Palais des Goodies",
           "url": "https://www.palais-des-goodies.fr/blog/actualites-jeux-video/jeux-mobiles-plus-rentables-2026.html"
+        }
+      ]
+    },
+    {
+      "id": "valorant-mobile-china-voice-ban-update-2026-12-30",
+      "date": "2026-12-30",
+      "category": "shooter_mobile",
+      "priority": "normal",
+      "region": "中国",
+      "region_en": "China",
+      "game": "无畏契约手游",
+      "game_en": "VALORANT Mobile",
+      "is_update": false,
+      "title": "无畏契约手游升级封麦机制，组队语音正常用不再误罚",
+      "title_en": "VALORANT Mobile China upgrades voice-ban system to stop false penalties",
+      "summary": "无畏契约手游国服更新语音识别模型与举报流程，新增开麦检测并优化处罚梯度，明确组队语音正常使用不会触发处罚，以改善开黑交流体验。💡 洞察：射击手游的语音治理直接影响组队留存与社区口碑，这类反骚扰机制升级是长线运营的必修课，也为出海版本提供合规模板。",
+      "summary_en": "VALORANT Mobile China has upgraded its voice recognition model and reporting flow, adding mic-activity detection and refined penalty tiers so normal party voice chat no longer triggers penalties, aiming to improve squad communication. 💡 Insight: Voice governance directly affects squad retention and community reputation in shooter mobile, making anti-harassment upgrades a must for long-term operations and a compliance template for overseas builds.",
+      "url": "https://news.17173.com/content/12242026/170453761.shtml",
+      "source_name": "17173",
+      "sources": [
+        {
+          "name": "17173",
+          "url": "https://news.17173.com/content/12242026/170453761.shtml"
         }
       ]
     },
