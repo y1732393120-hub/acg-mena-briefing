@@ -2,6 +2,106 @@
   "updated_at": "2026-12-30",
   "items": [
     {
+      "id": "global-mobile-top-games-2026-appmagic-2026-12-30",
+      "date": "2026-12-30",
+      "category": "global_market",
+      "priority": "normal",
+      "region": "全球",
+      "region_en": "Global",
+      "game": "全球手游市场",
+      "game_en": "Global Mobile Games Market",
+      "is_update": false,
+      "title": "2026全球手游收入榜：王者荣耀12亿美元重回第一",
+      "title_en": "Honor of Kings retakes No.1 on 2026 mobile revenue list at $1.2B",
+      "summary": "AppMagic估算，2026年1月1日至12月22日《王者荣耀》净收入略高于12亿美元重回全球第一，Roblox以10.5亿美元居次，Monopoly GO以9.8亿美元第三但同比降27.4%；榜单不含官网直付与广告收入。💡 洞察：头部产品正把支付迁往官网商店，应用商店榜单已低估真实流水，发行团队评估竞品时应把直付渠道算进去。",
+      "summary_en": "AppMagic estimates Honor of Kings netted just over $1.2 billion from January 1 to December 22, 2026, retaking the global No.1 spot, with Roblox at $1.05 billion and Monopoly GO at $980 million, down 27.4% year-on-year; the ranking excludes direct web payments and ads. 💡 Insight: Top titles are shifting payments to web stores, so app-store charts now understate real revenue and competitive benchmarking should include direct channels.",
+      "url": "https://news.qq.com/rain/a/20261225A0IRVU00",
+      "source_name": "腾讯新闻",
+      "sources": [
+        {
+          "name": "腾讯新闻",
+          "url": "https://news.qq.com/rain/a/20261225A0IRVU00"
+        },
+        {
+          "name": "Palais des Goodies",
+          "url": "https://www.palais-des-goodies.fr/blog/actualites-jeux-video/jeux-mobiles-plus-rentables-2026.html"
+        }
+      ]
+    },
+    {
+      "id": "mena-influencer-audience-risk-2026-12-30",
+      "date": "2026-12-30",
+      "category": "mena_market",
+      "priority": "normal",
+      "region": "中东",
+      "region_en": "MENA",
+      "game": "中东网红营销",
+      "game_en": "MENA Influencer Marketing",
+      "is_update": false,
+      "title": "中东网红投放前先查真实受众，假粉占质量问题56.5%",
+      "title_en": "Check real audience before MENA influencer deals; fake followers drive 56.5% of quality issues",
+      "summary": "Influencer Marketing Hub 2026调研显示，假粉或机器人粉丝占营销人员报告的质量与欺诈问题的56.5%；中东投放实操建议核查创作者受众所在地与评论方言，避免为开罗受众支付利雅得预算。💡 洞察：沙特网红广告已需持牌，叠加假粉风险，发行团队应把受众核验与资质核查写进投放SOP。",
+      "summary_en": "Influencer Marketing Hub's 2026 survey found fake or bot followers account for 56.5% of reported fraud and quality issues; MENA playbooks now advise checking where a creator's audience actually lives and which dialect they comment in, so Riyadh budgets do not buy Cairo reach. 💡 Insight: With Saudi influencer ads already requiring a licence and fake followers a persistent risk, publishers should bake audience verification and licence checks into their campaign SOP.",
+      "url": "https://thedar.ai/en/blogs/before-you-sign-an-influencer-audience-results-risk",
+      "source_name": "The Dar",
+      "sources": [
+        {
+          "name": "The Dar",
+          "url": "https://thedar.ai/en/blogs/before-you-sign-an-influencer-audience-results-risk"
+        }
+      ]
+    },
+    {
+      "id": "pubg-mobile-2026-esports-watchtime-2026-12-30",
+      "date": "2026-12-30",
+      "category": "shooter_mobile",
+      "priority": "high",
+      "region": "全球",
+      "region_en": "Global",
+      "game": "PUBG Mobile",
+      "game_en": "PUBG Mobile",
+      "is_update": false,
+      "title": "PUBG Mobile 2026赛事观看时长挤进移动电竞前十",
+      "title_en": "PUBG Mobile 2026 events rank among top mobile esports by watch time",
+      "summary": "Esports Charts年度复盘显示，PUBG Mobile世界杯2026与全球冠军赛2026均进入移动电竞赛事观看时长前十，Free Fire全球总决赛观看时长同比提升约45%并创自身纪录；PUBG Mobile全球冠军赛由韩国Dplus KIA夺冠，印地语直播观看时长占比从18.2%升至28.8%。💡 洞察：南亚与中东语种直播正在成为射击手游赛事增量的关键，发行团队可把本地语种解说当作拉新与赞助卖点。",
+      "summary_en": "Esports Charts' 2026 year-in-review puts PUBG Mobile World Cup 2026 and Global Championship 2026 among the top 10 mobile esports events by hours watched, while Free Fire's Global Finals set a new watch-time record up about 45%; Dplus KIA won PMGC 2026 and Hindi broadcasts rose to 28.8% of hours watched from 18.2%. 💡 Insight: South Asian and MENA-language broadcasts are becoming the growth engine for shooter esports, making local-language casting a sponsor and acquisition selling point.",
+      "url": "https://escharts.com/news/top-mobile-esports-tournaments-2026",
+      "source_name": "Esports Charts",
+      "sources": [
+        {
+          "name": "Esports Charts",
+          "url": "https://escharts.com/news/top-mobile-esports-tournaments-2026"
+        },
+        {
+          "name": "Linea Laterale (Facebook)",
+          "url": "https://www.facebook.com/linealateraleit/posts/the-number-that-will-get-quoted-in-january-the-m7-world-championship-peaked-at-5/1470841245209315"
+        }
+      ]
+    },
+    {
+      "id": "arena-breakout-infinite-s8-recoil-2026-12-30",
+      "date": "2026-12-30",
+      "category": "shooter_mobile",
+      "priority": "high",
+      "region": "全球",
+      "region_en": "Global",
+      "game": "暗区突围",
+      "game_en": "Arena Breakout",
+      "is_update": true,
+      "title": "暗区突围无限S8取消自动压枪，1月5日上线两张新图",
+      "title_en": "Arena Breakout Infinite S8 drops auto recoil, adds two maps Jan 5",
+      "summary": "《暗区突围：无限》第8赛季「暗面」定档2027年1月5日，官方称是端游史上最大更新：全面取消自动后座力补偿，改为每把枪独立弹道；新增「电视台：实验室」与「湾区」两张地图，以及双人合作、纯PvE和1v1模式。💡 洞察：硬核化改动能拉高留存与付费深度，但也会筛掉一批休闲玩家，出海营销需提前管理预期。",
+      "summary_en": "Arena Breakout: Infinite Season 8 'Undercurrent' launches January 5, 2027, billed as its biggest PC update: auto recoil compensation is removed in favor of per-weapon recoil patterns, plus two new maps (TV Station: Lab, Bay Area) and Duos, PvE and 1v1 modes. 💡 Insight: Hardcore tuning can lift retention and spend depth but will filter casual players, so overseas marketing should set expectations early.",
+      "url": "https://outsidergaming.com/arena-breakout-infinite-season-8-release-date",
+      "source_name": "Outsider Gaming",
+      "sources": [
+        {
+          "name": "Outsider Gaming",
+          "url": "https://outsidergaming.com/arena-breakout-infinite-season-8-release-date"
+        }
+      ]
+    },
+    {
       "id": "savvy-games-group-profile-2026-12-30",
       "date": "2026-12-30",
       "category": "mena_market",
