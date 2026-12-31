@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "items": [
+    {
+      "id": "mena-creators-esports-fandom-2027-01-01",
+      "date": "2027-01-01",
+      "category": "mena_market",
+      "priority": "normal",
+      "region": "中东",
+      "region_en": "MENA",
+      "game": "中东电竞生态",
+      "game_en": "MENA Esports Ecosystem",
+      "is_update": false,
+      "title": "海湾创作者用阿语直播填补赛事空窗，PUBG Mobile等成主力内容",
+      "title_en": "GCC creators fill esports off-season with Arabic watch parties for PUBG Mobile",
+      "summary": "Bigo Live成为2026电竞世界杯中东官方内容伙伴，为PUBG Mobile、王者荣耀等提供阿语观赛派对；沙特、阿联酋等六国创作者在赛事空窗期维持粉丝活跃。💡 洞察：中东电竞营销正从赛事赞助转向全年创作者运营，品牌方应把预算从单次赛事投放转向长期阿语主播合作。",
+      "summary_en": "Bigo Live served as the official MENA content partner for the 2026 Esports World Cup, running Arabic watch parties for PUBG Mobile and Honor of Kings, while creators across six GCC countries keep fans engaged between tournaments. 💡 Insight: MENA esports marketing is shifting from event sponsorship to year-round creator operations, so brands should move budget from one-off events to long-term Arabic streamer partnerships.",
+      "url": "https://tbreak.com/how-gcc-gaming-creators-keep-esports-fandom-alive-all-year",
+      "source_name": "Tbreak",
+      "sources": [
+        {
+          "name": "Tbreak",
+          "url": "https://tbreak.com/how-gcc-gaming-creators-keep-esports-fandom-alive-all-year"
+        }
+      ]
+    },
     {
       "id": "mena-gaming-ownership-shift-2026-12-31",
       "date": "2026-12-31",
@@ -179,6 +202,10 @@
         {
           "name": "Linea Laterale (Facebook)",
           "url": "https://www.facebook.com/linealateraleit/posts/the-number-that-will-get-quoted-in-january-the-m7-world-championship-peaked-at-5/1470841245209315"
+        },
+        {
+          "name": "Playindo",
+          "url": "https://home.playindo.com/en/news/most-watched-esports-game-2026-mlbb"
         }
       ]
     },
