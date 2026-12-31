@@ -2,6 +2,52 @@
   "updated_at": "2026-12-31",
   "items": [
     {
+      "id": "mena-saudi-ownership-era-2026-12-31",
+      "date": "2026-12-31",
+      "category": "mena_market",
+      "priority": "high",
+      "region": "中东",
+      "region_en": "MENA",
+      "game": "中东游戏市场",
+      "game_en": "MENA Games Market",
+      "is_update": false,
+      "title": "沙特从投资转向拥有游戏业，PIF完成550亿美元EA收购",
+      "title_en": "Saudi Arabia shifts from investing to owning games, PIF completes $55B EA buyout",
+      "summary": "PocketGamer.biz年度盘点指出，沙特PIF完成550亿美元EA收购，标志中东游戏业进入沙特所有权时代，同时Roblox计划在利雅得设区域总部，目标将中东3.8亿玩家转化为创作者。💡 洞察：沙特资本正从财务投资转向产业控制，非沙特工作室融资难度加大，出海团队需重新评估中东合作策略。",
+      "summary_en": "PocketGamer.biz's year-in-review notes Saudi PIF completed its $55 billion EA buyout, marking a Saudi ownership era in MENA gaming, while Roblox plans a Riyadh regional HQ to turn the region's 380 million gamers into creators. 💡 Insight: Saudi capital is shifting from financial investment to industry control, making fundraising harder for non-Saudi studios and forcing overseas teams to rethink MENA partnership strategies.",
+      "url": "https://www.pocketgamer.biz/key-mena-trends-2026-saudi-ownership-era-the-publisher-debate-roblox-and-the-role-of-ai",
+      "source_name": "PocketGamer.biz",
+      "sources": [
+        {
+          "name": "PocketGamer.biz",
+          "url": "https://www.pocketgamer.biz/key-mena-trends-2026-saudi-ownership-era-the-publisher-debate-roblox-and-the-role-of-ai"
+        }
+      ]
+    },
+    {
+      "id": "global-mobile-top10-revenue-drop-2026-12-31",
+      "date": "2026-12-31",
+      "category": "global_market",
+      "priority": "high",
+      "region": "全球",
+      "region_en": "Global",
+      "game": "全球手游市场",
+      "game_en": "Global Mobile Games Market",
+      "is_update": false,
+      "title": "2026全球手游Top10收入跌13.5%，王者荣耀重回第一",
+      "title_en": "Global top 10 mobile games revenue falls 13.5% in 2026, Honor of Kings retakes No.1",
+      "summary": "AppMagic数据显示，2026年全球手游收入Top10双端总支出同比大跌13.5%，仅两款游戏进入十亿美元俱乐部，王者荣耀以超12亿美元重回第一。💡 洞察：渠道税和官网直充分流正在重塑收入统计，厂商需关注D2C渠道对真实流水的贡献。",
+      "summary_en": "AppMagic data shows global top 10 mobile games' combined store spending fell 13.5% year-on-year in 2026, with only two titles crossing $1 billion and Honor of Kings retaking No.1 with over $1.2 billion. 💡 Insight: Store fees and direct-to-consumer payments are reshaping revenue reporting, and publishers must track D2C contribution to true gross revenue.",
+      "url": "https://m.21jingji.com/article/20261229/herald/4ae30096e269d0a7d639c45fba58fef9.html",
+      "source_name": "21财经",
+      "sources": [
+        {
+          "name": "21财经",
+          "url": "https://m.21jingji.com/article/20261229/herald/4ae30096e269d0a7d639c45fba58fef9.html"
+        }
+      ]
+    },
+    {
       "id": "anime-gacha-market-contraction-2026-12-30",
       "date": "2026-12-30",
       "category": "global_market",
