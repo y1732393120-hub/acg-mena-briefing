@@ -2,25 +2,52 @@
   "updated_at": "2026-12-31",
   "items": [
     {
-      "id": "mena-saudi-ownership-era-2026-12-31",
+      "id": "mena-gaming-ownership-shift-2026-12-31",
       "date": "2026-12-31",
       "category": "mena_market",
       "priority": "high",
       "region": "中东",
       "region_en": "MENA",
       "game": "中东游戏市场",
-      "game_en": "MENA Games Market",
+      "game_en": "MENA Gaming Market",
       "is_update": false,
-      "title": "沙特从投资转向拥有游戏业，PIF完成550亿美元EA收购",
-      "title_en": "Saudi Arabia shifts from investing to owning games, PIF completes $55B EA buyout",
-      "summary": "PocketGamer.biz年度盘点指出，沙特PIF完成550亿美元EA收购，标志中东游戏业进入沙特所有权时代，同时Roblox计划在利雅得设区域总部，目标将中东3.8亿玩家转化为创作者。💡 洞察：沙特资本正从财务投资转向产业控制，非沙特工作室融资难度加大，出海团队需重新评估中东合作策略。",
-      "summary_en": "PocketGamer.biz's year-in-review notes Saudi PIF completed its $55 billion EA buyout, marking a Saudi ownership era in MENA gaming, while Roblox plans a Riyadh regional HQ to turn the region's 380 million gamers into creators. 💡 Insight: Saudi capital is shifting from financial investment to industry control, making fundraising harder for non-Saudi studios and forcing overseas teams to rethink MENA partnership strategies.",
-      "url": "https://www.pocketgamer.biz/key-mena-trends-2026-saudi-ownership-era-the-publisher-debate-roblox-and-the-role-of-ai",
-      "source_name": "PocketGamer.biz",
+      "title": "中东游戏业从资本转向人才，本地IP占比不足2%",
+      "title_en": "MENA gaming shifts from capital to talent, local IP under 2%",
+      "summary": "Roblox计划在利雅得设区域总部，其区域总经理指出中东地区不到2%的游戏属于本地IP，制约因素正从资本转向人才。💡 洞察：沙特资本买遍全球后，下一阶段的瓶颈是本地制作和运营人才，发行商可借此切入培训与本地化合作。",
+      "summary_en": "Roblox plans a Riyadh regional HQ, and its regional GM notes under 2% of MENA games are locally owned IP, with the binding constraint shifting from capital to people. 💡 Insight: After Saudi capital buys its way into global gaming, the next bottleneck is local production and operations talent, an opening for publishers in training and localization partnerships.",
+      "url": "https://www.ubi-mena.com/post/gulf-executive-digest-28-december-2026",
+      "source_name": "UBI MENA",
       "sources": [
+        {
+          "name": "UBI MENA",
+          "url": "https://www.ubi-mena.com/post/gulf-executive-digest-28-december-2026"
+        },
         {
           "name": "PocketGamer.biz",
           "url": "https://www.pocketgamer.biz/key-mena-trends-2026-saudi-ownership-era-the-publisher-debate-roblox-and-the-role-of-ai"
+        }
+      ]
+    },
+    {
+      "id": "tencent-shooter-dominance-2026-12-31",
+      "date": "2026-12-31",
+      "category": "shooter_mobile",
+      "priority": "high",
+      "region": "中国",
+      "region_en": "China",
+      "game": "三角洲行动",
+      "game_en": "Delta Force",
+      "is_update": false,
+      "title": "腾讯包揽国内射击手游前七，射击收入首超MOBA",
+      "title_en": "Tencent sweeps top 7 China shooter mobile games, shooters overtake MOBA",
+      "summary": "2026年中国游戏产业报告显示，射击类占国内手游收入24.23%首次超过MOBA的19.72%，腾讯一家包揽射击手游前七，三角洲行动和无畏契约手游收入分别增长56%和270%。💡 洞察：射击品类已成中国手游第一大盘，腾讯的统治力短期内无人能撼动。",
+      "summary_en": "China's 2026 game industry report shows shooters took 24.23% of domestic mobile game revenue, overtaking MOBA at 19.72% for the first time, with Tencent sweeping the top seven shooter titles and Delta Force and VALORANT Mobile growing 56% and 270% respectively. 💡 Insight: Shooters are now China's largest mobile game category, and Tencent's dominance looks unassailable in the near term.",
+      "url": "https://www.36kr.com/p/4131680347907589",
+      "source_name": "36氪",
+      "sources": [
+        {
+          "name": "36氪",
+          "url": "https://www.36kr.com/p/4131680347907589"
         }
       ]
     },
@@ -98,6 +125,10 @@
         {
           "name": "17173",
           "url": "https://news.17173.com/content/12242026/170453761.shtml"
+        },
+        {
+          "name": "Endgame Tools",
+          "url": "https://endgametools.com/pt-BR/valorant/news/valorant-mobile-release-date"
         }
       ]
     },
@@ -1934,6 +1965,10 @@
         {
           "name": "鸣潮 Wiki/Fandom",
           "url": "https://wutheringwaves.fandom.com/zh/wiki/%E7%89%88%E6%9C%AC/4.0?variant=zh-hant"
+        },
+        {
+          "name": "FandomWire",
+          "url": "https://fandomwire.com/wuthering-waves-cairn-version-4-1-banners"
         }
       ],
       "title_en": "Wuthering Waves version 4.0 launches December 22 with two new five-stars",
@@ -2209,6 +2244,10 @@
         {
           "name": "NMIA 尼未亞",
           "url": "https://nmiagaming.com/news?platform=android"
+        },
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/zenless-zone-zero-version-3-5-update-in-our-times-launches-january-13-2027"
         }
       ],
       "title_en": "Zenless Zone Zero 3.4 launches December 2 with Honkai: Star Rail crossover and free S-rank Robin",
