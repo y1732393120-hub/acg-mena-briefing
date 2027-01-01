@@ -2,6 +2,33 @@
   "updated_at": "2027-01-01",
   "items": [
     {
+      "id": "tencent-2026-five-hits-shooter-share-2027-01-01",
+      "date": "2027-01-01",
+      "category": "global_market",
+      "priority": "high",
+      "region": "中国",
+      "region_en": "China",
+      "game": "腾讯游戏",
+      "game_en": "Tencent Games",
+      "is_update": false,
+      "title": "腾讯2026自研六款爆五款，射击收入占比首超MOBA",
+      "title_en": "Tencent 2026: five of six self-developed hits, shooters overtake MOBA",
+      "summary": "2026年中国游戏产业报告显示，射击类占国内TOP100手游收入24.23%首超MOBA的19.72%，腾讯包揽射击手游前七，三角洲行动与无畏契约源能行动收入分别增56%和270%。💡 洞察：射击品类结构性上位，意味着中东等海外市场的射击发行与电竞投入回报预期同步抬升。",
+      "summary_en": "China's 2026 game industry report shows shooters took 24.23% of top-100 mobile game revenue, overtaking MOBA's 19.72%; Tencent holds the top seven shooter titles, with Delta Force and Valorant Mobile up 56% and 270%. 💡 Insight: Shooters' structural rise lifts the return outlook for shooter publishing and esports investment in MENA and beyond.",
+      "url": "https://global.baijingapp.com/article/tencent-games-2026-five-hits-of-six-honor-of-kings-world",
+      "source_name": "白鲸出海",
+      "sources": [
+        {
+          "name": "白鲸出海",
+          "url": "https://global.baijingapp.com/article/tencent-games-2026-five-hits-of-six-honor-of-kings-world"
+        },
+        {
+          "name": "36氪",
+          "url": "https://www.36kr.com/p/4131680347907589"
+        }
+      ]
+    },
+    {
       "id": "wuthering-waves-600m-2027-01-01",
       "date": "2027-01-01",
       "category": "acg_core",
