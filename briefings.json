@@ -1,6 +1,33 @@
 {
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "items": [
+    {
+      "id": "tencent-quanjia-tuji-shutdown-2027-01-02",
+      "date": "2027-01-02",
+      "category": "breaking_radar",
+      "priority": "normal",
+      "region": "中国",
+      "region_en": "China",
+      "game": "全民突击",
+      "game_en": "Quanjia Tuji",
+      "is_update": false,
+      "title": "腾讯全民突击运营11年后正式停服",
+      "title_en": "Tencent Shuts Down Quanjia Tuji After 11 Years of Operation",
+      "summary": "腾讯旗下射击手游《全民突击》在运营11年后正式停服，该作2015年曾位居中国iOS及Google Play手游收入榜第二，是《和平精英》上线前腾讯射击手游的门面产品。💡 洞察：老一代射击手游退场，腾讯射击矩阵已由和平精英、三角洲行动和无畏契约手游接棒，反映品类迭代加速。",
+      "summary_en": "Tencent's shooter mobile game Quanjia Tuji has officially shut down after 11 years; it ranked second on China's iOS and Google Play grossing charts in 2015 and was Tencent's flagship shooter before PUBG Mobile's rise. 💡 Insight: The exit of a legacy shooter shows Tencent's shooter portfolio has been handed over to PUBG Mobile, Delta Force and Valorant Mobile, signaling faster genre turnover.",
+      "url": "https://www.163.com/dy/article/LFDFPF9305568W0A.html",
+      "source_name": "网易订阅",
+      "sources": [
+        {
+          "name": "网易订阅",
+          "url": "https://www.163.com/dy/article/LFDFPF9305568W0A.html"
+        },
+        {
+          "name": "网易订阅",
+          "url": "https://www.163.com/dy/article/LFCRSJKD0519QIKK.html"
+        }
+      ]
+    },
     {
       "id": "tencent-2026-five-hits-shooter-share-2027-01-01",
       "date": "2027-01-01",
@@ -310,6 +337,10 @@
         {
           "name": "澎薄社",
           "url": "https://www.instagram.com/p/DheuFyNCwmY"
+        },
+        {
+          "name": "Yahoo Taiwan",
+          "url": "https://tw.stock.yahoo.com/news/arena-breakout-infinite-%E7%AC%AC-8-004006601.html"
         }
       ]
     },
@@ -468,6 +499,10 @@
         {
           "name": "Custom Map Poster",
           "url": "https://custommapposter.com/article/2027-pubg-esports-roadmap-32-team-pgs-11-regions-new-points-gpt-changes/17890"
+        },
+        {
+          "name": "White Market News",
+          "url": "https://news.white.market/latest/pubg-mobile-4-8-update-launches-january-14-2027"
         }
       ]
     },
@@ -6928,8 +6963,6 @@
     "怪物猎人：旅人 (Monster Hunter Outlanders)",
     "Drunken Goddess Reflux",
     "王国之心4 (Kingdom Hearts IV)",
-    "红色沙漠 (Crimson Desert)",
-    "弹丸论破 2x2 (Danganronpa 2x2)",
-    "怪物客栈 (Monsterest)"
+    "红色沙漠 (Crimson Desert)"
   ]
 }
