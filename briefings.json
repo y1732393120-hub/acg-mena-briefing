@@ -2,7 +2,53 @@
   "updated_at": "2027-01-01",
   "items": [
     {
-      "id": "mena-creators-esports-fandom-2027-01-01",
+      "id": "wuthering-waves-600m-2027-01-01",
+      "date": "2027-01-01",
+      "category": "acg_core",
+      "priority": "normal",
+      "region": "全球",
+      "region_en": "Global",
+      "game": "鸣潮",
+      "game_en": "Wuthering Waves",
+      "is_update": false,
+      "title": "鸣潮全球收入破6亿美元，日韩美贡献近八成海外收入",
+      "title_en": "Wuthering Waves tops $600M globally, Japan, Korea and US drive 80%",
+      "summary": "库洛《鸣潮》截至2026年6月底全球累计收入突破6亿美元，6月海外移动端月收入超3300万美元、环比增约30%，日本、韩国、美国分别以38%、28%、13%的营收占比贡献近八成海外收入；Steam与PlayStation海外累计销量或拥有量突破350万份。💡 洞察：鸣潮靠日韩高ARPU市场站稳一线，但营收高度依赖单一产品，中东等新兴市场尚未成为主力，后续新品能否接棒决定库洛能否守住梯队。",
+      "summary_en": "Kuro Games' Wuthering Waves passed $600 million in cumulative global revenue by end-June 2026, with June overseas mobile revenue above $33 million, up about 30% month on month, and Japan, Korea and the US contributing 38%, 28% and 13% of overseas revenue; Steam and PlayStation overseas units topped 3.5 million. 💡 Insight: Wuthering Waves has secured a top-tier position via high-ARPU Japan and Korea, but its revenue is concentrated in one title and MENA is not yet a major market, so follow-up titles will decide whether Kuro holds its tier.",
+      "url": "https://www.sohu.com/a/1121462053_122348420",
+      "source_name": "搜狐",
+      "sources": [
+        {
+          "name": "搜狐",
+          "url": "https://www.sohu.com/a/1121462053_122348420"
+        }
+      ]
+    },
+    {
+      "id": "mena-tiktok-influencer-guide-2027-01-01",
+      "date": "2027-01-01",
+      "category": "mena_market",
+      "priority": "normal",
+      "region": "中东",
+      "region_en": "MENA",
+      "game": "中东网红营销",
+      "game_en": "MENA Influencer Marketing",
+      "is_update": false,
+      "title": "中东TikTok投放指南：先看方言受众，再查假粉与广告披露",
+      "title_en": "MENA TikTok guide: match dialect audiences, vet fake followers and ad disclosure",
+      "summary": "AllTargeting发布2027中东TikTok网红营销指南，强调按国家、城市、年龄、语言和方言筛选创作者，沙特方言创作者与埃及创作者受众不可互换；投放前需核查近期平均播放量、受众国家与年龄、假粉风险、过往品牌合作及广告披露情况，平台称可检索沙特、阿联酋、埃及等12000多名认证网红。💡 洞察：中东网红投放的坑主要在受众错配和假粉，射击手游买量团队应把方言匹配和真实受众核验写进投放SOP，避免预算打水漂。",
+      "summary_en": "AllTargeting's 2027 MENA TikTok influencer guide says brands must filter creators by country, city, age, language and dialect, noting Saudi-dialect creators are not interchangeable with Egyptian ones; pre-brief vetting should check recent average views, audience country and age, fake-follower risk, past brand work and ad disclosure, with the platform claiming 12,000+ verified influencers across Saudi Arabia, the UAE and Egypt. 💡 Insight: The main traps in MENA influencer spend are audience mismatch and fake followers, so shooter mobile user-acquisition teams should bake dialect matching and real-audience checks into their playbook.",
+      "url": "https://alltargeting.com/blog/influencer/tiktok-influencer-marketing-guide-mena-2027",
+      "source_name": "AllTargeting",
+      "sources": [
+        {
+          "name": "AllTargeting",
+          "url": "https://alltargeting.com/blog/influencer/tiktok-influencer-marketing-guide-mena-2027"
+        }
+      ]
+    },
+    {
+      "id": "saudi-esports-festival-15m-2027-01-01",
       "date": "2027-01-01",
       "category": "mena_market",
       "priority": "normal",
@@ -11,13 +57,17 @@
       "game": "中东电竞生态",
       "game_en": "MENA Esports Ecosystem",
       "is_update": false,
-      "title": "海湾创作者用阿语直播填补赛事空窗，PUBG Mobile等成主力内容",
-      "title_en": "GCC creators fill esports off-season with Arabic watch parties for PUBG Mobile",
-      "summary": "Bigo Live成为2026电竞世界杯中东官方内容伙伴，为PUBG Mobile、王者荣耀等提供阿语观赛派对；沙特、阿联酋等六国创作者在赛事空窗期维持粉丝活跃。💡 洞察：中东电竞营销正从赛事赞助转向全年创作者运营，品牌方应把预算从单次赛事投放转向长期阿语主播合作。",
-      "summary_en": "Bigo Live served as the official MENA content partner for the 2026 Esports World Cup, running Arabic watch parties for PUBG Mobile and Honor of Kings, while creators across six GCC countries keep fans engaged between tournaments. 💡 Insight: MENA esports marketing is shifting from event sponsorship to year-round creator operations, so brands should move budget from one-off events to long-term Arabic streamer partnerships.",
-      "url": "https://tbreak.com/how-gcc-gaming-creators-keep-esports-fandom-alive-all-year",
-      "source_name": "Tbreak",
+      "title": "沙特7月办1500万美元电竞节，六项赛事加行业峰会",
+      "title_en": "Saudi Arabia to host $15M esports festival with six competitions",
+      "summary": "沙特电竞联合会与Gamers Without Borders将于7月14日至9月8日在利雅得举办电竞节，设六项电竞赛事、两天行业峰会及音乐演出，总奖金池1500万美元，Team Falcons、YaLLa Esports、Nigma Galaxy等战队出现在宣传片中。💡 洞察：沙特把赛事、峰会和娱乐打包成暑期长档期，是给品牌方和发行商做本地曝光与商务对接的窗口，射击手游赞助可提前锁定档期。",
+      "summary_en": "The Saudi Esports Federation and Gamers Without Borders will run an esports festival in Riyadh from July 14 to September 8 with six competitions, a two-day industry summit and music shows, backed by a $15 million prize pool, with Team Falcons, YaLLa Esports and Nigma Galaxy featured in the promo. 💡 Insight: Saudi Arabia is packaging tournaments, a summit and entertainment into a long summer window, giving brands and publishers a prime slot for local exposure and business development, so shooter mobile sponsors should lock dates early.",
+      "url": "https://www.insidethegames.biz/articles/saudi-esports-festival",
+      "source_name": "Inside The Games",
       "sources": [
+        {
+          "name": "Inside The Games",
+          "url": "https://www.insidethegames.biz/articles/saudi-esports-festival"
+        },
         {
           "name": "Tbreak",
           "url": "https://tbreak.com/how-gcc-gaming-creators-keep-esports-fandom-alive-all-year"
@@ -229,6 +279,10 @@
         {
           "name": "Outsider Gaming",
           "url": "https://outsidergaming.com/arena-breakout-infinite-season-8-release-date"
+        },
+        {
+          "name": "澎薄社",
+          "url": "https://www.instagram.com/p/DheuFyNCwmY"
         }
       ]
     },
