@@ -2,6 +2,56 @@
   "updated_at": "2027-01-02",
   "items": [
     {
+      "id": "arena-breakout-jan-events-2027-01-02",
+      "date": "2027-01-02",
+      "category": "shooter_mobile",
+      "priority": "normal",
+      "region": "中国",
+      "region_en": "China",
+      "game": "暗区突围",
+      "game_en": "Arena Breakout",
+      "is_update": false,
+      "title": "暗区突围1月8日新地图星城·冈格尼尔限时双倍爆率",
+      "title_en": "Arena Breakout opens new map Star City Gungnir with double drop rates",
+      "summary": "暗区突围宣布1月8日起限时开放新地图星城·冈格尼尔，首周双倍爆率，首次进入必为无人局，并同步上线免费角色外观与多款联动活动。💡 洞察：新地图加低门槛保护机制意在拉新与回流，搜打撤赛道竞争加剧下运营节奏明显加快。",
+      "summary_en": "Arena Breakout will open the new Star City Gungnir map from January 8 with double drop rates, a guaranteed solo first run, a free character skin and multiple crossover events. 💡 Insight: The new map plus low-barrier protection aims to drive acquisition and returning players as extraction-shooter competition heats up.",
+      "url": "https://www.87g.com/zixun/175854.html",
+      "source_name": "87G手游网",
+      "sources": [
+        {
+          "name": "87G手游网",
+          "url": "https://www.87g.com/zixun/175854.html"
+        }
+      ]
+    },
+    {
+      "id": "pubg-mobile-ewc-2026-viewership-2027-01-02",
+      "date": "2027-01-02",
+      "category": "shooter_mobile",
+      "priority": "high",
+      "region": "全球",
+      "region_en": "Global",
+      "game": "PUBG Mobile",
+      "game_en": "PUBG Mobile",
+      "is_update": false,
+      "title": "PUBG Mobile电竞世界杯观看峰值涨29%，Free Fire涨45%",
+      "title_en": "PUBG Mobile EWC peak viewership up 29%, Free Fire up 45%",
+      "summary": "Esports Charts数据显示，2026电竞世界杯移动赛事中，PUBG Mobile峰值观看量达179万，同比增29%；Free Fire增44.9%至80.5万；Mobile Legends以289万居首但下滑5.8%。💡 洞察：射击手游电竞热度逆势上涨，中东资本主导的赛事平台正成为全球流量入口。",
+      "summary_en": "Esports Charts data shows PUBG Mobile peak viewership at EWC 2026 reached 1.79 million, up 29% year on year, while Free Fire rose 44.9% to 804,934 and Mobile Legends led at 2.89 million but fell 5.8%. 💡 Insight: Shooter mobile esports viewership is rising against the trend, and MENA-backed tournament platforms are becoming global traffic gateways.",
+      "url": "https://icon-era.com/statistics/mobile-esports-revenue",
+      "source_name": "Icon Era",
+      "sources": [
+        {
+          "name": "Icon Era",
+          "url": "https://icon-era.com/statistics/mobile-esports-revenue"
+        },
+        {
+          "name": "Virtwave",
+          "url": "https://www.virtwave.com/industry-news/krafton-statistics"
+        }
+      ]
+    },
+    {
       "id": "tencent-new-year-letter-ai-evergreen-2027-01-02",
       "date": "2027-01-02",
       "category": "breaking_radar",
@@ -21,29 +71,6 @@
         {
           "name": "17173",
           "url": "https://news.17173.com/content/12312026/150431188.shtml"
-        }
-      ]
-    },
-    {
-      "id": "krafton-pubg-ip-trillion-won-quarter-2027-01-02",
-      "date": "2027-01-02",
-      "category": "shooter_mobile",
-      "priority": "high",
-      "region": "全球",
-      "region_en": "Global",
-      "game": "PUBG Mobile",
-      "game_en": "PUBG Mobile",
-      "is_update": false,
-      "title": "KRAFTON PUBG IP单季收入首破1万亿韩元，移动端占52.3%",
-      "title_en": "KRAFTON PUBG IP tops KRW 1 trillion in a quarter, mobile takes 52.3%",
-      "summary": "KRAFTON 2026年一季度PUBG IP收入首次突破1万亿韩元，同比增长24%，其中移动端占52.3%，韩国以外亚洲贡献82.3%，美洲与欧洲合计仅8.5%；2026年前九月PUBG IP收入增长11%。💡 洞察：PUBG IP的钱高度集中在亚洲移动端，欧美收入占比低，说明中东与东南亚仍是其增量主战场。",
-      "summary_en": "KRAFTON's PUBG IP franchise revenue topped KRW 1 trillion in Q1 2026 for the first time, up 24% year on year, with mobile at 52.3% of revenue, Asia outside Korea at 82.3%, and the Americas plus Europe at just 8.5%; PUBG IP revenue grew 11% in the first nine months of 2026. 💡 Insight: PUBG IP money is heavily concentrated in Asian mobile, with low Western share, confirming MENA and SEA as its main growth battlegrounds.",
-      "url": "https://www.virtwave.com/industry-news/krafton-statistics",
-      "source_name": "Virtwave",
-      "sources": [
-        {
-          "name": "Virtwave",
-          "url": "https://www.virtwave.com/industry-news/krafton-statistics"
         }
       ]
     },
@@ -302,6 +329,10 @@
         {
           "name": "Endgame Tools",
           "url": "https://endgametools.com/pt-BR/valorant/news/valorant-mobile-release-date"
+        },
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=co_M5vdFQwU"
         }
       ]
     },
