@@ -2,6 +2,52 @@
   "updated_at": "2027-01-02",
   "items": [
     {
+      "id": "tencent-new-year-letter-ai-evergreen-2027-01-02",
+      "date": "2027-01-02",
+      "category": "breaking_radar",
+      "priority": "high",
+      "region": "中国",
+      "region_en": "China",
+      "game": "腾讯游戏",
+      "game_en": "Tencent Games",
+      "is_update": false,
+      "title": "腾讯新年全员信：AI贯穿核心业务，要让长青游戏焕发新生",
+      "title_en": "Tencent New Year letter puts AI at the core of evergreen games push",
+      "summary": "腾讯12月31日发布2026年新年全员信，马化腾、刘炽平及全体总办署名，称游戏业务将深耕核心技术与AI创新、焕发长青产品生命力，并宣布所有核心业务开启新一轮创业；信中提及和平精英AI NPC累计体验用户1.1亿、最高日活1770万。💡 洞察：腾讯把AI写进长青游戏战略，意味着射击等头部产品的运营与内容生产将更依赖AI提效，出海团队需关注其AI玩法输出节奏。",
+      "summary_en": "Tencent's December 31 New Year letter, signed by Pony Ma, Martin Lau and the entire executive office, said gaming will deepen core technology and AI innovation to rejuvenate evergreen titles and declared a new startup phase across all core businesses; it cited Peacekeeper Elite AI NPCs reaching 110 million cumulative users and 17.7 million peak daily actives. 💡 Insight: Tencent is baking AI into its evergreen-game strategy, so shooter and other top titles will lean more on AI for operations and content, a cadence overseas teams should watch.",
+      "url": "https://news.17173.com/content/12312026/150431188.shtml",
+      "source_name": "17173",
+      "sources": [
+        {
+          "name": "17173",
+          "url": "https://news.17173.com/content/12312026/150431188.shtml"
+        }
+      ]
+    },
+    {
+      "id": "krafton-pubg-ip-trillion-won-quarter-2027-01-02",
+      "date": "2027-01-02",
+      "category": "shooter_mobile",
+      "priority": "high",
+      "region": "全球",
+      "region_en": "Global",
+      "game": "PUBG Mobile",
+      "game_en": "PUBG Mobile",
+      "is_update": false,
+      "title": "KRAFTON PUBG IP单季收入首破1万亿韩元，移动端占52.3%",
+      "title_en": "KRAFTON PUBG IP tops KRW 1 trillion in a quarter, mobile takes 52.3%",
+      "summary": "KRAFTON 2026年一季度PUBG IP收入首次突破1万亿韩元，同比增长24%，其中移动端占52.3%，韩国以外亚洲贡献82.3%，美洲与欧洲合计仅8.5%；2026年前九月PUBG IP收入增长11%。💡 洞察：PUBG IP的钱高度集中在亚洲移动端，欧美收入占比低，说明中东与东南亚仍是其增量主战场。",
+      "summary_en": "KRAFTON's PUBG IP franchise revenue topped KRW 1 trillion in Q1 2026 for the first time, up 24% year on year, with mobile at 52.3% of revenue, Asia outside Korea at 82.3%, and the Americas plus Europe at just 8.5%; PUBG IP revenue grew 11% in the first nine months of 2026. 💡 Insight: PUBG IP money is heavily concentrated in Asian mobile, with low Western share, confirming MENA and SEA as its main growth battlegrounds.",
+      "url": "https://www.virtwave.com/industry-news/krafton-statistics",
+      "source_name": "Virtwave",
+      "sources": [
+        {
+          "name": "Virtwave",
+          "url": "https://www.virtwave.com/industry-news/krafton-statistics"
+        }
+      ]
+    },
+    {
       "id": "tencent-quanjia-tuji-shutdown-2027-01-02",
       "date": "2027-01-02",
       "category": "breaking_radar",
@@ -549,6 +595,14 @@
         {
           "name": "17173",
           "url": "https://news.17173.com/content/12252026/114152404.shtml"
+        },
+        {
+          "name": "GameNewsPlus",
+          "url": "https://gamenewsplus.net/news/delta-force-new-year-update-brings-midnight-fireworks-and-red-mandelbricks-41609"
+        },
+        {
+          "name": "Outsider Gaming",
+          "url": "https://outsidergaming.com/de/delta-force-neujahrsupdate-2027"
         }
       ]
     },
